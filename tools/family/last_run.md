@@ -146,3 +146,8 @@ These 18 sources are first in the queue for the next run (tools/family/retry.tsv
 - (H) Weekend check (5, 6, 12, 13 December 2026): all seven searches run. No new dated 2026 family events found; results were 2025 pages (Swansea City Christmas fan park 6 Dec 2025, VSB December 2025 blog, Cygnets workshops Dec 2025, COAST articles from the 2025/26 programme). Already listed and confirmed by VSB cultural venues page: Fire and Ice Festival 5 Dec, Christmas Market, Winter Wonderland.
 - (H) Left out: Step Into Christmas, Swansea Arena, Friday 4 December 2026 7.30pm (evening concert, no under 3s, under 16s with an adult; not presented as family). Gymnastics Studios Club Championships Sat 16 January 2027, Tycoch (club members' competition).
 - (H) WebFetch permission prompts timed out for christmasswim.org, plantasiaswansea.co.uk, nationaltrust.org.uk Dinefwr events and gymnastics-studios camps; Firecrawl used for three of them.
+
+## Self-check
+- Added: 23 records dated today.
+- Pushed: yes, c12d5c6 matches origin main.
+- Deployed: no. Netlify's current deploy was still the 27 November commit (258391f) about four minutes after the push. No new deploy had replaced it.
