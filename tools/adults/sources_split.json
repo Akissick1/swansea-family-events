@@ -409,9 +409,9 @@
   },
   {
     "n": "Sin City",
-    "u": "https://www.sincityswansea.co.uk/",
-    "s": "blocked",
-    "note": "17 November: the address no longer resolves. Its gigs come through Ents24, Songkick and Allevents.",
+    "u": "https://www.sincityclub.co.uk/events/",
+    "s": "live",
+    "note": "17 November: the address no longer resolves. Its gigs come through Ents24, Songkick and Allevents. 1 December: URL changed to the current official listing.",
     "group": "swansea",
     "half": "Friday"
   },
@@ -801,9 +801,9 @@
   },
   {
     "n": "Wales Millennium Centre",
-    "u": "https://www.wmc.org.uk/en/whats-on",
+    "u": "https://www.wmc.org.uk/whats-on/everything",
     "s": "watch",
-    "note": "Its calendar failed to load on 31 October, so only featured shows are listed.",
+    "note": "Its calendar failed to load on 31 October, so only featured shows are listed. 1 December: URL changed to the current official listing.",
     "group": "touring",
     "half": "Tuesday"
   },
@@ -910,5 +910,21 @@
     "note": "Added 13 November 2026. Hangar 18's own events page on ticket247; it listed Return To Ozz (12 December) when the venue page did not.",
     "group": "swansea",
     "half": "Friday"
+  },
+  {
+    "n": "Luna Live Lounge, Bridgend",
+    "u": "https://www.skiddle.com/whats-on/Bridgend/Luna-Live-Lounge/",
+    "s": "live",
+    "note": "Added 1 December 2026: Bridgend live music venue found via Skiddle.",
+    "group": "nearby",
+    "half": "Tuesday"
+  },
+  {
+    "n": "Swansea Council what's on",
+    "u": "https://swansea.gov.uk/whatson",
+    "s": "live",
+    "note": "Added 1 December 2026: council events listing (Swansea venues and city centre).",
+    "group": "swansea",
+    "half": "Tuesday"
   }
 ]
