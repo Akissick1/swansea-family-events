@@ -227,7 +227,7 @@
     "n": "Swansea Fringe",
     "u": "https://www.swanseafringe.com/schedule",
     "s": "watch",
-    "note": "17 November: the schedule page gives page not found.",
+    "note": "Schedule page returns 404; waiting for the next programme.",
     "group": "swansea",
     "half": "Tuesday"
   },
@@ -331,7 +331,7 @@
     "n": "Mumbles Events",
     "u": "https://www.mumbles.events/",
     "s": "watch",
-    "note": "27 November: the domain now redirects to an unrelated shop; no events.",
+    "note": "Address redirects to an unrelated spam shop.",
     "group": "swansea",
     "half": "Friday"
   },
@@ -393,9 +393,9 @@
   },
   {
     "n": "Eventbrite Mumbles",
-    "u": "https://www.eventbrite.co.uk/d/united-kingdom--mumbles/all-events/",
-    "s": "blocked",
-    "note": "13 November: the Mumbles location page now says page not found.",
+    "u": "https://www.eventbrite.co.uk/d/united-kingdom--swansea--85684551/mumbles/",
+    "s": "live",
+    "note": "New address from 4 December 2026; the old one returned 404.",
     "group": "swansea",
     "half": "Friday"
   },
@@ -427,7 +427,7 @@
     "n": "Swansea Bay News what's on",
     "u": "https://swanseabaynews.com/whats-on/",
     "s": "watch",
-    "note": "13 November: the page loads again but says page not found, so the what's on section has moved or gone.",
+    "note": "Page returns 404.",
     "group": "swansea",
     "half": "Friday"
   },
@@ -537,9 +537,9 @@
   },
   {
     "n": "Scarlets fixtures",
-    "u": "https://www.scarlets.wales/article/full-bkt-urc-fixture-list-for-2026-27-season/",
+    "u": "https://www.scarlets.wales/fixtures/",
     "s": "live",
-    "note": "Home games at Parc y Scarlets with kick-off times.",
+    "note": "Live fixtures page including cup games.",
     "group": "nearby",
     "half": "Friday"
   },
@@ -745,9 +745,9 @@
   },
   {
     "n": "Cardiff Philharmonic Orchestra",
-    "u": "https://www.cardiffphilharmonic.co.uk/",
-    "s": "blocked",
-    "note": "Could not be read on 13 November.",
+    "u": "https://cardiffphilharmonic.com/future-concerts",
+    "s": "live",
+    "note": "Official future concerts page.",
     "group": "touring",
     "half": "Friday"
   },
@@ -755,15 +755,15 @@
     "n": "Chapter Arts Centre",
     "u": "https://www.chapter.org/whats-on/",
     "s": "watch",
-    "note": "17 November: chapter.org now redirects to an unrelated site that gives page not found.",
+    "note": "Address redirects to an unrelated site.",
     "group": "touring",
     "half": "Tuesday"
   },
   {
     "n": "Glamorgan Cricket",
-    "u": "https://www.glamorgancricket.com/fixtures",
-    "s": "watch",
-    "note": "2027 fixtures not published yet. Summer only.",
+    "u": "https://glamorgancricket.com/fixtures?tab=tab2",
+    "s": "live",
+    "note": "Fixtures tab; the old address redirects to the home page.",
     "group": "touring",
     "half": "Friday"
   },
@@ -779,7 +779,7 @@
     "n": "St David's Hall",
     "u": "https://www.stdavidshallcardiff.co.uk/whats-on/",
     "s": "watch",
-    "note": "Concert hall; nothing listed since 2022 on its site (closed for repairs).",
+    "note": "Site does not load; the hall is closed with no reopening date.",
     "group": "touring",
     "half": "Friday"
   },
@@ -795,7 +795,7 @@
     "n": "The Moon, Cardiff",
     "u": "https://themooncardiff.com/",
     "s": "watch",
-    "note": "No dated events readable on 31 October.",
+    "note": "Home page says the venue has closed.",
     "group": "touring",
     "half": "Friday"
   },
@@ -818,8 +818,8 @@
   {
     "n": "BBC National Orchestra of Wales",
     "u": "https://www.bbc.co.uk/events/now",
-    "s": "blocked",
-    "note": "Blocked to automatic reading. Its Swansea concerts come through the Grand's box office.",
+    "s": "watch",
+    "note": "Page returns 404; concerts come through other venue pages.",
     "group": "touring",
     "half": "Tuesday"
   },
@@ -883,7 +883,7 @@
     "n": "Norton House Hotel events",
     "u": "https://www.handpickedhotels.co.uk/norton-house/events",
     "s": "watch",
-    "note": "This Hand Picked Hotels page is Norton House near Edinburgh, not Mumbles (checked 6 November). Mumbles dinners come through Mumbles.life.",
+    "note": "This page is a different Norton House in Edinburgh; Mumbles events come through Mumbles.life.",
     "group": "swansea",
     "half": "Friday"
   },
@@ -926,5 +926,21 @@
     "note": "Added 1 December 2026: council events listing (Swansea venues and city centre).",
     "group": "swansea",
     "half": "Tuesday"
+  },
+  {
+    "n": "Bryn Meadows murder mystery dinners",
+    "u": "https://www.brynmeadows.co.uk/services/murder-mystery-dinner/",
+    "s": "live",
+    "note": "Hotel's own dated list.",
+    "group": "nearby",
+    "half": "Friday"
+  },
+  {
+    "n": "Hensol Castle murder mystery night",
+    "u": "https://www.hensolcastle.com/event/murder-mystery-night/",
+    "s": "live",
+    "note": "Own event page.",
+    "group": "touring",
+    "half": "Friday"
   }
 ]
