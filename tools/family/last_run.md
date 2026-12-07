@@ -83,3 +83,6 @@ ATTENTION: ticketsource.co.uk only partly read. hub read; theatre 20 of 28, craf
 ATTENTION: gwynhall.com only partly read (41 of 47). whats-on, live (20 of 25), cinema and event cinema read; rest behind Load More; Hexed, Cat in the Hat and Ebenezer film pages refused by WebFetch (permission)
 ATTENTION: Actif Carmarthenshire timetables (Llanelli) failed. Linked Christmas holiday activities page refused (permission unanswered); council Christmas article gives no dated Actif sessions
 These 38 sources are first in the queue for the next run (tools/family/retry.tsv).
+
+## Self-check
+Added: 32. Pushed: yes (a20291c). Deployed: yes, Netlify ready on a20291c.
