@@ -942,5 +942,13 @@
     "note": "Own event page.",
     "group": "touring",
     "half": "Friday"
+  },
+  {
+    "n": "Norton House Hotel What's On, Mumbles",
+    "u": "https://www.nortonhousehotel.co.uk/whatson/",
+    "s": "live",
+    "note": "Added 8 December 2026: the Mumbles hotel's own listing, including murder mystery nights.",
+    "group": "swansea",
+    "half": "Tuesday"
   }
 ]
