@@ -56,3 +56,6 @@ ATTENTION: skiddle.com only partly read. Family Days 16 of 16; Christmas page 12
 ATTENTION: ticketsource.co.uk only partly read. Theatre 20 of 24, crafts 20 of 26, hub read; arts and heritage not opened
 ATTENTION: gwynhall.com only partly read (33 of 47). rest behind Load More; 2 added (Cat in the Hat, Hexed)
 These 13 sources are first in the queue for the next run (tools/family/retry.tsv).
+
+## Self-check
+- Added: 74. Pushed: yes (0d7c30f matched git ls-remote). Deployed: yes (Netlify deploy 6b1a43d57041553cdd0f40f4 ready, commit 0d7c30f).
