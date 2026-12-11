@@ -411,7 +411,7 @@
     "n": "Sin City",
     "u": "https://www.sincityclub.co.uk/events/",
     "s": "live",
-    "note": "17 November: the address no longer resolves. Its gigs come through Ents24, Songkick and Allevents. 1 December: URL changed to the current official listing.",
+    "note": "Events page reads in full (11 December 2026).",
     "group": "swansea",
     "half": "Friday"
   },
@@ -465,9 +465,9 @@
   },
   {
     "n": "TicketSource Swansea",
-    "u": "https://www.ticketsource.co.uk/whats-on/swansea",
+    "u": "https://www.ticketsource.com/whats-on/abertawe-swansea",
     "s": "live",
-    "note": "17 November: readable again.",
+    "note": "New address reads (11 December 2026).",
     "group": "swansea",
     "half": "Tuesday"
   },
@@ -569,7 +569,7 @@
   },
   {
     "n": "Aberglasney Gardens",
-    "u": "https://www.aberglasney.org/events-exhibitions/",
+    "u": "https://aberglasney.org/events-exhibitions/list/",
     "s": "live",
     "note": "13 November: working again at its new events address (aberglasney.org/events-exhibitions). Winter fair, workshops and carol service.",
     "group": "nearby",
@@ -795,7 +795,7 @@
     "n": "The Moon, Cardiff",
     "u": "https://themooncardiff.com/",
     "s": "watch",
-    "note": "Home page says the venue has closed.",
+    "note": "Venue reported permanently closed (checked 11 December 2026).",
     "group": "touring",
     "half": "Friday"
   },
@@ -950,5 +950,13 @@
     "note": "Added 8 December 2026: the Mumbles hotel's own listing, including murder mystery nights.",
     "group": "swansea",
     "half": "Tuesday"
+  },
+  {
+    "n": "Eventslist Swansea venues directory",
+    "u": "https://eventslist.co.uk/swansea/venues",
+    "s": "live",
+    "note": "Added 11 December 2026: venue pages read when category pages do not.",
+    "group": "swansea",
+    "half": "Friday"
   }
 ]
