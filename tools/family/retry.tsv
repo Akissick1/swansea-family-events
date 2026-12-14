@@ -1,14 +1,19 @@
 id	schedule	name	url	status	page_total	read_count	note
-14b	EVERY	Eventbrite browse pages	https://www.eventbrite.co.uk/b/united-kingdom--swansea/family-and-education/	partial			7 browse pages read; Christmas page showed no cards, Halloween page not read; 1 added
-18	THU	gowerheritagecentre.co.uk	https://www.gowerheritagecentre.co.uk/events/	partial	35	35	December and January listings read; family workshop and wassail already listed; Intro To January sessions not opened, ages unknown
-20	THU	swanseatheatre.co.uk	https://www.swanseatheatre.co.uk/shows	partial	30	7	only 6 load without Load more; family page (2 shows) read; nothing new
-21	THU	glynnvivian.co.uk	https://www.glynnvivian.co.uk/	partial			whats-on read; booking calendar needs clicks, TicketSource page permission unanswered
-31	THU	swanseaminster.org.uk	https://swanseaminster.org.uk/	partial			Home, services, events and Bubble Church read; December diary PDF 2 of 20 pages; Midnight Mass and Lunchtime Express PDFs not read
-37d	THU	folly-farm.co.uk	https://www.folly-farm.co.uk/plan-your-day/whats-on/	partial	2	2	Folly Farm grotto confirmed; Heatherton says selected dates in December only, day list not re-confirmed
-B1	EVERY	Libraries Wales events (rhyme times)	https://llyfrgelloedd.cymru/	partial			Home page features only (today's events); 4 Swansea event pages read; Pontarddulais page 404, switched to council page
-39	MONTHLY	swansea.gov.uk	https://www.swansea.gov.uk/article/23504/COAST---Children-and-young-people-events-calendar	failed			COAST calendar article returns 404; search found no replacement page
-42	MONTHLY	thelcswansea.com	https://www.thelcswansea.com/	partial			Redirects to Freedom Leisure LC page; main and children's pages read, events and holiday fun subpages not read
-45	MONTHLY	discovercarmarthenshire.com	https://www.discovercarmarthenshire.com/whats-on/	partial	6	1	Result pages by script: page 1 of 6 read (24 items); 16 records added
-47	MONTHLY	skiddle.com	https://www.skiddle.com/whats-on/Swansea/	partial			Family Days 16 of 16; Christmas page 12 shown, Show More not clickable
-48	MONTHLY	ticketsource.co.uk	https://www.ticketsource.co.uk/whats-on/swansea	partial			Theatre 20 of 24, crafts 20 of 26, hub read; arts and heritage not opened
-49	MONTHLY	gwynhall.com	https://gwynhall.com/whats-on/	partial	47	33	rest behind Load More; 2 added (Cat in the Hat, Hexed)
+5	MON	wwt.org.uk	https://www.wwt.org.uk/wetland-centres/llanelli/whats-on/	partial		4	landing page read; events page Load more not expanded
+8	EVERY	visitswanseabay.com	https://www.visitswanseabay.com/whats-on/	partial	25	15	family list 15 of 25; RSS and sitemap not read
+9	EVERY	npt.gov.uk	https://www.npt.gov.uk/culture-and-tourism/whats-on-in-npt/	partial	2481	1500	pages 1-15 of 25, to 30 July 2027; credit limit
+11	MON	theatrausirgar.co.uk	https://www.theatrausirgar.co.uk/en/whats-on/	partial	94	94	all listings read; some possible family show pages not opened
+14	MON	ospreysrugby.com	https://www.ospreysrugby.com/	partial			current month fixtures only; camp news not read
+14b	EVERY	Eventbrite browse pages	https://www.eventbrite.co.uk/b/united-kingdom--swansea/family-and-education/	partial			2 of 9 browse pages; 8 event pages opened; 7 added
+B1	EVERY	Libraries Wales events (rhyme times)	https://llyfrgelloedd.cymru/	partial		3	front page features only
+18	THU	gowerheritagecentre.co.uk	https://www.gowerheritagecentre.co.uk/events/	partial		35	December calendar read; January view and bookpebble sessions not opened
+20	THU	swanseatheatre.co.uk	https://www.swanseatheatre.co.uk/shows	partial	30	6	only 6 shows render
+21	THU	glynnvivian.co.uk	https://www.glynnvivian.co.uk/	partial		1	TicketSource renders one listing only
+31	THU	swanseaminster.org.uk	https://swanseaminster.org.uk/	partial		0	events page 404; diary and Midnight Mass PDFs not read
+37d	THU	folly-farm.co.uk	https://www.folly-farm.co.uk/plan-your-day/whats-on/	partial			Heatherton confirmed; Folly Farm not re-read
+39	MONTHLY	swansea.gov.uk	https://www.swansea.gov.uk/article/23504/COAST---Children-and-young-people-events-calendar	partial			COAST calendar gone; council environmental pages read, 1 added
+42	MONTHLY	thelcswansea.com	https://www.thelcswansea.com/	partial			centre, holiday fun and events pages read; bookpebble camp pages not read
+45	MONTHLY	discovercarmarthenshire.com	https://www.discovercarmarthenshire.com/whats-on/	partial	6	1	result pages 2 to 6 load by script
+47	MONTHLY	skiddle.com	https://www.skiddle.com/whats-on/Swansea/	partial	281		Christmas page redirects; first batch only
+48	MONTHLY	ticketsource.co.uk	https://www.ticketsource.co.uk/whats-on/swansea	partial	22	22	theatre 22 of 22; crafts, arts, heritage not read
+49	MONTHLY	gwynhall.com	https://gwynhall.com/whats-on/	partial	48	20	rest behind Load More; 1 added
