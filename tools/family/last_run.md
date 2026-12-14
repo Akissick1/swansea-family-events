@@ -53,3 +53,6 @@ ATTENTION: skiddle.com only partly read ( of 281). Christmas page redirects; fir
 ATTENTION: ticketsource.co.uk only partly read (22 of 22). theatre 22 of 22; crafts, arts, heritage not read
 ATTENTION: gwynhall.com only partly read (20 of 48). rest behind Load More; 1 added
 These 18 sources are first in the queue for the next run (tools/family/retry.tsv).
+
+## Self-check
+- Added: 13. Pushed: yes (23e8b50 matched git ls-remote). Deployed: yes (Netlify deploy 6b1f87fdf2414e3cde856864 ready, commit 23e8b50).
