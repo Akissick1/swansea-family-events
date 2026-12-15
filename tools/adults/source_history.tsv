@@ -1038,3 +1038,199 @@ date	id	status	page_total	read_count
 2026-12-11	royal-institution-of-south-wales	full	11	11
 2026-12-11	bryn-meadows-murder-mystery-dinners	failed		0
 2026-12-11	hensol-castle-murder-mystery-night	full	12	12
+2026-12-15	ents24-swansea	partial	Main Swansea page only via Firecrawl (167 unique cards, no page total); genre pages not read. Several gig-only listings (State of Deceit, Antique Curse, Stuart Michael) left out as their type is not stated.	
+2026-12-15	eventbrite-mumbles	partial	Firecrawl page 1 only (WebFetch permission not granted); page 2 not read. Nothing new that was clearly adult; the dated adult listings are already in the guide.	
+2026-12-15	skiddle-swansea	partial	Main Swansea listing read via Firecrawl; it shows a curated selection per category (clubs, gigs, comedy, theatre etc) with no Show More or later pages followed.	
+2026-12-15	t-tawe	failed	Firecrawl DNS resolution failed for www.tytawe.cymru and tytawe.cymru; nothing read.	
+2026-12-15	awen-box-office-grand-pavilion-porthcawl-maesteg-town-hall	partial	Firecrawl: featured items only, Load More not loaded. No Grand Pavilion shows seen; Maesteg events already held; others are out of area.	
+2026-12-15	planet-rockstock	blocked	Firecrawl refused with an SSL/TLS certificate error; not bypassed.	
+2026-12-15	bbc-national-orchestra-of-wales	failed	Firecrawl returned 404 Not Found for bbc.co.uk/events/now. Suggest retiring this URL.	
+2026-12-15	data-thistle-mumbles-and-swansea	partial	174	40
+2026-12-15	eventbrite-swansea-nightlife	partial	Page 1 only via Firecrawl; no total shown, more pages not followed.	
+2026-12-15	eventbrite-swansea	partial	Sip-and-paint page 1 via Firecrawl; later pages not read. Listing gives no price or age, so those are blank. Barry and Bath/Bristol items left out.	
+2026-12-15	mumbles-life-events	partial	Event list read via Firecrawl, covering 14 to 22 Dec 2026 only; Load More not followed.	
+2026-12-15	swansea-fringe	failed	/schedule returns 404; home page loads with no event text via Firecrawl.	
+2026-12-15	gwyn-hall-neath	partial	25	20
+2026-12-15	the-welfare-ystradgynlais	partial	First page of What's On read (8 cards); Load More not followed. Dated adult items already indexed; Nexus and the Elf and Polar Express screenings skipped as specialist or family.	
+2026-12-15	chapter-arts-centre	failed	Firecrawl: chapter.org/whats-on redirects to askchapter.org (unrelated Medicare site, 404). Retire or replace URL.	
+2026-12-15	eventbrite-swansea-comedy	partial	Firecrawl returned a stored copy; only Swansea item was a business dinner (skipped), rest outside area or past. Not a live listing. (downgraded to partial)	
+2026-12-15	eventbrite-swansea-workshops	partial	Page 1 only via Firecrawl; no total shown. Cards beyond about 45 min (Bridgend, Aberdare, Ogmore) and mixed or women and girls events left out.	
+2026-12-15	mumbles-events	failed	Domain now serves an unrelated eBay-style product spam page (redirects to another domain). Retire.	
+2026-12-15	swansea-bay-news-what-s-on	failed	Page returns 404 Not Found; no what's on page at this address. Retire.	
+2026-12-15	swansea-university-public-events	failed	swansea.ac.uk/events/ returns 404.	
+2026-12-15	eventslist-cardiff-comedy	partial	109	48
+2026-12-15	st-david-s-hall	failed	DNS resolution failed again on retry; venue still unreachable.	
+2026-12-15	cardiff-devils	partial	Home page lists next 6 home games to 9 Jan with face off times (all already in guide; times added as updates). Full fixtures page not read.	
+2026-12-15	gower-heritage-centre	partial	35	35
+2026-12-15	tramshed-cardiff	full	Whole home page listing read via Firecrawl (no printed total). Trippy Visions (30 Apr, 22:00, 18+) left out as its type is not stated.	
+2026-12-15	eventslist-swansea-comedy	partial	49	48
+2026-12-15	visit-swansea-bay-theatre-and-performing-arts	partial	First page of listings read via Firecrawl (13 events to 13 Jan 2027); further pages not shown.	
+2026-12-15	swansea-university-students-union-events	partial	Events list script-loaded; links show only student items (card making, volunteering, colour unwind). Nothing for the guide. (downgraded to partial)	
+2026-12-15	eventslist-cardiff	partial	Firecrawl: 174 listings in the first page, more not loaded. Added a few clear evening events; many listings skipped as business, family or unclear.	
+2026-12-15	eventslist-cardiff-food-and-drink	full	23	23
+2026-12-15	utilita-arena-cardiff	partial	Listing read to 27 Feb 2027 (Disney On Ice family shows skipped); all adult events already in guide. Later months not shown on the page.	
+2026-12-15	the-globe-cardiff	full	10	10
+2026-12-15	eventslist-swansea	partial	1068	150
+2026-12-15	eventslist-swansea-film	full	4	4
+2026-12-15	eventslist-swansea-lgbtq	full	1	1
+2026-12-15	eventslist-swansea-nightlife	full	22	22
+2026-12-15	eventslist-swansea-workshops	partial	75	74
+2026-12-15	songkick-swansea-gigs	partial	113	50
+2026-12-15	swansea-city-afc-fixtures	full	46	46
+2026-12-15	swansea-council-what-s-on	partial	Landing page (last modified 17 Nov): Carols at the Castle 20 Dec (indexed), Simply Red 20 Aug 2027 and Airshow Jul 2027 outside range; no new events. (downgraded to partial)	
+2026-12-15	wegottickets-swansea	partial	0	0
+2026-12-15	aberglasney-gardens	full	5	5
+2026-12-15	depot-cardiff	partial	Homepage Coming up list (8 events to 23 Jan 2027) and 3 featured 2027 events read; full calendar page not read. (downgraded to partial)	
+2026-12-15	the-gate-arts-centre	full	27	27
+2026-12-15	glamorgan-cricket	partial	Firecrawl: fixtures page runs April to 29 May 2027 only. All home fixtures seen already held; 4 May women's home match has venue tbc so not added.	
+2026-12-15	norton-house-hotel-events	failed	URL resolves to the Edinburgh Norton House Hotel homepage with no events; not a Swansea source. Retire.	
+2026-12-15	allevents-swansea	partial	First page of listing only (View More not followed). 5 new adult events listed; aggregator, official sources preferred.	
+2026-12-15	eventslist-swansea-food-and-drink	full	21	21
+2026-12-15	eventslist-swansea-markets	full	14	14
+2026-12-15	eventslist-swansea-talks	full	14	14
+2026-12-15	founders-co-wind-street	full	3	3
+2026-12-15	king-arthur-hotel-reynoldston	full	News list read; Swing into Christmas, Curry and Carols, NYE dinner already indexed; Gower Christmas Ponies breakfast is family.	
+2026-12-15	mumbles-pier	full	5	5
+2026-12-15	murder-57-at-mercure-swansea	partial	Featured carousel and first list read; Cardiff North and Angel Hotel dates already indexed; no Swansea dates shown. Filter list not paged.	
+2026-12-15	glynn-vivian-art-gallery	partial	/whatson read: regular sessions already in guide; exhibitions to 3 Jan 2027 not listed as events; ticket calendar shows only the 15 Dec Threads session in detail.	
+2026-12-15	mission-gallery	full	Homepage and adult workshops list read; Future filter shows none, latest adult workshop was 6 Dec 2026. Only the supported gingerbread house session and Christmas exhibition on homepage, no dates.	
+2026-12-15	swansea-museum	failed	WebFetch needed permission that was not granted; Firecrawl failed with an SSL certificate error. Not bypassed.	
+2026-12-15	oystermouth-castle	full	3	3
+2026-12-15	swansea-minster	partial	Homepage read; no event dates shown, tickets are on an Eventbrite page not read. (downgraded to partial)	
+2026-12-15	princess-royal-theatre-port-talbot	full	0	0
+2026-12-15	cardiff-castle	full	Firecrawl: pages 1 and 2 read, all in-range concerts already held. Tom Jones 30 May and Sonny Fodera 4 Jun shown sold out.	
+2026-12-15	clwb-ifor-bach	full	76	76
+2026-12-15	sherman-theatre	full	9	9
+2026-12-15	llandaff-cathedral	partial	Firecrawl read events page (not refused), Dec 2026 calendar only; some days show +N more hidden. Dated concerts already indexed.	
+2026-12-15	cardiff-students-union-great-hall	full	All Events page read via Firecrawl (to June 2027); all Great Hall and Y Plas gigs already in guide. Time Flies: Reunion (Y Plas, 30 Jan 15:00) left out as type unclear.	
+2026-12-15	new-theatre-cardiff	partial	Homepage featured and just-added blocks only (redirects to Trafalgar Tickets); all adult events shown already in guide. Full what's-on pages not read.	
+2026-12-15	luna-live-lounge-bridgend	full	3	3
+2026-12-15	swansea-grand-theatre	partial	Pages 1 to 3 of 5 read (to 21 May 2027); pages 4 and 5 not read. Nothing new for adults (Snow White, Bubble Spectacular, Ministry of Science Live, KATZEYE tribute skipped as family or unclear).	
+2026-12-15	swansea-scoop-newsletter	partial	Firecrawl: archive page plus the 14 to 20 Dec issue read; later issues and load more not read. Most events already held.	
+2026-12-15	dylan-thomas-theatre	partial	3	3
+2026-12-15	super-rygbi-cymru-fixtures-swansea-rfc-aberavon-llanelli	partial	Article text has no dated fixtures (list is an image); no events added. Notes only that Swansea open with four away games. (downgraded to partial)	
+2026-12-15	ffos-las-racecourse	partial	Homepage only: Christmas Party Raceday 17 Dec (indexed; gates 10:25, first race 12:21). 2027 fixtures PDF not opened.	
+2026-12-15	cadw-events	failed	https://cadw.gov.wales/events now returns 404; see new_sources for the What's On page.	
+2026-12-15	cardiff-city-fc-fixtures	full	Fixtures article read; all home games already in guide. No kick-off times stated except the August opener.	
+2026-12-15	chortle-comedy-guide-wales	partial	First page only (to 29 Jan 2027) read; further pages not followed.	
+2026-12-15	welsh-national-opera	full	7	7
+2026-12-15	football-association-of-wales-fixtures	full	Firecrawl: fixtures list read. No venues given, so home games not added (men v Slovenia 30 Mar 2027, 19:45; women v Iceland 2 Mar, Denmark 6 Mar, Italy 11 Jun).	
+2026-12-15	principality-stadium	full	9	9
+2026-12-15	bryn-meadows-murder-mystery-dinners	full	4	4
+2026-12-15	ospreys-fixtures	full	18	18
+2026-12-15	swansea-building-society-arena	full	All 35 shows on the what's on page read via Firecrawl (to 2028); every in-range adult show is already in the guide.	
+2026-12-15	swansea-jazzland	full	Homepage events all in guide. Monthly jazz jam stated with no dates, so not listed.	
+2026-12-15	taliesin-arts-centre	partial	First page of All events read (to 13 Jan 2027); later pages not followed.	
+2026-12-15	cinema-co-swansea	full	0	0
+2026-12-15	problematic-pub-comedy-club	full	0	0
+2026-12-15	swansea-city-centre-events	partial	Page gives general annual event descriptions only, no dates; points to swansea.gov.uk/whatson. (downgraded to partial)	
+2026-12-15	ticketsource-swansea	full	4	4
+2026-12-15	craig-y-nos-castle	full	All upcoming murder mystery dates read; all already indexed (Jan to Jun 2027).	
+2026-12-15	national-trust-aberdulais	full	1	1
+2026-12-15	pontardawe-arts-centre	partial	Homepage 'Coming soon' block only; what's-on page not read. Family and Christmas-classic films left out.	
+2026-12-15	national-botanic-garden-of-wales	partial	First page of What's on read (to 5 Jan 2027); mostly family and Christmas items.	
+2026-12-15	cardiff-rugby-fixtures	full	18	18
+2026-12-15	the-glee-club-cardiff	full	91	91
+2026-12-15	wales-millennium-centre	full	108	108
+2026-12-15	down-by-here	full	55	55
+2026-12-15	gwili-railway-murder-mystery-trains	full	Dates 20 Mar, 25 Sep, 23 Oct, 6 Nov 2027; all indexed. Page states both £69.99 and £74.99.	
+2026-12-15	woodrows-coffee-shop-cinema-and-nights-brynmill	full	9	9
+2026-12-15	norton-house-hotel-what-s-on-mumbles	full	Whole page read. Tribute nights listed 18, 19 and 26 Dec only (25 Dec left out); Valentine's 14 Feb overnight package left out.	
+2026-12-15	ents24-swansea	partial	Main Swansea page only via Firecrawl (167 unique cards, no page total); genre pages not read. Several gig-only listings (State of Deceit, Antique Curse, Stuart Michael) left out as their type is not stated.	
+2026-12-15	eventbrite-mumbles	partial	Firecrawl page 1 only (WebFetch permission not granted); page 2 not read. Nothing new that was clearly adult; the dated adult listings are already in the guide.	
+2026-12-15	skiddle-swansea	partial	Main Swansea listing read via Firecrawl; it shows a curated selection per category (clubs, gigs, comedy, theatre etc) with no Show More or later pages followed.	
+2026-12-15	t-tawe	failed	Firecrawl DNS resolution failed for www.tytawe.cymru and tytawe.cymru; nothing read.	
+2026-12-15	awen-box-office-grand-pavilion-porthcawl-maesteg-town-hall	partial	Firecrawl: featured items only, Load More not loaded. No Grand Pavilion shows seen; Maesteg events already held; others are out of area.	
+2026-12-15	planet-rockstock	blocked	Firecrawl refused with an SSL/TLS certificate error; not bypassed.	
+2026-12-15	bbc-national-orchestra-of-wales	failed	Firecrawl returned 404 Not Found for bbc.co.uk/events/now. Suggest retiring this URL.	
+2026-12-15	data-thistle-mumbles-and-swansea	partial	174	40
+2026-12-15	eventbrite-swansea-nightlife	partial	Page 1 only via Firecrawl; no total shown, more pages not followed.	
+2026-12-15	eventbrite-swansea	partial	Sip-and-paint page 1 via Firecrawl; later pages not read. Listing gives no price or age, so those are blank. Barry and Bath/Bristol items left out.	
+2026-12-15	mumbles-life-events	partial	Event list read via Firecrawl, covering 14 to 22 Dec 2026 only; Load More not followed.	
+2026-12-15	swansea-fringe	failed	/schedule returns 404; home page loads with no event text via Firecrawl.	
+2026-12-15	gwyn-hall-neath	partial	25	20
+2026-12-15	the-welfare-ystradgynlais	partial	First page of What's On read (8 cards); Load More not followed. Dated adult items already indexed; Nexus and the Elf and Polar Express screenings skipped as specialist or family.	
+2026-12-15	chapter-arts-centre	failed	Firecrawl: chapter.org/whats-on redirects to askchapter.org (unrelated Medicare site, 404). Retire or replace URL.	
+2026-12-15	eventbrite-swansea-comedy	partial	Firecrawl returned a stored copy; only Swansea item was a business dinner (skipped), rest outside area or past. Not a live listing. (downgraded to partial)	
+2026-12-15	eventbrite-swansea-workshops	partial	Page 1 only via Firecrawl; no total shown. Cards beyond about 45 min (Bridgend, Aberdare, Ogmore) and mixed or women and girls events left out.	
+2026-12-15	mumbles-events	failed	Domain now serves an unrelated eBay-style product spam page (redirects to another domain). Retire.	
+2026-12-15	swansea-bay-news-what-s-on	failed	Page returns 404 Not Found; no what's on page at this address. Retire.	
+2026-12-15	swansea-university-public-events	failed	swansea.ac.uk/events/ returns 404.	
+2026-12-15	eventslist-cardiff-comedy	partial	109	48
+2026-12-15	st-david-s-hall	failed	DNS resolution failed again on retry; venue still unreachable.	
+2026-12-15	cardiff-devils	partial	Home page lists next 6 home games to 9 Jan with face off times (all already in guide; times added as updates). Full fixtures page not read.	
+2026-12-15	gower-heritage-centre	partial	35	35
+2026-12-15	tramshed-cardiff	full	Whole home page listing read via Firecrawl (no printed total). Trippy Visions (30 Apr, 22:00, 18+) left out as its type is not stated.	
+2026-12-15	eventslist-swansea-comedy	partial	49	48
+2026-12-15	visit-swansea-bay-theatre-and-performing-arts	partial	First page of listings read via Firecrawl (13 events to 13 Jan 2027); further pages not shown.	
+2026-12-15	swansea-university-students-union-events	partial	Events list script-loaded; links show only student items (card making, volunteering, colour unwind). Nothing for the guide. (downgraded to partial)	
+2026-12-15	eventslist-cardiff	partial	Firecrawl: 174 listings in the first page, more not loaded. Added a few clear evening events; many listings skipped as business, family or unclear.	
+2026-12-15	eventslist-cardiff-food-and-drink	full	23	23
+2026-12-15	utilita-arena-cardiff	partial	Listing read to 27 Feb 2027 (Disney On Ice family shows skipped); all adult events already in guide. Later months not shown on the page.	
+2026-12-15	the-globe-cardiff	full	10	10
+2026-12-15	eventslist-swansea	partial	1068	150
+2026-12-15	eventslist-swansea-film	full	4	4
+2026-12-15	eventslist-swansea-lgbtq	full	1	1
+2026-12-15	eventslist-swansea-nightlife	full	22	22
+2026-12-15	eventslist-swansea-workshops	partial	75	74
+2026-12-15	songkick-swansea-gigs	partial	113	50
+2026-12-15	swansea-city-afc-fixtures	full	46	46
+2026-12-15	swansea-council-what-s-on	partial	Landing page (last modified 17 Nov): Carols at the Castle 20 Dec (indexed), Simply Red 20 Aug 2027 and Airshow Jul 2027 outside range; no new events. (downgraded to partial)	
+2026-12-15	wegottickets-swansea	partial	0	0
+2026-12-15	aberglasney-gardens	full	5	5
+2026-12-15	depot-cardiff	partial	Homepage Coming up list (8 events to 23 Jan 2027) and 3 featured 2027 events read; full calendar page not read. (downgraded to partial)	
+2026-12-15	the-gate-arts-centre	full	27	27
+2026-12-15	glamorgan-cricket	partial	Firecrawl: fixtures page runs April to 29 May 2027 only. All home fixtures seen already held; 4 May women's home match has venue tbc so not added.	
+2026-12-15	norton-house-hotel-events	failed	URL resolves to the Edinburgh Norton House Hotel homepage with no events; not a Swansea source. Retire.	
+2026-12-15	allevents-swansea	partial	First page of listing only (View More not followed). 5 new adult events listed; aggregator, official sources preferred.	
+2026-12-15	eventslist-swansea-food-and-drink	full	21	21
+2026-12-15	eventslist-swansea-markets	full	14	14
+2026-12-15	eventslist-swansea-talks	full	14	14
+2026-12-15	founders-co-wind-street	full	3	3
+2026-12-15	king-arthur-hotel-reynoldston	full	News list read; Swing into Christmas, Curry and Carols, NYE dinner already indexed; Gower Christmas Ponies breakfast is family.	
+2026-12-15	mumbles-pier	full	5	5
+2026-12-15	murder-57-at-mercure-swansea	partial	Featured carousel and first list read; Cardiff North and Angel Hotel dates already indexed; no Swansea dates shown. Filter list not paged.	
+2026-12-15	glynn-vivian-art-gallery	partial	/whatson read: regular sessions already in guide; exhibitions to 3 Jan 2027 not listed as events; ticket calendar shows only the 15 Dec Threads session in detail.	
+2026-12-15	mission-gallery	full	Homepage and adult workshops list read; Future filter shows none, latest adult workshop was 6 Dec 2026. Only the supported gingerbread house session and Christmas exhibition on homepage, no dates.	
+2026-12-15	swansea-museum	failed	WebFetch needed permission that was not granted; Firecrawl failed with an SSL certificate error. Not bypassed.	
+2026-12-15	oystermouth-castle	full	3	3
+2026-12-15	swansea-minster	partial	Homepage read; no event dates shown, tickets are on an Eventbrite page not read. (downgraded to partial)	
+2026-12-15	princess-royal-theatre-port-talbot	full	0	0
+2026-12-15	cardiff-castle	full	Firecrawl: pages 1 and 2 read, all in-range concerts already held. Tom Jones 30 May and Sonny Fodera 4 Jun shown sold out.	
+2026-12-15	clwb-ifor-bach	full	76	76
+2026-12-15	sherman-theatre	full	9	9
+2026-12-15	llandaff-cathedral	partial	Firecrawl read events page (not refused), Dec 2026 calendar only; some days show +N more hidden. Dated concerts already indexed.	
+2026-12-15	cardiff-students-union-great-hall	full	All Events page read via Firecrawl (to June 2027); all Great Hall and Y Plas gigs already in guide. Time Flies: Reunion (Y Plas, 30 Jan 15:00) left out as type unclear.	
+2026-12-15	new-theatre-cardiff	partial	Homepage featured and just-added blocks only (redirects to Trafalgar Tickets); all adult events shown already in guide. Full what's-on pages not read.	
+2026-12-15	luna-live-lounge-bridgend	full	3	3
+2026-12-15	swansea-grand-theatre	partial	Pages 1 to 3 of 5 read (to 21 May 2027); pages 4 and 5 not read. Nothing new for adults (Snow White, Bubble Spectacular, Ministry of Science Live, KATZEYE tribute skipped as family or unclear).	
+2026-12-15	swansea-scoop-newsletter	partial	Firecrawl: archive page plus the 14 to 20 Dec issue read; later issues and load more not read. Most events already held.	
+2026-12-15	dylan-thomas-theatre	partial	3	3
+2026-12-15	super-rygbi-cymru-fixtures-swansea-rfc-aberavon-llanelli	partial	Article text has no dated fixtures (list is an image); no events added. Notes only that Swansea open with four away games. (downgraded to partial)	
+2026-12-15	ffos-las-racecourse	partial	Homepage only: Christmas Party Raceday 17 Dec (indexed; gates 10:25, first race 12:21). 2027 fixtures PDF not opened.	
+2026-12-15	cadw-events	failed	https://cadw.gov.wales/events now returns 404; see new_sources for the What's On page.	
+2026-12-15	cardiff-city-fc-fixtures	full	Fixtures article read; all home games already in guide. No kick-off times stated except the August opener.	
+2026-12-15	chortle-comedy-guide-wales	partial	First page only (to 29 Jan 2027) read; further pages not followed.	
+2026-12-15	welsh-national-opera	full	7	7
+2026-12-15	football-association-of-wales-fixtures	full	Firecrawl: fixtures list read. No venues given, so home games not added (men v Slovenia 30 Mar 2027, 19:45; women v Iceland 2 Mar, Denmark 6 Mar, Italy 11 Jun).	
+2026-12-15	principality-stadium	full	9	9
+2026-12-15	bryn-meadows-murder-mystery-dinners	full	4	4
+2026-12-15	ospreys-fixtures	full	18	18
+2026-12-15	swansea-building-society-arena	full	All 35 shows on the what's on page read via Firecrawl (to 2028); every in-range adult show is already in the guide.	
+2026-12-15	swansea-jazzland	full	Homepage events all in guide. Monthly jazz jam stated with no dates, so not listed.	
+2026-12-15	taliesin-arts-centre	partial	First page of All events read (to 13 Jan 2027); later pages not followed.	
+2026-12-15	cinema-co-swansea	full	0	0
+2026-12-15	problematic-pub-comedy-club	full	0	0
+2026-12-15	swansea-city-centre-events	partial	Page gives general annual event descriptions only, no dates; points to swansea.gov.uk/whatson. (downgraded to partial)	
+2026-12-15	ticketsource-swansea	full	4	4
+2026-12-15	craig-y-nos-castle	full	All upcoming murder mystery dates read; all already indexed (Jan to Jun 2027).	
+2026-12-15	national-trust-aberdulais	full	1	1
+2026-12-15	pontardawe-arts-centre	partial	Homepage 'Coming soon' block only; what's-on page not read. Family and Christmas-classic films left out.	
+2026-12-15	national-botanic-garden-of-wales	partial	First page of What's on read (to 5 Jan 2027); mostly family and Christmas items.	
+2026-12-15	cardiff-rugby-fixtures	full	18	18
+2026-12-15	the-glee-club-cardiff	full	91	91
+2026-12-15	wales-millennium-centre	full	108	108
+2026-12-15	down-by-here	full	55	55
+2026-12-15	gwili-railway-murder-mystery-trains	full	Dates 20 Mar, 25 Sep, 23 Oct, 6 Nov 2027; all indexed. Page states both £69.99 and £74.99.	
+2026-12-15	woodrows-coffee-shop-cinema-and-nights-brynmill	full	9	9
+2026-12-15	norton-house-hotel-what-s-on-mumbles	full	Whole page read. Tribute nights listed 18, 19 and 26 Dec only (25 Dec left out); Valentine's 14 Feb overnight package left out.	
