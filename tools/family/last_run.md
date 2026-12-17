@@ -1,58 +1,87 @@
-# Family refresh, Monday 14 December 2026 (Monday half)
+# Family refresh, Thursday 17 December 2026 (Thursday half)
 
-29 of 47 due sources were read in full or to their known limit. The run added 13 records (780 in the file, 479 current, 387 of the current ones marked indoors "in"), changed existing records and rolled 84 weekly records forward to at most 8 February; 105 records were touched in all and none removed. Main additions: Eventbrite Christmas sessions (West Cross, Clydach, Gorseinon, Burry Port, LUSH), Angry Birds Movie 3 at Gwyn Hall, Cinderella at the Lyric (December 2027, year taken from the running order as the page prints none), Vegan Fair, Margam Book Nook, Valleys Xtreme, Gwili Father's Day train. Firecrawl: 154 credits, 4 over the 150 limit. The artifact was republished and the website built from it.
+34 of 60 due sources were read in full or to their known limit. The run added 11 records (810 in the file, 499 current, 404 of the current ones marked indoors "in"), removed 1 and changed 43 others, including 34 weekly roll forwards. The artifact was republished and the website built from it. Firecrawl: 150 credits by the successful scrapes (the limit); five council pages errored.
+
+## Added
+Starry Night at Swansea Museum, Dylan Thomas Centre Snowball Trail, Poppies children's party (Burry Port), Jurassic Wild at the Grand (June and September 2027), On The Shoulders circus (Ffwrnes, April 2027), Hairspray at the Arena (January 2028), Animal Encounters at the Botanic Garden, ALN Grub Club (sold out), balance bike course, two Margam half term workshops.
+
+## Changed or removed
+Removed Gorseinon rhyme time (its page is a 404; the session may still run). Penllergare photo hunt extended to 31 December (it had dropped off). Cat in the Hat extra dates. West Cross disco sold out. Dylan Thomas clay workshop sold out. Wales National Pool Christmas splash sessions corrected. Penlan Fun Float 17 December added.
 
 ## Things to know
-- WebFetch raised permission requests that nobody answered, so the first round of readers stopped on most sources. A second round read the runbook's listed pages with Firecrawl, which this runbook allows for pages WebFetch cannot read. Setting the task to approve automatically, if the account allows it, would avoid this.
-- Link check: NOT done. 61 recently added records (31 pages) could not be re-fetched. Nothing removed.
-- Weekly records were rolled on their stated patterns without re-opening every src (Happity, library and Carmarthenshire records).
-- add_repo was not available; the existing clone has push access.
+- Link check: 36 of 53 source pages checked, 4 partly, 13 not. Nothing removed for being unreadable.
+- WebFetch often raised permission requests nobody answered. Automatic approval for the task would help.
+- NPT: first 500 of 2,455 entries read (to 3 March).
+- GirlyPop, Croeso and Actif Fun Floats caveats stay.
+- No dated Christmas camps found for Swans, Ospreys or Gymnastics Studios.
+- HOLS and OCCASIONS unchanged. Easter comes in next run or January.
+- source 39 (COAST calendar) now 404: consider removing it from sources.tsv.
+- Weekly records were rolled on stated patterns without re-opening every src.
+- Touring organisers: no new Swansea date. No organisers added. Indoor places not re-checked (not first run of month).
+- Dylan Thomas Snowball Trail days are Wednesday to Sunday less published closures.
 
-## Changes
-- NPT library club dates extended (to July where listed). Dick Whittington performance times corrected. Heatherton grotto times and price added. Dino Adventure price and end time added. Baby Sensory Penllergaer spring term added (12 February left out, inferred from half term). Pontarddulais gains a 2pm Monday rhyme time. Dobbies grotto: no bookable slots on 19, 20 and 24 December. Gower wassail 16 January is returns only.
-- GirlyPop caveat updated (Arena and Visit Swansea Bay still show 9 January). Croeso caveat kept. Amman Fun Floats caveat not re-checked.
-- Left out: Upside Down House (no opening days published), Penlan splash (listed under learner pool bookings), Candlelight concert and Clyne Boxing Day walk (no family wording), West End At Christmas (no age), school productions.
-- Added Eid al-Fitr to OCCASIONS (expected 9 March 2027, publicholidays.co.uk). HOLS unchanged. Easter comes in next month.
-- Swansea Bay News: no new family events. Touring organisers: no new Swansea date. Indoor places not re-checked (not the first run of the month). No organisers added. swansea.gov.uk environmental events pages were readable.
-
-## Occasions (non-weekly)
-Christmas holidays: 161. New Year: 14. Hen Galan: 4. Santes Dwynwen: 1. Lunar New Year: 1. Pancake Day: 0. February half term: 17. Eid al-Fitr: 0. St David's Day: 2. World Book Day: 0. Mothering Sunday: 1. Those under 3 were searched; organisers appear not to have published.
+## Occasions (non-weekly records)
+Christmas holidays: 169. New Year: 17. Hen Galan: 4. Santes Dwynwen: 1. Lunar New Year: 1. Pancake Day: 0. February half term: 20. Eid al-Fitr: 0. St David's Day: 2. World Book Day: 0. Mothering Sunday: 1. Low ones searched; organisers appear not to have published.
 Waiting list: Village Hotel Santa breakfast, Gwyn Hall Santa party.
 
-Babies and bumps: 76 records, 466 sessions in the next 8 weeks.
-Regulars: 151 records, 34 weekend sessions in the next 2 weekends (Christmas break).
+Babies and bumps: 73 records, 420 sessions in the next 8 weeks.
+Regulars: 169 weekly non-baby records, 38 weekend sessions in the next 2 weekends (Christmas break).
 
 ## Weekend check (non-baby)
-- Sat 19 Dec: 98 events
-- Sun 20 Dec: 74 events
-- Sat 26 Dec: 15 events
-- Sun 27 Dec: 18 events
+- Sat 19 Dec: 104 events
+- Sun 20 Dec: 80 events
+- Sat 26 Dec: 16 events
+- Sun 27 Dec: 19 events
 
 ## Leads not added
-Poppies Burry Port children's party 22 Dec; Woodman Mayals crafts 20 Dec; Craig-y-Nos yuletide fayre 19 Dec; Rhiw Bridgend crafts 22 and 23 Dec; Swansea Brick Festival 27 Feb (check if listed); Inspireu Gower children's sessions 19 and 20 Dec; Gwyn Hall extra Cat in the Hat dates and Jumanji from 23 Dec.
+- Jurassic Wild is in new[]: its Visit Swansea Bay page lists three date blocks (June and September 2027) and only a £53 front row price. Whoever reads Swansea Grand (source 19) should confirm dates and prices.
+- Swansea Christmas 2026 closures (https://www.visitswanseabay.com/swansea-christmas/christmas-at-our-cultural-venues/): Swansea Museum and Glynn Vivian closed 21 and 25 to 28 December and 1 January; Dylan Thomas Centre closed 21, 22, 25 to 29 December and 1 January; most libraries closed 25 to 29 December and 1 January, and many branches closed or half day on 24 and 31 December. Check weekly library and museum records against this.
+- Poppies, Burry Port also lists a New Year's Day event and Sleeping Beauty on Eventbrite; not opened.
+- The Ripple Effect family connection and wellness event, Nantgaredig, 8 February 2027 (https://www.eventbrite.co.uk/e/the-ripple-effect-family-connection-and-wellness-event-carmarthenshire-tickets-2006121663900): not opened, may be adult.
+- The Muppet Christmas Carol In Concert, Swansea Arena, Thu 2 December 2027 (https://www.swansea-arena.co.uk/shows/the-muppet-christmas-carol-in-concert): page states no age guidance, certificate or time, so not added under the family bar. Editor may judge it a family show.
+- The West End At Christmas, Ffwrnes Llanelli, 20 December 2.30pm, £28.50 and £26.50 (https://www.theatrausirgar.co.uk/en/shows/the-west-end-at-christmas): no age wording.
+- Swansea Grand list, no age wording: Welsh of the West End at Christmas 21 Dec, Mumbles A Cappella 20 Dec (Brangwyn Hall, includes youth choirs), G4 Christmas 22 Dec, Gordon Buchanan 9 Feb, Rhythm of the Dragon (Aber Taiko) 6 Mar.
+- Taliesin: WGYTC youth theatre, Swansea's Three Night Blitz, 12 and 13 February 2027; Wildwood film 25 January (certificate not checked).
+- Christmas camps searched: no dated Christmas 2026 camp found for Swansea City AFC Foundation (latest article found is old), Ospreys or Gymnastics Studios (only a 16 Jan 2027 club championships)
+- Ignore as not local: activitycamps (Bingham), get-communities-active (London), skillz4life (London), thegowerschool.co.uk (London)
+- Visit Bridgend, not added (no age or family statement): Glow Ho Ho Ho Disco 17 Dec, Christmas Story with Carols Maesteg 19 Dec (no time or venue), Betwixtmas history walk 29 Dec 11am
+- Singleton Park 2027: Singleton Live concerts (swanseabaynews.com/?p=135916); Songkick mirror lists Simply Red 20 Aug and Hannah Laing 21 Aug 2027
+- Christmas party, Volcano Theatre, 18 Dec 5pm (TicketSource): no family wording, event page not opened
+- Seashore Safari, Oxwich Bay, 21 Apr 2027 11.25am (TicketSource, Gower marine life): no family wording, event page not opened
+- Criw Cicio toddler football, Drefach near Llanelli, Saturdays to 19 Dec (discovercarmarthenshire): no times
+- Welsh Superstars of Wrestling, Gateway Resort, every holiday Thursday to 28 Dec, all ages, GBP5: labelled Half Term and Easter, so the Christmas run is unclear (would be 24 Dec)
 
 ## Ledger check
-Sources: 29 of 47 due sources read in full or as far as the site allows.
+Sources: 34 of 60 due sources read in full or as far as the site allows.
 Known limit: Freedom Leisure Swansea timetables, 6 centres (today only): today only
-ATTENTION: wwt.org.uk only partly read. landing page read; events page Load more not expanded
-ATTENTION: visitswanseabay.com only partly read (15 of 25). family list 15 of 25; RSS and sitemap not read
-ATTENTION: npt.gov.uk only partly read (1500 of 2481). pages 1-15 of 25, to 30 July 2027; credit limit
-ATTENTION: theatrausirgar.co.uk only partly read (94 of 94). all listings read; some possible family show pages not opened
-ATTENTION: ospreysrugby.com only partly read. current month fixtures only; camp news not read
-ATTENTION: Eventbrite browse pages only partly read. 2 of 9 browse pages; 8 event pages opened; 7 added
-ATTENTION: Libraries Wales events (rhyme times) only partly read. front page features only
-ATTENTION: gowerheritagecentre.co.uk only partly read. December calendar read; January view and bookpebble sessions not opened
-ATTENTION: swanseatheatre.co.uk only partly read (6 of 30). only 6 shows render
-ATTENTION: glynnvivian.co.uk only partly read. TicketSource renders one listing only
-ATTENTION: swanseaminster.org.uk only partly read. events page 404; diary and Midnight Mass PDFs not read
-ATTENTION: folly-farm.co.uk only partly read. Heatherton confirmed; Folly Farm not re-read
-ATTENTION: swansea.gov.uk only partly read. COAST calendar gone; council environmental pages read, 1 added
-ATTENTION: thelcswansea.com only partly read. centre, holiday fun and events pages read; bookpebble camp pages not read
-ATTENTION: discovercarmarthenshire.com only partly read (1 of 6). result pages 2 to 6 load by script
-ATTENTION: skiddle.com only partly read ( of 281). Christmas page redirects; first batch only
-ATTENTION: ticketsource.co.uk only partly read (22 of 22). theatre 22 of 22; crafts, arts, heritage not read
-ATTENTION: gwynhall.com only partly read (20 of 48). rest behind Load More; 1 added
-These 18 sources are first in the queue for the next run (tools/family/retry.tsv).
+Known limit: ospreysrugby.com: Ospreys in the Community ticket page: February half term camps (listed or covered) and adult fundraisers; no Christmas 2026 camp. Rugby camps page shows none. Fixtures not re-read
+ATTENTION: visitswanseabay.com only partly read. What's on page, Christmas blog (still the 2025 text, not used), sitemap, cultural venues pages and about 14 event pages. RSS not read (WebFetch permission request unanswered). Listing shows only the first results; status stays watch.
+ATTENTION: npt.gov.uk only partly read (499 of 2455). first 500 to 3 March read; later pages errored; March to July read 14 Dec
+ATTENTION: swanseabaynews.com only partly read. Swansea section page 1 read (12 stories to 16 December): no dated family events. Older pages not read; one WebSearch pass found nothing new.
+ATTENTION: visitswanseabay.com failed. Fireworks page not read (WebFetch refused, no credit spent)
+ATTENTION: gowerheritagecentre.co.uk only partly read ( of 35). Calendar view 30 Nov to 3 Jan read; nothing new (flour making is a 35 pound adult-style experience with no ages; cinema rentals). Willow workshops of 12 and 13 Dec cancelled, not listed. Later months not read
+ATTENTION: tickets.visitswanseabay.com only partly read (4 of 4 months (Dec 2026 to Mar 2027)). All four month lists read. Event pages load dates, times, price and age by script, so only the month lists date shows. Not listed, no family wording: G4 Christmas, Mumbles A Cappella, Welsh of the West End at Christmas, Gordon Buchanan, Rhythm of the Dragon; rest adult or not family. Snow White dates match. April 2027 onwards not opened.
+ATTENTION: swanseatheatre.co.uk only partly read (6 of 32). Only 6 of 32 shows render; nothing new for families (Candlelight, comedy/adult or already listed).
+ATTENTION: glynnvivian.co.uk only partly read. What's on page read; Saturday Family Art Club next session shown is 12 December (past), no January date yet. TicketSource calendar renders one listing.
+ATTENTION: taliesinartscentre.co.uk only partly read. Pages 1 to 3 read (to 24 Feb 2027); page 4 onwards not read (budget). No new family item taken from pages 1 to 3.
+ATTENTION: penllergare.org only partly read. news-events page not opened; same organiser covered through 37g
+ATTENTION: orielscience.co.uk only partly read. City centre venue page read (no dates after 19 Dec; closed 26 Dec; matches record). upcoming-events not read
+ATTENTION: letsgowiththechildren.co.uk only partly read (5 of 5). 5 entries; four match known events (Dobbies, Luminate, Snow White, Winter Wonderland). Room on the Broom 20 Nov to 10 Apr entry not opened (see leads)
+ATTENTION: westwalesfamilylife.co.uk only partly read. Filtered listing; nothing new in range
+ATTENTION: clynefarm.com only partly read. 2026 guide read, December items already listed. 2027 guide not read
+ATTENTION: visitwales.com only partly read. Swansea entries: Winter Wonderland (listed), British Art Show 10 and Half Marathon 2027 (leads)
+ATTENTION: ents24.com failed. Ents24 listing loads by script, nothing readable
+ATTENTION: swansea-arena.co.uk only partly read. Arena what's on listing read in full; ATG venue list says 35 shows, read about 29. Opened Hairspray (added), Muppet Christmas Carol in Concert (lead), GirlyPop on ATG. Zimmer vs Williams, Grease, Jersey Boys pages not opened.
+ATTENTION: zipworld.co.uk failed. Zip World pages not read (budget); Tower Grotto record not re-checked
+ATTENTION: Libraries Wales events (rhyme times) only partly read. /events/ gave error 500; home page read, today's Swansea items not opened
+ATTENTION: theatrausirgar.co.uk only partly read. Listing pages 1 to 3 read (to 9 April 2027); page 4 onwards not reread. Opened On The Shoulders (added) and West End At Christmas (lead).
+ATTENTION: swansea.gov.uk failed. page now returns 404 (page not found); consider removing from sources.tsv
+ATTENTION: thelcswansea.com only partly read. home, holiday fun and events pages read, no new dated events; bookpebble not read
+ATTENTION: discovercarmarthenshire.com only partly read. first page read; further pages load by script
+ATTENTION: skiddle.com only partly read (11 of 281). Kids filter read, 11 of 11 (10 listed, 1 is Cardiff); full 281 not read
+ATTENTION: ticketsource.co.uk only partly read. TicketSource home page read (top items per category); category pages not opened
+ATTENTION: gwynhall.com only partly read (20 of 46). Main list 20 of 46, live listings 20 of 24. Nothing new: Ebenezer and Jumanji are 12A; other live shows adult or listed.
+These 26 sources are first in the queue for the next run (tools/family/retry.tsv).
 
 ## Self-check
-- Added: 13. Pushed: yes (23e8b50 matched git ls-remote). Deployed: yes (Netlify deploy 6b1f87fdf2414e3cde856864 ready, commit 23e8b50).
+- Added: 11.

@@ -1,19 +1,27 @@
 id	schedule	name	url	status	page_total	read_count	note
-5	MON	wwt.org.uk	https://www.wwt.org.uk/wetland-centres/llanelli/whats-on/	partial		4	landing page read; events page Load more not expanded
-8	EVERY	visitswanseabay.com	https://www.visitswanseabay.com/whats-on/	partial	25	15	family list 15 of 25; RSS and sitemap not read
-9	EVERY	npt.gov.uk	https://www.npt.gov.uk/culture-and-tourism/whats-on-in-npt/	partial	2481	1500	pages 1-15 of 25, to 30 July 2027; credit limit
-11	MON	theatrausirgar.co.uk	https://www.theatrausirgar.co.uk/en/whats-on/	partial	94	94	all listings read; some possible family show pages not opened
-14	MON	ospreysrugby.com	https://www.ospreysrugby.com/	partial			current month fixtures only; camp news not read
-14b	EVERY	Eventbrite browse pages	https://www.eventbrite.co.uk/b/united-kingdom--swansea/family-and-education/	partial			2 of 9 browse pages; 8 event pages opened; 7 added
-B1	EVERY	Libraries Wales events (rhyme times)	https://llyfrgelloedd.cymru/	partial		3	front page features only
-18	THU	gowerheritagecentre.co.uk	https://www.gowerheritagecentre.co.uk/events/	partial		35	December calendar read; January view and bookpebble sessions not opened
-20	THU	swanseatheatre.co.uk	https://www.swanseatheatre.co.uk/shows	partial	30	6	only 6 shows render
-21	THU	glynnvivian.co.uk	https://www.glynnvivian.co.uk/	partial		1	TicketSource renders one listing only
-31	THU	swanseaminster.org.uk	https://swanseaminster.org.uk/	partial		0	events page 404; diary and Midnight Mass PDFs not read
-37d	THU	folly-farm.co.uk	https://www.folly-farm.co.uk/plan-your-day/whats-on/	partial			Heatherton confirmed; Folly Farm not re-read
-39	MONTHLY	swansea.gov.uk	https://www.swansea.gov.uk/article/23504/COAST---Children-and-young-people-events-calendar	partial			COAST calendar gone; council environmental pages read, 1 added
-42	MONTHLY	thelcswansea.com	https://www.thelcswansea.com/	partial			centre, holiday fun and events pages read; bookpebble camp pages not read
-45	MONTHLY	discovercarmarthenshire.com	https://www.discovercarmarthenshire.com/whats-on/	partial	6	1	result pages 2 to 6 load by script
-47	MONTHLY	skiddle.com	https://www.skiddle.com/whats-on/Swansea/	partial	281		Christmas page redirects; first batch only
-48	MONTHLY	ticketsource.co.uk	https://www.ticketsource.co.uk/whats-on/swansea	partial	22	22	theatre 22 of 22; crafts, arts, heritage not read
-49	MONTHLY	gwynhall.com	https://gwynhall.com/whats-on/	partial	48	20	rest behind Load More; 1 added
+8	EVERY	visitswanseabay.com	https://www.visitswanseabay.com/whats-on/	partial			What's on page, Christmas blog (still the 2025 text, not used), sitemap, cultural venues pages and about 14 event pages. RSS not read (WebFetch permission request unanswered). Listing shows only the first results; status stays watch.
+9	EVERY	npt.gov.uk	https://www.npt.gov.uk/culture-and-tourism/whats-on-in-npt/	partial	2455	499	first 500 to 3 March read; later pages errored; March to July read 14 Dec
+13	EVERY	swanseabaynews.com	https://swanseabaynews.com/category/news/in-your-area/swansea/	partial			Swansea section page 1 read (12 stories to 16 December): no dated family events. Older pages not read; one WebSearch pass found nothing new.
+17	THU	visitswanseabay.com	https://www.visitswanseabay.com/swansea-fireworks-display/	failed			Fireworks page not read (WebFetch refused, no credit spent)
+18	THU	gowerheritagecentre.co.uk	https://www.gowerheritagecentre.co.uk/events/	partial	35		Calendar view 30 Nov to 3 Jan read; nothing new (flour making is a 35 pound adult-style experience with no ages; cinema rentals). Willow workshops of 12 and 13 Dec cancelled, not listed. Later months not read
+19	THU	tickets.visitswanseabay.com	https://tickets.visitswanseabay.com/swanseagrandtheatre/website/EventList.aspx	partial	4 months (Dec 2026 to Mar 2027)	4	All four month lists read. Event pages load dates, times, price and age by script, so only the month lists date shows. Not listed, no family wording: G4 Christmas, Mumbles A Cappella, Welsh of the West End at Christmas, Gordon Buchanan, Rhythm of the Dragon; rest adult or not family. Snow White dates match. April 2027 onwards not opened.
+20	THU	swanseatheatre.co.uk	https://www.swanseatheatre.co.uk/shows	partial	32	6	Only 6 of 32 shows render; nothing new for families (Candlelight, comedy/adult or already listed).
+21	THU	glynnvivian.co.uk	https://www.glynnvivian.co.uk/	partial			What's on page read; Saturday Family Art Club next session shown is 12 December (past), no January date yet. TicketSource calendar renders one listing.
+22	THU	taliesinartscentre.co.uk	https://www.taliesinartscentre.co.uk/en/all-events	partial		30	Pages 1 to 3 read (to 24 Feb 2027); page 4 onwards not read (budget). No new family item taken from pages 1 to 3.
+23	THU	penllergare.org	https://penllergare.org/news-events/	partial			news-events page not opened; same organiser covered through 37g
+24	THU	orielscience.co.uk	https://www.orielscience.co.uk/city-centre-venue	partial			City centre venue page read (no dates after 19 Dec; closed 26 Dec; matches record). upcoming-events not read
+26	THU	letsgowiththechildren.co.uk	https://letsgowiththechildren.co.uk/events/swansea/	partial	5	5	5 entries; four match known events (Dobbies, Luminate, Snow White, Winter Wonderland). Room on the Broom 20 Nov to 10 Apr entry not opened (see leads)
+27	THU	westwalesfamilylife.co.uk	https://www.westwalesfamilylife.co.uk/whats-on-in-swansea/	partial		9	Filtered listing; nothing new in range
+28	THU	clynefarm.com	https://clynefarm.com/whats-on-in-swansea-in-2026/	partial			2026 guide read, December items already listed. 2027 guide not read
+33	THU	visitwales.com	https://www.visitwales.com/things-do/events	partial		24	Swansea entries: Winter Wonderland (listed), British Art Show 10 and Half Marathon 2027 (leads)
+34	THU	ents24.com	https://www.ents24.com/swansea-events/singleton-park	failed			Ents24 listing loads by script, nothing readable
+36	THU	swansea-arena.co.uk	https://www.swansea-arena.co.uk/whats-on	partial			Arena what's on listing read in full; ATG venue list says 35 shows, read about 29. Opened Hairspray (added), Muppet Christmas Carol in Concert (lead), GirlyPop on ATG. Zimmer vs Williams, Grease, Jersey Boys pages not opened.
+37f	THU	zipworld.co.uk	https://www.zipworld.co.uk/monsters-of-the-mine	failed			Zip World pages not read (budget); Tower Grotto record not re-checked
+B1	EVERY	Libraries Wales events (rhyme times)	https://llyfrgelloedd.cymru/	partial			/events/ gave error 500; home page read, today's Swansea items not opened
+11	MON	theatrausirgar.co.uk	https://www.theatrausirgar.co.uk/en/whats-on/	partial		60	Listing pages 1 to 3 read (to 9 April 2027); page 4 onwards not reread. Opened On The Shoulders (added) and West End At Christmas (lead).
+39	MONTHLY	swansea.gov.uk	https://www.swansea.gov.uk/article/23504/COAST---Children-and-young-people-events-calendar	failed			page now returns 404 (page not found); consider removing from sources.tsv
+42	MONTHLY	thelcswansea.com	https://www.thelcswansea.com/	partial			home, holiday fun and events pages read, no new dated events; bookpebble not read
+45	MONTHLY	discovercarmarthenshire.com	https://www.discovercarmarthenshire.com/whats-on/	partial			first page read; further pages load by script
+47	MONTHLY	skiddle.com	https://www.skiddle.com/whats-on/Swansea/	partial	281	11	Kids filter read, 11 of 11 (10 listed, 1 is Cardiff); full 281 not read
+48	MONTHLY	ticketsource.co.uk	https://www.ticketsource.co.uk/whats-on/swansea	partial			TicketSource home page read (top items per category); category pages not opened
+49	MONTHLY	gwynhall.com	https://gwynhall.com/whats-on/	partial	46	20	Main list 20 of 46, live listings 20 of 24. Nothing new: Ebenezer and Jumanji are 12A; other live shows adult or listed.

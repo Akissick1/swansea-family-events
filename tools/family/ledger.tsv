@@ -1,48 +1,59 @@
 id	schedule	name	url	status	page_total	read_count	note
-1	MON	museum.wales	https://museum.wales/swansea/whatson/	full	11	11	all events read; family ones already listed
-2	MON	plantasiaswansea.co.uk	https://www.plantasiaswansea.co.uk/whats-on/	full			Santa and his Elves already listed
-3	MON	oystermouthcastle.org.uk	https://oystermouthcastle.org.uk/whats-on	full	3	3	nothing new
-4	MON	margamcountrypark.co.uk	https://www.margamcountrypark.co.uk/whats-on/	full	5	5	all listed or adult
-5	MON	wwt.org.uk	https://www.wwt.org.uk/wetland-centres/llanelli/whats-on/	partial		4	landing page read; events page Load more not expanded
-6	MON	nationaltrust.org.uk	https://www.nationaltrust.org.uk/visit/wales/rhosili-and-south-gower-coast/events	full	0	0	page says no upcoming events
-7	EVERY	whatsoninswansea.com	https://www.whatsoninswansea.com/events/	full	1	1	already listed, price and time updated
-8	EVERY	visitswanseabay.com	https://www.visitswanseabay.com/whats-on/	partial	25	15	family list 15 of 25; RSS and sitemap not read
-9	EVERY	npt.gov.uk	https://www.npt.gov.uk/culture-and-tourism/whats-on-in-npt/	partial	2481	1500	pages 1-15 of 25, to 30 July 2027; credit limit
-10	MON	mumbles-pier.co.uk	https://mumbles-pier.co.uk/whats-on	full	5	5	already listed
-11	MON	theatrausirgar.co.uk	https://www.theatrausirgar.co.uk/en/whats-on/	partial	94	94	all listings read; some possible family show pages not opened
-12	MON	welshwildlife.org	https://www.welshwildlife.org/events	full	18	18	nothing new in area
-13	EVERY	swanseabaynews.com	https://swanseabaynews.com/category/news/in-your-area/swansea/	full	12	12	no new family events
-14	MON	ospreysrugby.com	https://www.ospreysrugby.com/	partial			current month fixtures only; camp news not read
-14a	MON	botanicgarden.wales	https://botanicgarden.wales/visit/whats-on/	full	15	15	family ones already listed
-14b	EVERY	Eventbrite browse pages	https://www.eventbrite.co.uk/b/united-kingdom--swansea/family-and-education/	partial			2 of 9 browse pages; 8 event pages opened; 7 added
-14c	MON	events.dobbies.com	https://events.dobbies.com/events-by-venue/?v=49	full	8	8	already listed
-14d	MON	pembreycountrypark.wales	https://www.pembreycountrypark.wales/whats-on/whats-on/	full	10	10	already listed or adult
-14e	MON	gwili-railway.co.uk	https://gwili-railway.co.uk/train-rides/	full			Fathers Day train added
-14f	MON	aberglasney.org	https://aberglasney.org/events-exhibitions/	full	5	5	carol service already listed
-14g	MON	woodrowscoffee.co.uk	https://www.woodrowscoffee.co.uk/tickets	full	9	9	family films already listed
-T1	EVERY	circus-zyair.co.uk	https://circus-zyair.co.uk/	full			no Wales dates
-T2	EVERY	studtsfunfairs.co.uk	https://www.studtsfunfairs.co.uk/events/index.html	full	4	4	Upside Down House has no opening days, not added
-T3	EVERY	swanseawinterwonderland.co.uk	https://swanseawinterwonderland.co.uk/opening-times/	full			matches listed
-T5	EVERY	visitswanseabay.com	https://www.visitswanseabay.com/swansea-christmas/christmas-parade/	full			no 2027 date
-T6	EVERY	visitswanseabay.com	https://www.visitswanseabay.com/swansea-prom/swansea-bay-rider/	full			no 2027 date
-T7	EVERY	swanseacitycentre.com	https://www.swanseacitycentre.com/events/christmasmarket	full		1	matches listed
-T9	EVERY	circus-starr.org.uk	https://www.circus-starr.org.uk/events/map/	full	20	20	no show in reach
-T10	EVERY	walesnationalairshow.com	https://www.walesnationalairshow.com/	full			24-25 July 2027 already listed
-B1	EVERY	Libraries Wales events (rhyme times)	https://llyfrgelloedd.cymru/	partial		3	front page features only
-B2	EVERY	NPT Bookstart song and rhyme	https://www.npt.gov.uk/libraries/learning-and-wellbeing/babies-and-toddlers/	full			weekly days unchanged
-B3	MON	Baby Sensory Swansea East timetable	https://www.babysensory.com/swanseaeast/timetable	full			no Mayhill or Ystradgynlais spring term
-B4	MON	Baby Sensory Swansea West timetable	https://www.babysensory.com/swanseawest/timetable	full			Penllergaer spring term published
-L1	EVERY	Freedom Leisure Swansea timetables, 6 centres (today only)	https://www.freedom-leisure.co.uk/centres/morriston-leisure-centre/timetables/	limited			today only
-L2	EVERY	Wales National Pool Swansea timetable	https://www.swanseabaysportspark.wales/opening-hours/	full			matches listed
-L3	MON	Celtic Leisure pool programmes (Aberavon, Neath)	https://celticleisure.org/swimming/	full			PDF links unchanged
-18	THU	gowerheritagecentre.co.uk	https://www.gowerheritagecentre.co.uk/events/	partial		35	December calendar read; January view and bookpebble sessions not opened
-20	THU	swanseatheatre.co.uk	https://www.swanseatheatre.co.uk/shows	partial	30	6	only 6 shows render
-21	THU	glynnvivian.co.uk	https://www.glynnvivian.co.uk/	partial		1	TicketSource renders one listing only
-31	THU	swanseaminster.org.uk	https://swanseaminster.org.uk/	partial		0	events page 404; diary and Midnight Mass PDFs not read
-37d	THU	folly-farm.co.uk	https://www.folly-farm.co.uk/plan-your-day/whats-on/	partial			Heatherton confirmed; Folly Farm not re-read
-39	MONTHLY	swansea.gov.uk	https://www.swansea.gov.uk/article/23504/COAST---Children-and-young-people-events-calendar	partial			COAST calendar gone; council environmental pages read, 1 added
-42	MONTHLY	thelcswansea.com	https://www.thelcswansea.com/	partial			centre, holiday fun and events pages read; bookpebble camp pages not read
-45	MONTHLY	discovercarmarthenshire.com	https://www.discovercarmarthenshire.com/whats-on/	partial	6	1	result pages 2 to 6 load by script
-47	MONTHLY	skiddle.com	https://www.skiddle.com/whats-on/Swansea/	partial	281		Christmas page redirects; first batch only
-48	MONTHLY	ticketsource.co.uk	https://www.ticketsource.co.uk/whats-on/swansea	partial	22	22	theatre 22 of 22; crafts, arts, heritage not read
-49	MONTHLY	gwynhall.com	https://gwynhall.com/whats-on/	partial	48	20	rest behind Load More; 1 added
+7	EVERY	whatsoninswansea.com	https://www.whatsoninswansea.com/events/	todo			
+8	EVERY	visitswanseabay.com	https://www.visitswanseabay.com/whats-on/	todo			
+9	EVERY	npt.gov.uk	https://www.npt.gov.uk/culture-and-tourism/whats-on-in-npt/	todo			
+13	EVERY	swanseabaynews.com	https://swanseabaynews.com/category/news/in-your-area/swansea/	todo			
+14b	EVERY	Eventbrite browse pages	https://www.eventbrite.co.uk/b/united-kingdom--swansea/family-and-education/	todo			
+15	THU	parkrun.org.uk	https://www.parkrun.org.uk/swanseaprom-juniors/	todo			
+16	THU	parkrun.org.uk	https://www.parkrun.org.uk/swanseabay/	todo			
+17	THU	visitswanseabay.com	https://www.visitswanseabay.com/swansea-fireworks-display/	todo			
+18	THU	gowerheritagecentre.co.uk	https://www.gowerheritagecentre.co.uk/events/	todo			
+19	THU	tickets.visitswanseabay.com	https://tickets.visitswanseabay.com/swanseagrandtheatre/website/EventList.aspx	todo			
+20	THU	swanseatheatre.co.uk	https://www.swanseatheatre.co.uk/shows	todo			
+21	THU	glynnvivian.co.uk	https://www.glynnvivian.co.uk/	todo			
+22	THU	taliesinartscentre.co.uk	https://www.taliesinartscentre.co.uk/en/all-events	todo			
+23	THU	penllergare.org	https://penllergare.org/news-events/	todo			
+24	THU	orielscience.co.uk	https://www.orielscience.co.uk/city-centre-venue	todo			
+25	THU	dylanthomasbirthplace.com	https://www.dylanthomasbirthplace.com/events/	todo			
+26	THU	letsgowiththechildren.co.uk	https://letsgowiththechildren.co.uk/events/swansea/	todo			
+27	THU	westwalesfamilylife.co.uk	https://www.westwalesfamilylife.co.uk/whats-on-in-swansea/	todo			
+28	THU	clynefarm.com	https://clynefarm.com/whats-on-in-swansea-in-2026/	todo			
+29	THU	screamtime.co.uk	https://screamtime.co.uk/family/	todo			
+30	THU	swansea.ac.uk	https://www.swansea.ac.uk/swansea-science-festival/	todo			
+31	THU	swanseaminster.org.uk	https://swanseaminster.org.uk/	todo			
+32	THU	cadw.gov.wales	https://cadw.gov.wales/visit/whats-on/find-a-cadw-event	todo			
+33	THU	visitwales.com	https://www.visitwales.com/things-do/events	todo			
+34	THU	ents24.com	https://www.ents24.com/swansea-events/singleton-park	todo			
+35	THU	songkick.com	https://www.songkick.com/venues/16114-singleton-park	todo			
+36	THU	swansea-arena.co.uk	https://www.swansea-arena.co.uk/whats-on	todo			
+37	THU	school-term-dates.co.uk	https://school-term-dates.co.uk/wales/swansea-school-term-dates/	todo			
+37a	THU	pontardaweartscentre.com	https://pontardaweartscentre.com/	todo			
+37b	THU	freedom-leisure.co.uk	https://www.freedom-leisure.co.uk/news/swansea-school-holidays/	todo			
+37c	THU	showcaveschristmas.co.uk	https://showcaveschristmas.co.uk/before-you-visit.php	todo			
+37d	THU	folly-farm.co.uk	https://www.folly-farm.co.uk/plan-your-day/whats-on/	todo			
+37e	THU	bunkersuk.com	https://bunkersuk.com/location/swansea/	todo			
+37f	THU	zipworld.co.uk	https://www.zipworld.co.uk/monsters-of-the-mine	todo			
+37g	THU	penllergare.org	https://penllergare.org/whatson/	todo			
+37h	THU	visitbridgend.co.uk	https://www.visitbridgend.co.uk/whats-on	todo			
+T1	EVERY	circus-zyair.co.uk	https://circus-zyair.co.uk/	todo			
+T2	EVERY	studtsfunfairs.co.uk	https://www.studtsfunfairs.co.uk/events/index.html	todo			
+T3	EVERY	swanseawinterwonderland.co.uk	https://swanseawinterwonderland.co.uk/opening-times/	todo			
+T5	EVERY	visitswanseabay.com	https://www.visitswanseabay.com/swansea-christmas/christmas-parade/	todo			
+T6	EVERY	visitswanseabay.com	https://www.visitswanseabay.com/swansea-prom/swansea-bay-rider/	todo			
+T7	EVERY	swanseacitycentre.com	https://www.swanseacitycentre.com/events/christmasmarket	todo			
+T9	EVERY	circus-starr.org.uk	https://www.circus-starr.org.uk/events/map/	todo			
+T10	EVERY	walesnationalairshow.com	https://www.walesnationalairshow.com/	todo			
+B1	EVERY	Libraries Wales events (rhyme times)	https://llyfrgelloedd.cymru/	todo			
+B2	EVERY	NPT Bookstart song and rhyme	https://www.npt.gov.uk/libraries/learning-and-wellbeing/babies-and-toddlers/	todo			
+L1	EVERY	Freedom Leisure Swansea timetables, 6 centres (today only)	https://www.freedom-leisure.co.uk/centres/morriston-leisure-centre/timetables/	todo			
+L2	EVERY	Wales National Pool Swansea timetable	https://www.swanseabaysportspark.wales/opening-hours/	todo			
+P2	THU	Stagecoach Bridgend and Cowbridge	https://www.stagecoach.co.uk/bridgend	todo			
+P3	THU	Stagecoach Carmarthen	https://www.stagecoach.co.uk/carmarthen	todo			
+P7	THU	Brave Arts Theatre Company classes	https://app.classmanager.com/classes/brave-arts-theatre-company	todo			
+11	MON	theatrausirgar.co.uk	https://www.theatrausirgar.co.uk/en/whats-on/	todo			carried over: Listing pages 1 to 3 read (to 9 April 2027); page 4 onwards not reread. Opened On The Shoulders (added) and West End At Christmas (lead).
+39	MONTHLY	swansea.gov.uk	https://www.swansea.gov.uk/article/23504/COAST---Children-and-young-people-events-calendar	todo			carried over: page now returns 404 (page not found); consider removing from sources.tsv
+42	MONTHLY	thelcswansea.com	https://www.thelcswansea.com/	todo			carried over: home, holiday fun and events pages read, no new dated events; bookpebble not read
+45	MONTHLY	discovercarmarthenshire.com	https://www.discovercarmarthenshire.com/whats-on/	todo			carried over: first page read; further pages load by script
+47	MONTHLY	skiddle.com	https://www.skiddle.com/whats-on/Swansea/	todo			carried over: Kids filter read, 11 of 11 (10 listed, 1 is Cardiff); full 281 not read
+48	MONTHLY	ticketsource.co.uk	https://www.ticketsource.co.uk/whats-on/swansea	todo			carried over: TicketSource home page read (top items per category); category pages not opened
+49	MONTHLY	gwynhall.com	https://gwynhall.com/whats-on/	todo			carried over: Main list 20 of 46, live listings 20 of 24. Nothing new: Ebenezer and Jumanji are 12A; other live shows adult or listed.
