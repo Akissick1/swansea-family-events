@@ -84,4 +84,4 @@ ATTENTION: gwynhall.com only partly read (20 of 46). Main list 20 of 46, live li
 These 26 sources are first in the queue for the next run (tools/family/retry.tsv).
 
 ## Self-check
-- Added: 11.
+- Added: 11. Pushed: yes (23ca094 matched git ls-remote). Deployed: yes (Netlify deploy 6b237cb33689658da10b2e1b ready, commit 23ca094).
