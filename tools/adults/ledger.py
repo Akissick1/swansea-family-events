@@ -1,4 +1,4 @@
-"""Run ledger for the Grown-Ups refresh (Tuesdays and Fridays). Same idea as tools/family/ledger.py:
+"""Run ledger for the Grown-Ups refresh (Tuesdays, Fridays and Sundays). Same idea as tools/family/ledger.py:
 every source that is due gets a line, and the run cannot call itself finished while any due line is
 unread, part-read, failed or blocked. Anything not read in full goes first on the next run.
 
@@ -30,6 +30,8 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 SOURCES = os.path.join(HERE, "sources_split.json")
 LEDGER = os.path.join(HERE, "ledger.tsv")
 RETRY = os.path.join(HERE, "retry.tsv")
+DEFERRED = os.path.join(HERE, "deferred.tsv")
+CARRY_CAP = 40  # most carried-over sources taken into one run (added 23 Dec 2026, three runs a week)
 HISTORY = os.path.join(HERE, "source_history.tsv")
 COLS = ["id", "half", "name", "url", "status", "page_total", "read_count", "note"]
 EVERY_RUN = re.compile(r"mumbles\.life|swansea-arena\.co\.uk|swanseascoop\.com")
@@ -63,8 +65,14 @@ def sources():
 
 
 def todays_half(day):
-    # Tuesday covers Tue, Wed, Thu; Friday covers Fri to Mon
-    return "Tuesday" if day.weekday() in (1, 2, 3) else "Friday"
+    # Three runs a week (from 23 Dec 2026): Tuesday covers Tue to Thu, Friday covers Fri and Sat,
+    # Sunday covers Sun and Mon
+    wd = day.weekday()
+    if wd in (1, 2, 3):
+        return "Tuesday"
+    if wd in (4, 5):
+        return "Friday"
+    return "Sunday"
 
 
 def plan(day):
@@ -72,10 +80,17 @@ def plan(day):
     src = sources()
     by_id = {s["id"]: s for s in src}
     due, ids = [], set()
+    deferred = []
+    carried = 0
     for r in read(RETRY):  # carried over first
         s = by_id.get(r["id"])
         if not s or r["id"] in ids:
             continue
+        if carried >= CARRY_CAP:  # keep a run to a sensible size; the rest wait for the next run
+            deferred.append(dict(s, status="todo", page_total="", read_count="", note=r.get("note", "")))
+            ids.add(r["id"])
+            continue
+        carried += 1
         due.append(dict(s, status="todo", page_total="", read_count="", note="carried over: " + r.get("note", "")))
         ids.add(r["id"])
     for s in src:
@@ -92,7 +107,8 @@ def plan(day):
             due.append(dict(s, status="todo", page_total="", read_count="", note="stale: not read in full for 14 days"))
             ids.add(s["id"])
     write(LEDGER, due, COLS)
-    print(f"{day} {half} half: {len(due)} sources due")
+    write(DEFERRED, deferred, COLS)
+    print(f"{day} {half} half: {len(due)} sources due ({len(deferred)} more carried over wait for later runs)")
     for d in due:
         print(f"  {d['id']} [{d['half']}] {d['name']}  {d['url']}  {d['note']}")
 
@@ -179,7 +195,8 @@ def check(page, prev=None):
         hist.append({"date": today, "id": r["id"], "status": r["status"],
                      "page_total": r["page_total"], "read_count": r["read_count"]})
     write(HISTORY, hist[-3000:], ["date", "id", "status", "page_total", "read_count"])
-    write(RETRY, bad, COLS)
+    later = [r for r in read(DEFERRED) if r["id"] not in {b["id"] for b in bad}]
+    write(RETRY, bad + later, COLS)
     print(f"Sources: {len(rows) - len(bad)} of {len(rows)} due sources read in full or as far as the site allows.")
     for r in limited:
         print(f"Known limit: {r['name']}: {r['note']}")
