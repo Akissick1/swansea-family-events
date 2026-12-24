@@ -1,6 +1,6 @@
 # Family refresh, Thursday 24 December 2026 (Thursday half)
 
-Only 5 of 58 due sources were read in full; 53 are queued for the next run. WebFetch needed approval that nobody answered, so the run used Firecrawl for the main sources. It added 7 records (817 in the file, 385 current, 320 of those marked indoors "in"), rolled 138 weekly records to 18 February, and added the Easter holidays (22 March to 2 April 2027) to HOLS and OCCASIONS. The artifact was republished and the website built from it. Firecrawl: about 75 credits (limit 150).
+Only 5 of 58 due sources were read in full; 53 are queued for the next run. WebFetch needed approval that nobody answered, so the run used Firecrawl, but it stopped early with most of the credit budget unused. The unread sources were not blocked: most were never tried. It added 7 records (817 in the file, 385 current, 320 of those marked indoors "in"), rolled 138 weekly records to 18 February, and added the Easter holidays (22 March to 2 April 2027) to HOLS and OCCASIONS. The artifact was republished and the website built from it. Firecrawl: about 45 credits (limit 150; first reported as about 75, corrected after counting).
 
 ## Added
 Welsh Song and Rhyme at Pontardawe Library (7 Jan, 4 Feb), Discover Birds and Deer and Junior Photography Walk at Margam (8 and 9 Feb half term), two LUSH Swansea bath bomb workshops (30 Dec; Saturdays in January), Christmas Eve Santa at Gower Retreats, The Ripple Effect family event at Nantgaredig (8 Feb).
