@@ -474,8 +474,8 @@
   {
     "n": "Tŷ Tawe",
     "u": "https://www.tytawe.cymru/",
-    "s": "blocked",
-    "note": "17 November: the address no longer resolves. Its gigs come through Songkick.",
+    "s": "watch",
+    "note": "17 November: the address no longer resolves. Its gigs come through Songkick. Failed 27 Dec: site unreachable.",
     "group": "swansea",
     "half": "Sunday"
   },
@@ -602,8 +602,8 @@
   {
     "n": "Planet Rockstock",
     "u": "https://www.planetrockstock.com/",
-    "s": "blocked",
-    "note": "Site now redirects to the Planet Rock radio home page (6 November); its date comes through Songkick.",
+    "s": "watch",
+    "note": "Site now redirects to the Planet Rock radio home page (6 November); its date comes through Songkick. Failed 27 Dec: site unreachable.",
     "group": "nearby",
     "half": "Tuesday"
   },
@@ -957,6 +957,38 @@
     "s": "live",
     "note": "Added 11 December 2026: venue pages read when category pages do not.",
     "group": "swansea",
+    "half": "Sunday"
+  },
+  {
+    "n": "Ticketsource Glynn Vivian",
+    "u": "https://www.ticketsource.com/glynnvivian",
+    "s": "live",
+    "note": "Ticketed Glynn Vivian workshops with dates and availability.",
+    "group": "swansea",
+    "half": "Sunday"
+  },
+  {
+    "n": "Swansea Scoop events calendar",
+    "u": "https://events.swanseascoop.com/",
+    "s": "live",
+    "note": "Dated local events with times, venues and free tags.",
+    "group": "swansea",
+    "half": "Sunday"
+  },
+  {
+    "n": "Pontardawe Arts Centre events archive",
+    "u": "https://pontardaweartscentre.com/events/",
+    "s": "live",
+    "note": "Dated event archive pages with all shows.",
+    "group": "swansea",
+    "half": "Sunday"
+  },
+  {
+    "n": "Wales Millennium Centre what's on",
+    "u": "https://www.wmc.org.uk/en/whats-on",
+    "s": "live",
+    "note": "Lists BBC NOW concerts and other dated adult events in Cardiff.",
+    "group": "touring",
     "half": "Sunday"
   }
 ]
