@@ -1,59 +1,79 @@
 id	schedule	name	url	status	page_total	read_count	note
-7	EVERY	whatsoninswansea.com	https://www.whatsoninswansea.com/events/	full	1	1	page lists 1 event (Dinosaur Adventure Live, 30 Mar 2027, already listed)
-8	EVERY	visitswanseabay.com	https://www.visitswanseabay.com/whats-on/	partial			Featured events only via Firecrawl: Winter Wonderland, Simply Red, Hannah Laing; no new family dates; sitemap, blog guides, RSS not read
-9	EVERY	npt.gov.uk	https://www.npt.gov.uk/culture-and-tourism/whats-on-in-npt/	full	2615	2615	6 pages of 500 read; 3 added (Welsh rhyme, 2 Margam half term); library clubs already listed
-13	EVERY	swanseabaynews.com	https://swanseabaynews.com/category/news/in-your-area/swansea/	partial			First page of headlines read, no family events; later pages and article text not opened
-14b	EVERY	Eventbrite browse pages	https://www.eventbrite.co.uk/b/united-kingdom--swansea/family-and-education/	partial	9	8	8 of 9 browse pages read; halloween page skipped (past); LUSH x2, Gower Santa, Ripple Effect added
-15	THU	parkrun.org.uk	https://www.parkrun.org.uk/swanseaprom-juniors/	failed			Not read this run: WebFetch needed approval that nobody answered and the run went to Firecrawl for the main sources only
-16	THU	parkrun.org.uk	https://www.parkrun.org.uk/swanseabay/	failed			Not read this run: WebFetch needed approval that nobody answered and the run went to Firecrawl for the main sources only
-17	THU	visitswanseabay.com	https://www.visitswanseabay.com/swansea-fireworks-display/	failed			Not read this run: WebFetch needed approval that nobody answered and the run went to Firecrawl for the main sources only
-18	THU	gowerheritagecentre.co.uk	https://www.gowerheritagecentre.co.uk/events/	failed			Not read this run: WebFetch needed approval that nobody answered and the run went to Firecrawl for the main sources only
-19	THU	tickets.visitswanseabay.com	https://tickets.visitswanseabay.com/swanseagrandtheatre/website/EventList.aspx	partial			January and February 2027 months read; December not reopened; no new family shows
-20	THU	swanseatheatre.co.uk	https://www.swanseatheatre.co.uk/shows	partial			Page 1 of 31 shows skimmed; no new family shows spotted
-21	THU	glynnvivian.co.uk	https://www.glynnvivian.co.uk/	partial			Home page read, no dated family events seen; exhibitions and family pages not opened
-22	THU	taliesinartscentre.co.uk	https://www.taliesinartscentre.co.uk/en/all-events	partial			Page 1 only; Annie Jr already listed; later pages not read
-23	THU	penllergare.org	https://penllergare.org/news-events/	failed			Not read this run: WebFetch needed approval that nobody answered and the run went to Firecrawl for the main sources only
-24	THU	orielscience.co.uk	https://www.orielscience.co.uk/city-centre-venue	partial			upcoming-events page shows past events only; city-centre venue page not read
-25	THU	dylanthomasbirthplace.com	https://www.dylanthomasbirthplace.com/events/	full	1	1	Page says 2027 programme still being planned; no upcoming events; A Child's Christmas in Wales sold out and past
-26	THU	letsgowiththechildren.co.uk	https://letsgowiththechildren.co.uk/events/swansea/	partial			Page fetched, listing not parsed this run
-27	THU	westwalesfamilylife.co.uk	https://www.westwalesfamilylife.co.uk/whats-on-in-swansea/	partial	8	8	Featured list of 8 read, all already listed; filters and further pages not opened
-28	THU	clynefarm.com	https://clynefarm.com/whats-on-in-swansea-in-2026/	failed			Not read this run: WebFetch needed approval that nobody answered and the run went to Firecrawl for the main sources only
-29	THU	screamtime.co.uk	https://screamtime.co.uk/family/	failed			Not read this run: WebFetch needed approval that nobody answered and the run went to Firecrawl for the main sources only
-30	THU	swansea.ac.uk	https://www.swansea.ac.uk/swansea-science-festival/	failed			Not read this run: WebFetch needed approval that nobody answered and the run went to Firecrawl for the main sources only
-31	THU	swanseaminster.org.uk	https://swanseaminster.org.uk/	failed			Not read this run: WebFetch needed approval that nobody answered and the run went to Firecrawl for the main sources only
-32	THU	cadw.gov.wales	https://cadw.gov.wales/visit/whats-on/find-a-cadw-event	failed			Not read this run: WebFetch needed approval that nobody answered and the run went to Firecrawl for the main sources only
-33	THU	visitwales.com	https://www.visitwales.com/things-do/events	failed			Not read this run: WebFetch needed approval that nobody answered and the run went to Firecrawl for the main sources only
-34	THU	ents24.com	https://www.ents24.com/swansea-events/singleton-park	failed			Not read this run: WebFetch needed approval that nobody answered and the run went to Firecrawl for the main sources only
-35	THU	songkick.com	https://www.songkick.com/venues/16114-singleton-park	failed			Not read this run: WebFetch needed approval that nobody answered and the run went to Firecrawl for the main sources only
-36	THU	swansea-arena.co.uk	https://www.swansea-arena.co.uk/whats-on	partial			Listing names read; Disney Princess and Hairspray already listed; show pages and age lines not opened
-37	THU	school-term-dates.co.uk	https://school-term-dates.co.uk/wales/swansea-school-term-dates/	full	1	1	Easter holidays 22 Mar to 2 Apr 2027 and half term 8 to 12 Feb confirmed
-37a	THU	pontardaweartscentre.com	https://pontardaweartscentre.com/	failed			Not read this run: WebFetch needed approval that nobody answered and the run went to Firecrawl for the main sources only
-37b	THU	freedom-leisure.co.uk	https://www.freedom-leisure.co.uk/news/swansea-school-holidays/	partial			Page is the October half term post, out of date; centre timetables not read
-37c	THU	showcaveschristmas.co.uk	https://showcaveschristmas.co.uk/before-you-visit.php	failed			Not read this run: WebFetch needed approval that nobody answered and the run went to Firecrawl for the main sources only
-37d	THU	folly-farm.co.uk	https://www.folly-farm.co.uk/plan-your-day/whats-on/	partial			Folly Farm page shows Santa grotto to 20 Dec only; nothing for the window
-37e	THU	bunkersuk.com	https://bunkersuk.com/location/swansea/	failed			Not read this run: WebFetch needed approval that nobody answered and the run went to Firecrawl for the main sources only
-37f	THU	zipworld.co.uk	https://www.zipworld.co.uk/monsters-of-the-mine	failed			Not read this run: WebFetch needed approval that nobody answered and the run went to Firecrawl for the main sources only
-37g	THU	penllergare.org	https://penllergare.org/whatson/	partial			Top of list read to 23 January; Antur Bach, Plant Hunt, Photo Hunt, Wildlife Walk already listed; later items not read
-37h	THU	visitbridgend.co.uk	https://www.visitbridgend.co.uk/whats-on	failed			Not read this run: WebFetch needed approval that nobody answered and the run went to Firecrawl for the main sources only
-T1	EVERY	circus-zyair.co.uk	https://circus-zyair.co.uk/	failed			Not read this run: WebFetch needed approval that nobody answered and the run went to Firecrawl for the main sources only
-T2	EVERY	studtsfunfairs.co.uk	https://www.studtsfunfairs.co.uk/events/index.html	failed			Not read this run: WebFetch needed approval that nobody answered and the run went to Firecrawl for the main sources only
-T3	EVERY	swanseawinterwonderland.co.uk	https://swanseawinterwonderland.co.uk/opening-times/	full	1	1	Opening times read; Winterland record already covers it
-T5	EVERY	visitswanseabay.com	https://www.visitswanseabay.com/swansea-christmas/christmas-parade/	failed			Not read this run: WebFetch needed approval that nobody answered and the run went to Firecrawl for the main sources only
-T6	EVERY	visitswanseabay.com	https://www.visitswanseabay.com/swansea-prom/swansea-bay-rider/	failed			Not read this run: WebFetch needed approval that nobody answered and the run went to Firecrawl for the main sources only
-T7	EVERY	swanseacitycentre.com	https://www.swanseacitycentre.com/events/christmasmarket	failed			Not read this run: WebFetch needed approval that nobody answered and the run went to Firecrawl for the main sources only
-T9	EVERY	circus-starr.org.uk	https://www.circus-starr.org.uk/events/map/	failed			Not read this run: WebFetch needed approval that nobody answered and the run went to Firecrawl for the main sources only
-T10	EVERY	walesnationalairshow.com	https://www.walesnationalairshow.com/	failed			Not read this run: WebFetch needed approval that nobody answered and the run went to Firecrawl for the main sources only
-B1	EVERY	Libraries Wales events (rhyme times)	https://llyfrgelloedd.cymru/	partial			Weekly rhyme records rolled forward on stated patterns, source pages not reopened this run
-B2	EVERY	NPT Bookstart song and rhyme	https://www.npt.gov.uk/libraries/learning-and-wellbeing/babies-and-toddlers/	partial			Weekly rhyme records rolled forward on stated patterns, source pages not reopened this run
-L1	EVERY	Freedom Leisure Swansea timetables, 6 centres (today only)	https://www.freedom-leisure.co.uk/centres/morriston-leisure-centre/timetables/	failed			Not read this run: WebFetch needed approval that nobody answered and the run went to Firecrawl for the main sources only
-L2	EVERY	Wales National Pool Swansea timetable	https://www.swanseabaysportspark.wales/opening-hours/	partial			Festive opening hours read; Free Splash and Family Fun table on the timetable tab not found in the text
-P2	THU	Stagecoach Bridgend and Cowbridge	https://www.stagecoach.co.uk/bridgend	failed			Not read this run: WebFetch needed approval that nobody answered and the run went to Firecrawl for the main sources only
-P3	THU	Stagecoach Carmarthen	https://www.stagecoach.co.uk/carmarthen	failed			Not read this run: WebFetch needed approval that nobody answered and the run went to Firecrawl for the main sources only
-P7	THU	Brave Arts Theatre Company classes	https://app.classmanager.com/classes/brave-arts-theatre-company	failed			Not read this run: WebFetch needed approval that nobody answered and the run went to Firecrawl for the main sources only
-11	MON	theatrausirgar.co.uk	https://www.theatrausirgar.co.uk/en/whats-on/	partial			Page 1 read (to late February, all already listed); later pages not read
-39	MONTHLY	swansea.gov.uk	https://www.swansea.gov.uk/article/23504/COAST---Children-and-young-people-events-calendar	failed			Not read this run: WebFetch needed approval that nobody answered and the run went to Firecrawl for the main sources only
-42	MONTHLY	thelcswansea.com	https://www.thelcswansea.com/	failed			Not read this run: WebFetch needed approval that nobody answered and the run went to Firecrawl for the main sources only
-45	MONTHLY	discovercarmarthenshire.com	https://www.discovercarmarthenshire.com/whats-on/	failed			Not read this run: WebFetch needed approval that nobody answered and the run went to Firecrawl for the main sources only
-47	MONTHLY	skiddle.com	https://www.skiddle.com/whats-on/Swansea/	failed			Not read this run: WebFetch needed approval that nobody answered and the run went to Firecrawl for the main sources only
-48	MONTHLY	ticketsource.co.uk	https://www.ticketsource.co.uk/whats-on/swansea	failed			Not read this run: WebFetch needed approval that nobody answered and the run went to Firecrawl for the main sources only
-49	MONTHLY	gwynhall.com	https://gwynhall.com/whats-on/	failed			Not read this run: WebFetch needed approval that nobody answered and the run went to Firecrawl for the main sources only
+1	MON	museum.wales	https://museum.wales/swansea/whatson/	full	8	8	Museum pages read
+2	MON	plantasiaswansea.co.uk	https://www.plantasiaswansea.co.uk/whats-on/	full	4	4	Plantasia
+3	MON	oystermouthcastle.org.uk	https://oystermouthcastle.org.uk/whats-on	full	3	3	Oystermouth
+4	MON	margamcountrypark.co.uk	https://www.margamcountrypark.co.uk/whats-on/	full	7	7	Margam, St Davids Day added
+5	MON	wwt.org.uk	https://www.wwt.org.uk/wetland-centres/llanelli/whats-on/	full	4	4	WWT
+6	MON	nationaltrust.org.uk	https://www.nationaltrust.org.uk/visit/wales/rhosili-and-south-gower-coast/events	full	0	0	NT Rhosili no upcoming events
+7	EVERY	whatsoninswansea.com	https://www.whatsoninswansea.com/events/	full	1	1	Whats on in Swansea
+8	EVERY	visitswanseabay.com	https://www.visitswanseabay.com/whats-on/	partial	0	0	VSB featured only
+9	EVERY	npt.gov.uk	https://www.npt.gov.uk/culture-and-tourism/whats-on-in-npt/	partial	2613	396	NPT pages 1 to 4 at size 100; pages 5 and 6 failed twice
+10	MON	mumbles-pier.co.uk	https://mumbles-pier.co.uk/whats-on	full	0	0	Mumbles Pier no events
+11	MON	theatrausirgar.co.uk	https://www.theatrausirgar.co.uk/en/whats-on/	full	70	70	Theatrau Sir Gar pages 1 to 3
+12	MON	welshwildlife.org	https://www.welshwildlife.org/events	full	19	19	Welsh Wildlife Trust, none in range
+13	EVERY	swanseabaynews.com	https://swanseabaynews.com/category/news/in-your-area/swansea/	partial	0	0	Swansea Bay News first page only
+14	MON	ospreysrugby.com	https://www.ospreysrugby.com/	full	0	0	Ospreys, nothing family
+14a	MON	botanicgarden.wales	https://botanicgarden.wales/visit/whats-on/	full	10	10	Botanic Garden
+14b	EVERY	Eventbrite browse pages	https://www.eventbrite.co.uk/b/united-kingdom--swansea/family-and-education/	full	9	9	Eventbrite 9 of 9
+14c	MON	events.dobbies.com	https://events.dobbies.com/events-by-venue/?v=49	full	1	1	Dobbies
+14d	MON	pembreycountrypark.wales	https://www.pembreycountrypark.wales/whats-on/whats-on/	full	9	9	Pembrey
+14e	MON	gwili-railway.co.uk	https://gwili-railway.co.uk/train-rides/	full	6	6	Gwili
+14f	MON	aberglasney.org	https://aberglasney.org/events-exhibitions/	full	2	2	Aberglasney, adult
+14g	MON	woodrowscoffee.co.uk	https://www.woodrowscoffee.co.uk/tickets	partial	0	0	Woodrows tickets page shows past events only
+T1	EVERY	circus-zyair.co.uk	https://circus-zyair.co.uk/	full	5	5	Circus Zyair, 2027 dates outside area
+T2	EVERY	studtsfunfairs.co.uk	https://www.studtsfunfairs.co.uk/events/index.html	full	4	4	Studts
+T3	EVERY	swanseawinterwonderland.co.uk	https://swanseawinterwonderland.co.uk/opening-times/	full	1	1	Winter Wonderland
+T5	EVERY	visitswanseabay.com	https://www.visitswanseabay.com/swansea-christmas/christmas-parade/	full	1	1	Parade was 22 Nov, past
+T6	EVERY	visitswanseabay.com	https://www.visitswanseabay.com/swansea-prom/swansea-bay-rider/	full	1	1	Land train closed until spring 2027
+T7	EVERY	swanseacitycentre.com	https://www.swanseacitycentre.com/events/christmasmarket	full	1	1	Christmas market ended 22 Dec
+T9	EVERY	circus-starr.org.uk	https://www.circus-starr.org.uk/events/map/	partial	1	1	Starr tour page 1 shows no Wales dates to 23 Jan
+T10	EVERY	walesnationalairshow.com	https://www.walesnationalairshow.com/	full	0	0	Airshow page shows nothing in window
+B1	EVERY	Libraries Wales events (rhyme times)	https://llyfrgelloedd.cymru/	partial	0	0	Welsh front page has no event listing
+B2	EVERY	NPT Bookstart song and rhyme	https://www.npt.gov.uk/libraries/learning-and-wellbeing/babies-and-toddlers/	full	9	9	NPT Bookstart times unchanged, term time
+B3	MON	Baby Sensory Swansea East timetable	https://www.babysensory.com/swanseaeast/timetable	full	7	7	Baby Sensory Swansea East
+B4	MON	Baby Sensory Swansea West timetable	https://www.babysensory.com/swanseawest/timetable	full	6	6	Baby Sensory Swansea West
+L1	EVERY	Freedom Leisure Swansea timetables, 6 centres (today only)	https://www.freedom-leisure.co.uk/centres/morriston-leisure-centre/timetables/	limited	0	0	Freedom Leisure timetables show today only; Morriston date tabs loaded without sessions
+L2	EVERY	Wales National Pool Swansea timetable	https://www.swanseabaysportspark.wales/opening-hours/	limited	0	0	Wales National Pool timetable shows today only
+L3	MON	Celtic Leisure pool programmes (Aberavon, Neath)	https://celticleisure.org/swimming/	partial	0	0	Celtic Leisure page has no session times
+P1	MON	Stagecoach Swansea	https://www.stagecoach.co.uk/swansea	full	7	7	Spring 2027 Swansea classes listed
+P4	MON	PQA Neath	https://pqacademy.com/academies/neath	full	3	3	PQA Neath term starts 4 Jan 2027
+P6	MON	Mark Jermin Stage School, Swansea	https://markjermin.co.uk/product/swansea/	full	3	3	Mark Jermin term 9 Jan to 20 Mar
+P8	MON	Volcano Theatre, Young Volcano	https://volcanotheatre.wales/category/young-volcano/	full	4	4	Volcano classes back 11 Jan
+15	THU	parkrun.org.uk	https://www.parkrun.org.uk/swanseaprom-juniors/	full	1	1	Sundays 9am, listed
+16	THU	parkrun.org.uk	https://www.parkrun.org.uk/swanseabay/	full	1	1	Saturdays 9am, listed
+17	THU	visitswanseabay.com	https://www.visitswanseabay.com/swansea-fireworks-display/	full	1	1	VSB fireworks 5 Nov past
+18	THU	gowerheritagecentre.co.uk	https://www.gowerheritagecentre.co.uk/events/	full	2	2	Gower Heritage Dec and Jan; adult workshops not added
+19	THU	tickets.visitswanseabay.com	https://tickets.visitswanseabay.com/swanseagrandtheatre/website/EventList.aspx	full	4	4	Grand: Snow White only
+20	THU	swanseatheatre.co.uk	https://www.swanseatheatre.co.uk/shows	full	4	4	Swansea Theatre arena shows
+21	THU	glynnvivian.co.uk	https://www.glynnvivian.co.uk/	partial	0	0	Glynn Vivian home page only
+22	THU	taliesinartscentre.co.uk	https://www.taliesinartscentre.co.uk/en/all-events	full	3	3	Taliesin pages 1 to 3
+23	THU	penllergare.org	https://penllergare.org/news-events/	partial	12	12	news-events covered by whatson list read (37g)
+24	THU	orielscience.co.uk	https://www.orielscience.co.uk/city-centre-venue	partial	5	5	Oriel page shows December hours only
+26	THU	letsgowiththechildren.co.uk	https://letsgowiththechildren.co.uk/events/swansea/	partial	4	4	Lets Go listing shows 4 featured events
+27	THU	westwalesfamilylife.co.uk	https://www.westwalesfamilylife.co.uk/whats-on-in-swansea/	partial	8	8	featured list read, filters not opened
+28	THU	clynefarm.com	https://clynefarm.com/whats-on-in-swansea-in-2026/	partial	0	0	Clyne guide is the 2026 list, mostly past
+29	THU	screamtime.co.uk	https://screamtime.co.uk/family/	full	0	0	Screamtime Halloween only
+30	THU	swansea.ac.uk	https://www.swansea.ac.uk/swansea-science-festival/	full	0	0	Science Festival autumn 2026 recap only
+31	THU	swanseaminster.org.uk	https://swanseaminster.org.uk/	full	0	0	Minster home page, no dated events
+32	THU	cadw.gov.wales	https://cadw.gov.wales/visit/whats-on/find-a-cadw-event	partial	9	9	Cadw list of sites; Kidwelly Christmas Trail listed
+33	THU	visitwales.com	https://www.visitwales.com/things-do/events	partial	0	0	Visit Wales national list, nothing new in area
+34	THU	ents24.com	https://www.ents24.com/swansea-events/singleton-park	partial	2	2	Singleton Park shows only Aug 2027, adult
+35	THU	songkick.com	https://www.songkick.com/venues/16114-singleton-park	partial	20	20	Singleton Park concerts adult, summer 2027
+36	THU	swansea-arena.co.uk	https://www.swansea-arena.co.uk/whats-on	partial	10	10	Arena names read, adult shows
+37a	THU	pontardaweartscentre.com	https://pontardaweartscentre.com/	full	60	60	Pontardawe list read, family items listed
+37b	THU	freedom-leisure.co.uk	https://www.freedom-leisure.co.uk/news/swansea-school-holidays/	partial	0	0	Freedom Leisure holiday post is October half term, out of date
+37c	THU	showcaveschristmas.co.uk	https://showcaveschristmas.co.uk/before-you-visit.php	partial	0	0	Showcaves Christmas dates to 24 Dec, past
+37d	THU	folly-farm.co.uk	https://www.folly-farm.co.uk/plan-your-day/whats-on/	full	1	1	Folly Farm Santa grotto to 20 Dec only
+37e	THU	bunkersuk.com	https://bunkersuk.com/location/swansea/	full	0	0	Bunkers Hill no family events
+37f	THU	zipworld.co.uk	https://www.zipworld.co.uk/monsters-of-the-mine	full	1	1	Zipworld Monsters of the Mine is North Wales
+37g	THU	penllergare.org	https://penllergare.org/whatson/	full	12	12	Penllergare whatson list to 27 Jan; Antur Bach 9 Jan added
+37h	THU	visitbridgend.co.uk	https://www.visitbridgend.co.uk/whats-on	full	10	10	Bridgend list read, nothing new
+P2	THU	Stagecoach Bridgend and Cowbridge	https://www.stagecoach.co.uk/bridgend	full	6	6	Bridgend Stagecoach classes listed
+P3	THU	Stagecoach Carmarthen	https://www.stagecoach.co.uk/carmarthen	full	6	6	Carmarthen Stagecoach classes listed
+P7	THU	Brave Arts Theatre Company classes	https://app.classmanager.com/classes/brave-arts-theatre-company	full	4	4	Brave Arts classes, Alice panto listed
+39	MONTHLY	swansea.gov.uk	https://www.swansea.gov.uk/article/23504/COAST---Children-and-young-people-events-calendar	failed	0	0	council COAST calendar URL returns 404
+42	MONTHLY	thelcswansea.com	https://www.thelcswansea.com/	partial	0	0	LC Swansea home page, no dated events
+45	MONTHLY	discovercarmarthenshire.com	https://www.discovercarmarthenshire.com/whats-on/	full	25	25	Carmarthenshire page read, all listed
+47	MONTHLY	skiddle.com	https://www.skiddle.com/whats-on/Swansea/	partial	0	0	Skiddle page large, adult, nothing family beyond listed
+48	MONTHLY	ticketsource.co.uk	https://www.ticketsource.co.uk/whats-on/swansea	full	6	6	TicketSource list read, listed
+49	MONTHLY	gwynhall.com	https://gwynhall.com/whats-on/	full	20	20	Gwyn Hall list read; Cartoon Circus added
