@@ -1,24 +1,37 @@
 id	schedule	name	url	status	page_total	read_count	note
-8	EVERY	visitswanseabay.com	https://www.visitswanseabay.com/whats-on/	partial	0	0	VSB featured only
-9	EVERY	npt.gov.uk	https://www.npt.gov.uk/culture-and-tourism/whats-on-in-npt/	partial	2613	396	NPT pages 1 to 4 at size 100; pages 5 and 6 failed twice
-13	EVERY	swanseabaynews.com	https://swanseabaynews.com/category/news/in-your-area/swansea/	partial	0	0	Swansea Bay News first page only
-14g	MON	woodrowscoffee.co.uk	https://www.woodrowscoffee.co.uk/tickets	partial	0	0	Woodrows tickets page shows past events only
-T9	EVERY	circus-starr.org.uk	https://www.circus-starr.org.uk/events/map/	partial	1	1	Starr tour page 1 shows no Wales dates to 23 Jan
-B1	EVERY	Libraries Wales events (rhyme times)	https://llyfrgelloedd.cymru/	partial	0	0	Welsh front page has no event listing
-L3	MON	Celtic Leisure pool programmes (Aberavon, Neath)	https://celticleisure.org/swimming/	partial	0	0	Celtic Leisure page has no session times
-21	THU	glynnvivian.co.uk	https://www.glynnvivian.co.uk/	partial	0	0	Glynn Vivian home page only
-23	THU	penllergare.org	https://penllergare.org/news-events/	partial	12	12	news-events covered by whatson list read (37g)
-24	THU	orielscience.co.uk	https://www.orielscience.co.uk/city-centre-venue	partial	5	5	Oriel page shows December hours only
-26	THU	letsgowiththechildren.co.uk	https://letsgowiththechildren.co.uk/events/swansea/	partial	4	4	Lets Go listing shows 4 featured events
-27	THU	westwalesfamilylife.co.uk	https://www.westwalesfamilylife.co.uk/whats-on-in-swansea/	partial	8	8	featured list read, filters not opened
-28	THU	clynefarm.com	https://clynefarm.com/whats-on-in-swansea-in-2026/	partial	0	0	Clyne guide is the 2026 list, mostly past
-32	THU	cadw.gov.wales	https://cadw.gov.wales/visit/whats-on/find-a-cadw-event	partial	9	9	Cadw list of sites; Kidwelly Christmas Trail listed
-33	THU	visitwales.com	https://www.visitwales.com/things-do/events	partial	0	0	Visit Wales national list, nothing new in area
-34	THU	ents24.com	https://www.ents24.com/swansea-events/singleton-park	partial	2	2	Singleton Park shows only Aug 2027, adult
-35	THU	songkick.com	https://www.songkick.com/venues/16114-singleton-park	partial	20	20	Singleton Park concerts adult, summer 2027
-36	THU	swansea-arena.co.uk	https://www.swansea-arena.co.uk/whats-on	partial	10	10	Arena names read, adult shows
-37b	THU	freedom-leisure.co.uk	https://www.freedom-leisure.co.uk/news/swansea-school-holidays/	partial	0	0	Freedom Leisure holiday post is October half term, out of date
-37c	THU	showcaveschristmas.co.uk	https://showcaveschristmas.co.uk/before-you-visit.php	partial	0	0	Showcaves Christmas dates to 24 Dec, past
-39	MONTHLY	swansea.gov.uk	https://www.swansea.gov.uk/article/23504/COAST---Children-and-young-people-events-calendar	failed	0	0	council COAST calendar URL returns 404
-42	MONTHLY	thelcswansea.com	https://www.thelcswansea.com/	partial	0	0	LC Swansea home page, no dated events
-47	MONTHLY	skiddle.com	https://www.skiddle.com/whats-on/Swansea/	partial	0	0	Skiddle page large, adult, nothing family beyond listed
+8	EVERY	visitswanseabay.com	https://www.visitswanseabay.com/whats-on/	partial	VSB featured and half term page only		
+9	EVERY	npt.gov.uk	https://www.npt.gov.uk/culture-and-tourism/whats-on-in-npt/	partial	2612	100	NPT page 1 only (to 15 Jan); library clubs already listed
+13	EVERY	swanseabaynews.com	https://swanseabaynews.com/category/news/in-your-area/swansea/	partial	Swansea Bay News first page only, no events		
+14b	EVERY	Eventbrite browse pages	https://www.eventbrite.co.uk/b/united-kingdom--swansea/family-and-education/	partial	9	7	7 of 9 browse pages; Halloween and Christmas pages skipped
+17	THU	visitswanseabay.com	https://www.visitswanseabay.com/swansea-fireworks-display/	failed	not opened this run (time budget)		
+18	THU	gowerheritagecentre.co.uk	https://www.gowerheritagecentre.co.uk/events/	partial	Page cached on December		
+20	THU	swanseatheatre.co.uk	https://www.swanseatheatre.co.uk/shows	partial	Fetched, not checked in detail		
+21	THU	glynnvivian.co.uk	https://www.glynnvivian.co.uk/	partial	Page shows Dec and early Jan only		
+23	THU	penllergare.org	https://penllergare.org/news-events/	failed	not opened this run (time budget)		
+24	THU	orielscience.co.uk	https://www.orielscience.co.uk/city-centre-venue	partial	December hours only		
+26	THU	letsgowiththechildren.co.uk	https://letsgowiththechildren.co.uk/events/swansea/	partial	4	4	Featured only
+27	THU	westwalesfamilylife.co.uk	https://www.westwalesfamilylife.co.uk/whats-on-in-swansea/	partial	6	6	Featured only
+28	THU	clynefarm.com	https://clynefarm.com/whats-on-in-swansea-in-2026/	failed	not opened this run (time budget)		
+29	THU	screamtime.co.uk	https://screamtime.co.uk/family/	failed	not opened this run (time budget)		
+30	THU	swansea.ac.uk	https://www.swansea.ac.uk/swansea-science-festival/	failed	not opened this run (time budget)		
+31	THU	swanseaminster.org.uk	https://swanseaminster.org.uk/	failed	not opened this run (time budget)		
+32	THU	cadw.gov.wales	https://cadw.gov.wales/visit/whats-on/find-a-cadw-event	failed	not opened this run (time budget)		
+33	THU	visitwales.com	https://www.visitwales.com/things-do/events	failed	not opened this run (time budget)		
+34	THU	ents24.com	https://www.ents24.com/swansea-events/singleton-park	failed	not opened this run (time budget)		
+35	THU	songkick.com	https://www.songkick.com/venues/16114-singleton-park	failed	not opened this run (time budget)		
+36	THU	swansea-arena.co.uk	https://www.swansea-arena.co.uk/whats-on	partial	Names read, adult shows		
+37b	THU	freedom-leisure.co.uk	https://www.freedom-leisure.co.uk/news/swansea-school-holidays/	partial	Page shows old October text		
+37f	THU	zipworld.co.uk	https://www.zipworld.co.uk/monsters-of-the-mine	failed	not opened this run (time budget)		
+T5	EVERY	visitswanseabay.com	https://www.visitswanseabay.com/swansea-christmas/christmas-parade/	partial	Page returned the generic VSB template		
+T6	EVERY	visitswanseabay.com	https://www.visitswanseabay.com/swansea-prom/swansea-bay-rider/	failed	not opened this run (time budget)		
+T10	EVERY	walesnationalairshow.com	https://www.walesnationalairshow.com/	blocked	Cookie banner only		
+B1	EVERY	Libraries Wales events (rhyme times)	https://llyfrgelloedd.cymru/	partial	Welsh landing page, no rhyme times		
+L1	EVERY	Freedom Leisure Swansea timetables, 6 centres (today only)	https://www.freedom-leisure.co.uk/centres/morriston-leisure-centre/timetables/	failed	not opened this run (time budget)		
+L2	EVERY	Wales National Pool Swansea timetable	https://www.swanseabaysportspark.wales/opening-hours/	todo			
+P3	THU	Stagecoach Carmarthen	https://www.stagecoach.co.uk/carmarthen	failed	not opened this run (time budget)		
+P7	THU	Brave Arts Theatre Company classes	https://app.classmanager.com/classes/brave-arts-theatre-company	failed	not opened this run (time budget)		
+14g	MON	woodrowscoffee.co.uk	https://www.woodrowscoffee.co.uk/tickets	failed	not opened this run (time budget)		
+L3	MON	Celtic Leisure pool programmes (Aberavon, Neath)	https://celticleisure.org/swimming/	failed	not opened this run (time budget)		
+39	MONTHLY	swansea.gov.uk	https://www.swansea.gov.uk/article/23504/COAST---Children-and-young-people-events-calendar	failed	not opened this run (time budget)		
+42	MONTHLY	thelcswansea.com	https://www.thelcswansea.com/	failed	not opened this run (time budget)		
+47	MONTHLY	skiddle.com	https://www.skiddle.com/whats-on/Swansea/	failed	not opened this run (time budget)		
