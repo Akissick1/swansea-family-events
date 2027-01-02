@@ -2,7 +2,7 @@ Home
 Cardiff
 CITY GUIDE · SOUTH GLAMORGAN
 Events in Cardiff
-2,357 upcoming
+2,358 upcoming
 15
 tonight
 62 this weekend
@@ -27,7 +27,7 @@ Workshops & Classes
 Sports & Fitness
 163
 Wellness & Mindfulness
-124
+125
 Comedy
 111
 Venues
@@ -51,7 +51,7 @@ View Census Data
 London Event Tickets
 Find Lounges
 Festival Tickets
-concerts
+Book Concerts
 Candlelight: Tribute to Fleetwood Mac
 Llandaff Cathedral
 From £12 · 21:00
@@ -229,7 +229,7 @@ Whitchurch Golf Club
 Free · 19:00
 +155
 MORE
-124 LISTED
+125 LISTED
 Wellness & Mindfulness in Cardiff
 View all
 SOLD OUT
@@ -275,7 +275,7 @@ JAN
 Pilates
 Pilates
 Check website · 09:00
-+116
++117
 MORE
 111 LISTED
 Comedy in Cardiff
@@ -1197,6 +1197,8 @@ Cardiff Museum
 Check website
 NEW ON EVENTSLIST
 Just added in Cardiff
+January Sound Baths - Pontyclun
+Mon 11 Jan · Pontyclun Community Centre
 IGNITE SATURDAYS 🔥 Afrobeats Special at Legacy Lounge
 Sat 23 Jan · Legacy
 IGNITE SATURDAYS 🔥 R&B Special at Legacy Lounge
@@ -1243,15 +1245,13 @@ Huw Warren @ RWCMD Dora Stoutzker Hall
 Fri 8 Jan · RWCMD Dora Stoutzker Hall
 Unpaid Carer's Bowling Session
 Thu 28 Jan · Hollywood Bowl Cardiff Red Dragon
-Tree Tops Golf for Unpaid Carers
-Wed 20 Jan · Treetop Golf Cardiff
 What's on in Cardiff this weekend?
 Get our free Thursday email with the best Cardiff events for the weekend ahead.
 Email address
 Get the guide
 Free, weekly, one click to unsubscribe. We never share your address.
-As of January 2027, EventsList.co.uk lists 2,357 upcoming events in Cardiff, South Glamorgan. The most active categories are music, business, workshops, with popular venues includi
-2,357
+As of January 2027, EventsList.co.uk lists 2,358 upcoming events in Cardiff, South Glamorgan. The most active categories are music, business, workshops, with popular venues includi
+2,358
 UPCOMING EVENTS
 399
 FREE EVENTS →
@@ -1297,7 +1297,7 @@ Community & Social
 Business & Networking
 208
 Wellness & Mindfulness
-124
+125
 Seasonal & Holiday
 Literary
 16
@@ -1369,16 +1369,16 @@ Bath
 SAME KIND OF TOWN
 Cities like Cardiff
 Similar in size and in the mix of what's on — music, theatre, comedy, sport and the rest.
-Nottingham3,255
-Leeds4,260
-Sheffield3,518
+Nottingham3,252
+Leeds4,257
+Sheffield3,517
 Leicester1,794
 Belfast1,982
-Norwich1,594
+Norwich1,593
 MONTH BY MONTH
 When to visit Cardiff
-July is the warmest month (21°C average high) and April the driest (11 rain days). The fullest month in the listings right now is January 2027, with 716 events.
-716
+July is the warmest month (21°C average high) and April the driest (11 rain days). The fullest month in the listings right now is January 2027, with 717 events.
+717
 Jan
 8°C
 14 wet
@@ -1430,7 +1430,7 @@ Bars: events currently listed per month — later months fill up as organisers a
 BEFORE YOU GO
 Frequently asked questions about events in Cardiff
 What events are happening in Cardiff right now?
-There are currently 2,357 upcoming events in Cardiff, spanning music, business, workshops and more. Our listings are updated three times daily — browse by date, category or venue t
+There are currently 2,358 upcoming events in Cardiff, spanning music, business, workshops and more. Our listings are updated three times daily — browse by date, category or venue t
 What's on this weekend in Cardiff?
 EventsList.co.uk has a dedicated "this weekend" view for Cardiff covering concerts, theatre, comedy, markets and family events from Friday to Sunday. Visit /cardiff/events/this-wee
 Are there events on today in Cardiff?
@@ -1494,7 +1494,7 @@ LINK SUN 3 JAN New York Rangers vs. Columbus Blue Jackets Principality Stadium C
 LINK WED 6 JAN Mini Football session Dowlais Community Centre Check website · 16:00 | https://eventslist.co.uk/cardiff/events/mini-football-session-2027-01-06
 LINK WED 6 JAN Castle Connections Whitchurch Golf Club Free · 19:00 | https://eventslist.co.uk/cardiff/events/castle-connections-2027-01-06
 LINK +155 MORE | https://eventslist.co.uk/cardiff/sports
-LINK 124 LISTED Wellness & Mindfulness in Cardiff | https://eventslist.co.uk/cardiff/wellness
+LINK 125 LISTED Wellness & Mindfulness in Cardiff | https://eventslist.co.uk/cardiff/wellness
 LINK View all | https://eventslist.co.uk/cardiff/wellness
 LINK SOLD OUT SAT 2 JAN New Year Manifestation Circle✨ Hymn Studios Sold out at source | https://eventslist.co.uk/cardiff/events/new-year-manifestation-circle-2027-01-02-cardiff
 LINK SUN 3 JAN Midwife-led Antenatal Practical Skills Class University Hospital of Wales £22.36 · 09:30 | https://eventslist.co.uk/cardiff/events/midwife-led-antenatal-practical-skills-class-2027-01-03
@@ -1504,7 +1504,7 @@ LINK SOLD OUT MON 4 JAN Introduction to Systemic Anti-Cancer Therapy (SACT) Cour
 LINK MON 4 JAN Pilates Pilates Check website · 09:00 | https://eventslist.co.uk/cardiff/events/pilates-2027-01-04
 LINK MON 4 JAN Blaenau Gwent Baby Massage Heart of the Valleys/Blaina Integrated Children's Centre Free · 13:30 | https://eventslist.co.uk/cardiff/events/blaenau-gwent-baby-massage-2027-01-04
 LINK TUE 5 JAN Pilates Pilates Check website · 09:00 | https://eventslist.co.uk/cardiff/events/pilates-2027-01-05
-LINK +116 MORE | https://eventslist.co.uk/cardiff/wellness
+LINK +117 MORE | https://eventslist.co.uk/cardiff/wellness
 LINK 111 LISTED Comedy in Cardiff | https://eventslist.co.uk/cardiff/comedy
 LINK View all | https://eventslist.co.uk/cardiff/comedy
 LINK SAT 9 JAN Fawlty Towers Weekend Ramada Resort By Wyndham Cwrt Bleddyn Hotel And Spa £2.99 · 14:00 | https://eventslist.co.uk/cardiff/events/fawlty-towers-weekend-2027-01-09
@@ -1710,6 +1710,7 @@ LINK SAT 27 FEB Rainbow Realness - Burlesque & Cabaret 2027 YMa Pontypridd From 
 LINK FRI 5 NOV Barry RFC Fireworks Night 2027 Barry RFC | Sports & Community Hub £3.41 · 17:00 | https://eventslist.co.uk/cardiff/events/barry-rfc-fireworks-night-2027-2027-11-05
 LINK MUSEUMS & HERITAGE | https://eventslist.co.uk/cardiff/museums
 LINK SAT 9 JAN ALN Relaxed Hours Cardiff Museum Check website | https://eventslist.co.uk/cardiff/events/aln-relaxed-hours-2027-01-09
+LINK January Sound Baths - Pontyclun Mon 11 Jan · Pontyclun Community Centre | https://eventslist.co.uk/cardiff/events/january-sound-baths-pontyclun-2027-01-11
 LINK IGNITE SATURDAYS 🔥 Afrobeats Special at Legacy Lounge Sat 23 Jan · Legacy | https://eventslist.co.uk/cardiff/events/ignite-saturdays-afrobeats-special-at-legacy-lounge
 LINK IGNITE SATURDAYS 🔥 R&B Special at Legacy Lounge Sat 30 Jan · Legacy | https://eventslist.co.uk/cardiff/events/ignite-saturdays-r-b-special-at-legacy-lounge
 LINK Lights Around the Lakes Thu 28 Jan | https://eventslist.co.uk/cardiff/events/lights-around-the-lakes-2027-01-28
@@ -1733,7 +1734,6 @@ LINK Cardiff Castle Sat 13 Mar · Cardiff Castle | https://eventslist.co.uk/card
 LINK CIRCUIT Cardiff Sat 6 Feb · CIRCUIT Cardiff | https://eventslist.co.uk/cardiff/events/circuit-cardiff-2027-02-06
 LINK Huw Warren @ RWCMD Dora Stoutzker Hall Fri 8 Jan · RWCMD Dora Stoutzker Hall | https://eventslist.co.uk/cardiff/events/huw-warren-rwcmd-dora-stoutzker-hall-2027-01-08
 LINK Unpaid Carer's Bowling Session Thu 28 Jan · Hollywood Bowl Cardiff Red Dragon | https://eventslist.co.uk/cardiff/events/unpaid-carer-s-bowling-session-2027-01-28
-LINK Tree Tops Golf for Unpaid Carers Wed 20 Jan · Treetop Golf Cardiff | https://eventslist.co.uk/cardiff/events/tree-tops-golf-for-unpaid-carers-2027-01-20
 LINK 399 FREE EVENTS → | https://eventslist.co.uk/cardiff/free
 LINK Music & Concerts 913 | https://eventslist.co.uk/cardiff/music
 LINK Theatre & Performing Arts 75 | https://eventslist.co.uk/cardiff/theatre
@@ -1753,7 +1753,7 @@ LINK Conferences & Summits 24 | https://eventslist.co.uk/cardiff/conferences
 LINK Film & Cinema 30 | https://eventslist.co.uk/cardiff/film
 LINK Community & Social 54 | https://eventslist.co.uk/cardiff/community
 LINK Business & Networking 208 | https://eventslist.co.uk/cardiff/business
-LINK Wellness & Mindfulness 124 | https://eventslist.co.uk/cardiff/wellness
+LINK Wellness & Mindfulness 125 | https://eventslist.co.uk/cardiff/wellness
 LINK Seasonal & Holiday 8 | https://eventslist.co.uk/cardiff/seasonal
 LINK Literary 16 | https://eventslist.co.uk/cardiff/literary
 LINK LGBTQ+ 4 | https://eventslist.co.uk/cardiff/lgbtq
@@ -1787,13 +1787,13 @@ LINK Bristol | https://eventslist.co.uk/bristol
 LINK Wells | https://eventslist.co.uk/wells
 LINK Swansea | https://eventslist.co.uk/swansea
 LINK Bath | https://eventslist.co.uk/bath
-LINK Nottingham3,255 | https://eventslist.co.uk/nottingham
-LINK Leeds4,260 | https://eventslist.co.uk/leeds
-LINK Sheffield3,518 | https://eventslist.co.uk/sheffield
+LINK Nottingham3,252 | https://eventslist.co.uk/nottingham
+LINK Leeds4,257 | https://eventslist.co.uk/leeds
+LINK Sheffield3,517 | https://eventslist.co.uk/sheffield
 LINK Leicester1,794 | https://eventslist.co.uk/leicester
 LINK Belfast1,982 | https://eventslist.co.uk/belfast
-LINK Norwich1,594 | https://eventslist.co.uk/norwich
-LINK 716 Jan 8°C 14 wet | https://eventslist.co.uk/cardiff/events/2027-01
+LINK Norwich1,593 | https://eventslist.co.uk/norwich
+LINK 717 Jan 8°C 14 wet | https://eventslist.co.uk/cardiff/events/2027-01
 LINK 441 Feb 9°C 14 wet | https://eventslist.co.uk/cardiff/events/2027-02
 LINK 288 Mar 11°C 15 wet | https://eventslist.co.uk/cardiff/events/2027-03
 LINK 223 Apr 13°C 11 wet | https://eventslist.co.uk/cardiff/events/2027-04

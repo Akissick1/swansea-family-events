@@ -1,8 +1,3 @@
-Manage Consent
-To provide the best experiences, we use technologies like cookies to store and/or access device information. Consenting to these technologies will allow us to process data such as 
-Accept
-Deny
-View preferences
 Book Now
 Home
 Cottages
@@ -288,6 +283,7 @@ Keep in Touch
 Clyne Farm Centre, Westport Avenue, Mayals, Swansea, SA3 5AR, Wales, United Kingdom
 hello@clynefarm.com | 01792 403333
 Copyright © Clyne Farm Centre 2026. Privacy Policy | FAQs
+Manage consent
 LINK Clyne Farm Centre | https://clynefarm.com/author/clyne-farm-centre/
 LINK Events & What’s On | https://clynefarm.com/category/events/
 LINK cosy self-catering cottages | https://clynefarm.com/cottages/

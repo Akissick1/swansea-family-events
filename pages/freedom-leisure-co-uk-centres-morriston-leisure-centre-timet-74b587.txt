@@ -62,10 +62,6 @@ View
 Gym Sessions 60 Mins
 Gym
 View
-10:00am - 10:30am
-Review
-Gym Team
-View
 10:15am - 11:10am
 Free Splash Under 16s
 Pool
@@ -101,6 +97,10 @@ View
 12:00pm - 1:00pm
 Gym Sessions 60 Mins
 Gym
+View
+12:00pm - 1:00pm
+Badminton
+Sportshall
 View
 12:00pm - 1:00pm
 Badminton

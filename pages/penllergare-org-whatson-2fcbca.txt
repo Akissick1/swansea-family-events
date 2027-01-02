@@ -1,8 +1,3 @@
-We value your privacy
-We use cookies to enhance your browsing experience, serve personalised ads or content, and analyse our traffic. By clicking "Accept All", you consent to our use of cookies.
-Customise
-Reject All
-Accept All
 Penllergare Valley Woods
 News & Events
 About Us
@@ -53,13 +48,13 @@ Sunday Conservation Sessions
 January 17th 2027
 Join our monthly Sunday Conservation Sessions to get outdoors, learn practical conservation skills and help care for the woods.
 READ MORE
-Antur Bach Nature Club
-January 23rd 2027
-Outdoor mud kitchen play, woodland exploration, and Welsh story time at Penllergare Valley Woods for ages 1–6.
-READ MORE
 Eel Talk
 January 23rd 2027
 Come and join us for talks about the amazing European Eel, learning about their life cycle, populations in Wales and here at Penllergare Woods.
+READ MORE
+Antur Bach Nature Club
+January 23rd 2027
+Outdoor mud kitchen play, woodland exploration, and Welsh story time at Penllergare Valley Woods for ages 1–6.
 READ MORE
 Wednesday Wildlife Walk
 January 27th 2027
@@ -88,6 +83,6 @@ LINK Popham Home Dialysis Community, Swansea January 13th 2027 A monthly Home Di
 LINK January Wildlife Walk January 13th 2027 Join Conservation Officer Chris on a leisurely stroll through Penllergare Valley | https://penllergare.org/whatson/january-wildlife-walk/
 LINK New Year Photo Walk January 15th 2027 Join photographer Vaisey Bramley for a New Year Photo Walk. Learn camera settings  | https://penllergare.org/whatson/photo-walk/
 LINK Sunday Conservation Sessions January 17th 2027 Join our monthly Sunday Conservation Sessions to get outdoors, learn prac | https://penllergare.org/whatson/sunday-conservation-sessions/
-LINK Antur Bach Nature Club January 23rd 2027 Outdoor mud kitchen play, woodland exploration, and Welsh story time at Penller | https://penllergare.org/whatson/nature-club/
 LINK Eel Talk January 23rd 2027 Come and join us for talks about the amazing European Eel, learning about their life cycle, p | https://penllergare.org/whatson/eel-talk/
+LINK Antur Bach Nature Club January 23rd 2027 Outdoor mud kitchen play, woodland exploration, and Welsh story time at Penller | https://penllergare.org/whatson/nature-club/
 LINK Wednesday Wildlife Walk January 27th 2027 Join Conservation Office Chris on a gentle walk through the woods on a Wednesd | https://penllergare.org/whatson/wednesday-wildlife-walk/
