@@ -332,9 +332,10 @@
     "n": "Mumbles Events",
     "u": "https://www.mumbles.events/",
     "s": "watch",
-    "note": "Address redirects to an unrelated spam shop.",
+    "note": "Parked 2 January 2027. Address redirects to an unrelated spam shop.",
     "group": "swansea",
-    "half": "Sunday"
+    "half": "Sunday",
+    "parked": true
   },
   {
     "n": "Problematic Pub Comedy Club",
@@ -428,9 +429,10 @@
     "n": "Swansea Bay News what's on",
     "u": "https://swanseabaynews.com/category/news/in-your-area/swansea/",
     "s": "watch",
-    "note": "Address corrected 2 January 2027.",
+    "note": "Parked 2 January 2027. Address corrected 2 January 2027.",
     "group": "swansea",
-    "half": "Sunday"
+    "half": "Sunday",
+    "parked": true
   },
   {
     "n": "Swansea Minster",
@@ -800,9 +802,10 @@
     "n": "The Moon, Cardiff",
     "u": "https://themooncardiff.com/",
     "s": "watch",
-    "note": "Venue reported permanently closed (checked 11 December 2026).",
+    "note": "Parked 2 January 2027. Venue reported permanently closed (checked 11 December 2026).",
     "group": "touring",
-    "half": "Tuesday"
+    "half": "Tuesday",
+    "parked": true
   },
   {
     "n": "Wales Millennium Centre",
@@ -890,9 +893,10 @@
     "n": "Norton House Hotel events",
     "u": "https://www.handpickedhotels.co.uk/norton-house/events",
     "s": "watch",
-    "note": "This page is a different Norton House in Edinburgh; Mumbles events come through Mumbles.life. 25 Dec 2026: URL is the Edinburgh hotel, wrong venue; needs replacing with the Mumbles venue page.",
+    "note": "Parked 2 January 2027. This page is a different Norton House in Edinburgh; Mumbles events come through Mumbles.life. 25 Dec 2026: URL is the Edinburgh hotel, wrong venue; needs replacing with the Mumbles venue page.",
     "group": "swansea",
-    "half": "Sunday"
+    "half": "Sunday",
+    "parked": true
   },
   {
     "n": "Gwili Railway (murder mystery trains)",

@@ -1,4 +1,17 @@
 id	half	name	url	status	page_total	read_count	note
+dylan-thomas-theatre	Friday	Dylan Thomas Theatre	https://www.dylanthomastheatre.org.uk/	todo			
+super-rygbi-cymru-fixtures-swansea-rfc-aberavon-llanelli	Friday	Super Rygbi Cymru fixtures (Swansea RFC, Aberavon, Llanelli)	https://www.wru.wales/2026/06/super-rygbi-cymru-fixtures-for-2026-27-confirmed/	todo			
+swansea-museum	Friday	Swansea Museum	http://www.swanseamuseum.co.uk/whats-on/events-activities-at-the-museum/	todo			
+eventbrite-mumbles	Friday	Eventbrite Mumbles	https://www.eventbrite.co.uk/d/united-kingdom--swansea--85684551/mumbles/	todo			
+skiddle-swansea	Friday	Skiddle Swansea	https://www.skiddle.com/whats-on/Swansea/	todo			
+swansea-university-public-events	Friday	Swansea University public events	https://www.swansea.ac.uk/press-office/news-events/events/	todo			
+ffos-las-racecourse	Friday	Ffos Las Racecourse	https://www.ffoslas-racecourse.co.uk/	todo			
+scarlets-fixtures	Friday	Scarlets fixtures	https://www.scarlets.wales/fixtures/	todo			
+cadw-events	Friday	Cadw events	https://cadw.gov.wales/visit/whats-on/find-a-cadw-event	todo			
+myspeeddate-swansea-and-cardiff	Friday	MySpeedDate (Swansea and Cardiff)	https://www.myspeeddate.co.uk/	todo			
+wales-rugby-internationals	Friday	Wales rugby internationals	https://www.rugbyworld.com/news/wales-rugby-fixtures-171083	todo			
+new-theatre-cardiff	Friday	New Theatre Cardiff	https://www.newtheatrecardiff.co.uk/whats-on/	todo			
+swansea-scoop-events-calendar	EVERY	Swansea Scoop events calendar	https://events.swanseascoop.com/	todo			WebFetch stored copy of 31 Dec only; Firecrawl not tried (credits low)
 principality-stadium	Sunday	Principality Stadium	https://www.principalitystadium.wales/events-and-ticket-information/	todo			Not reached this run: WebFetch needed approval (no one present) and Firecrawl credits are low; went to carry-over
 royal-institution-of-south-wales	Friday	Royal Institution of South Wales	https://risw.org/events-and-activities.htm	todo			Not reached this run: WebFetch needed approval (no one present) and Firecrawl credits are low; went to carry-over
 hangar-18-events-page-ticket247	Sunday	Hangar 18 events page (ticket247)	https://ticket247.co.uk/Page?id=2	todo			Not reached this run: WebFetch needed approval (no one present) and Firecrawl credits are low; went to carry-over
@@ -25,7 +38,6 @@ clwb-ifor-bach	Sunday	Clwb Ifor Bach	https://www.clwb.net/	todo			Not reached th
 eventslist-cardiff-food-and-drink	Tuesday	Eventslist Cardiff: food and drink	https://eventslist.co.uk/cardiff/food-and-drink	todo			Not reached this run: WebFetch needed approval (no one present) and Firecrawl credits are low; went to carry-over
 sherman-theatre	Sunday	Sherman Theatre	https://www.shermantheatre.co.uk/whats-on/	todo			Not reached this run: WebFetch needed approval (no one present) and Firecrawl credits are low; went to carry-over
 the-glee-club-cardiff	Friday	The Glee Club Cardiff	https://www.glee.co.uk/cardiff/	todo			Not reached this run: WebFetch needed approval (no one present) and Firecrawl credits are low; went to carry-over
-chapter-arts-centre	Friday	Chapter Arts Centre	https://www.chapter.org/whats-on/	todo			Not reached this run: WebFetch needed approval (no one present) and Firecrawl credits are low; went to carry-over
 the-globe-cardiff	Sunday	The Globe, Cardiff	https://www.tixr.com/groups/theglobe	todo			Not reached this run: WebFetch needed approval (no one present) and Firecrawl credits are low; went to carry-over
 wales-millennium-centre	Friday	Wales Millennium Centre	https://www.wmc.org.uk/whats-on/everything	todo			Not reached this run: WebFetch needed approval (no one present) and Firecrawl credits are low; went to carry-over
 cardiff-students-union-great-hall	Sunday	Cardiff Students' Union (Great Hall)	https://www.cardiffstudents.com/whatson/	todo			Not reached this run: WebFetch needed approval (no one present) and Firecrawl credits are low; went to carry-over

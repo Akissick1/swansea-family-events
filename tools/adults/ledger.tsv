@@ -1,63 +1,45 @@
 id	half	name	url	status	page_total	read_count	note
-awen-box-office-grand-pavilion-porthcawl-maesteg-town-hall	Tuesday	Awen box office (Grand Pavilion Porthcawl, Maesteg Town Hall)	https://awenboxoffice.com/whats-on	todo			carried over: WebFetch homepage featured list only (6 adult events, all held or out of area); View All not read
-planet-rockstock	Tuesday	Planet Rockstock	https://www.planetrockstock.com/	todo			carried over: Firecrawl certificate error (not bypassed); WebSearch nothing
-bbc-national-orchestra-of-wales	Tuesday	BBC National Orchestra of Wales	https://www.bbc.co.uk/events/now	todo			carried over: WebSearch rejected by proxy; page 404 earlier. Concerts appear via Brangwyn Hall (held)
-data-thistle-mumbles-and-swansea	Sunday	Data Thistle (Mumbles and Swansea)	https://www.datathistle.com/events/location:Mumbles(51.5693,-3.9998)/	todo			carried over: WebFetch page 1 of 8 (25 items); all adult ones held except Ministry of Science (unclear)
-the-welfare-ystradgynlais	Sunday	The Welfare, Ystradgynlais	https://thewelfare.co.uk/whats-on	todo			carried over: WebFetch read 8 events; Load More not reachable so total unknown; all held
-eventbrite-swansea-comedy	Tuesday	Eventbrite Swansea: comedy	https://www.eventbrite.co.uk/d/united-kingdom--swansea/comedy/	todo			carried over: WebFetch: no years shown on listings so none usable; Firecrawl not tried
-eventbrite-swansea-workshops	Sunday	Eventbrite Swansea: workshops	https://www.eventbrite.co.uk/d/united-kingdom--swansea/workshops/	todo			carried over: WebSearch only returned classes pages; no dated listing read
-eventslist-cardiff-comedy	Sunday	Eventslist Cardiff: comedy	https://eventslist.co.uk/cardiff/comedy	todo			carried over: Firecrawl first page only of 114; all adult dates present or unclear
-st-david-s-hall	Friday	St David's Hall	https://www.stdavidshallcardiff.co.uk/whats-on/	todo			carried over: Firecrawl DNS failure again; WebFetch gave robots unreachable last run; site closed per notice
-gower-heritage-centre	Tuesday	Gower Heritage Centre	https://www.gowerheritagecentre.co.uk/events/	todo			carried over: WebFetch page 1 of /events/list/ (10 events); page 2 not read; all adult items held
-swansea-university-students-union-events	Sunday	Swansea University Students' Union events	https://events.swansea-union.co.uk/	todo			carried over: WebFetch read public what's on list (stored 28 Dec); student-focused, none added
-eventslist-cardiff	Friday	Eventslist Cardiff	https://eventslist.co.uk/cardiff	todo			carried over: Firecrawl hub first page only; no new adult items that state kind clearly
-eventslist-swansea	Friday	Eventslist Swansea	https://eventslist.co.uk/swansea	todo			carried over: Firecrawl hub first page only (1070+ events listed on site); new items were business, family or unclear so none added
-songkick-swansea-gigs	Tuesday	Songkick Swansea gigs	https://www.songkick.com/metro-areas/24471-uk-swansea	todo			carried over: Firecrawl page 1 of 3 only (50 of 109); all checked ones held; pages 2 and 3 not reached
-norton-house-hotel-events	Sunday	Norton House Hotel events	https://www.handpickedhotels.co.uk/norton-house/events	todo			carried over: URL is Norton House Edinburgh (wrong venue); no Mumbles events page found. Needs corrected URL or removal
-allevents-swansea	Tuesday	Allevents Swansea	https://allevents.in/swansea/all	todo			carried over: Firecrawl first page only (scroll-loaded); nothing new
-chortle-comedy-guide-wales	Friday	Chortle comedy guide (Wales)	https://www.chortle.co.uk/venues/6/wales	todo			carried over: Firecrawl proxy error this run; WebFetch gave stale Sept 2025 copy
-swansea-fringe	Sunday	Swansea Fringe	https://www.swanseafringe.com/schedule	todo			carried over: WebFetch /comedy shows only Nov 2025 dates; programme is a flipbook not readable
-swansea-scoop-newsletter	EVERY	Swansea Scoop newsletter	https://www.swanseascoop.com/archive	todo			carried over: WebSearch only returned 2025 issues; events.swanseascoop.com read instead (see events calendar)
-mumbles-events	Sunday	Mumbles Events	https://www.mumbles.events/	todo			carried over: Domain redirects to unrelated site; source dead, recommend retiring
-swansea-bay-news-what-s-on	Sunday	Swansea Bay News what's on	https://swanseabaynews.com/whats-on/	todo			carried over: WebFetch not permitted, Firecrawl 404 earlier; source looks dead
-t-tawe	Sunday	Tŷ Tawe	https://www.tytawe.cymru/	todo			carried over: WebSearch no links; Firecrawl DNS failure for www.tytawe.cymru
-the-new-gower-hotel-bishopston	Tuesday	The New Gower Hotel, Bishopston	https://thenewgowerhotel.wales/events	todo			carried over: WebFetch: only 2019 listings on special-events page; /christmas-2026 not read
-margam-country-park	Tuesday	Margam Country Park	https://www.margamcountrypark.co.uk/events/	todo			carried over: WebFetch client_error; Firecrawl not tried (credits low)
-national-trust-dinefwr	Sunday	National Trust Dinefwr	https://www.nationaltrust.org.uk/visit/wales/dinefwr/events	todo			carried over: WebFetch read Mari Lwyd event page only (30 Dec and 2 Jan, free, all ages so skipped as family); events index not read
-theatrau-sir-gar-lyric-ffwrnes-miners	Tuesday	Theatrau Sir Gar (Lyric, Ffwrnes, Miners')	https://www.theatrausirgar.co.uk/en/whats-on/	todo			carried over: WebFetch page 1 of 5 only (20 of 91 results, to 18 Feb); not a full read
-aberglasney-gardens	Sunday	Aberglasney Gardens	https://aberglasney.org/events-exhibitions/list/	todo			carried over: WebFetch: events list page not returned
-eventbrite-swansea	Tuesday	Eventbrite, Swansea	https://www.eventbrite.co.uk/d/united-kingdom--swansea/sip-and-paint/	todo			carried over: WebFetch: listings show no year so none used; Firecrawl not tried (credits low)
-king-arthur-hotel-reynoldston	Tuesday	King Arthur Hotel, Reynoldston	https://www.kingarthurhotel.co.uk/news-events/	todo			carried over: WebFetch: NYE dinner party page has no stated date so not added; no other dated events
-the-patti-pavilion	Tuesday	The Patti Pavilion	https://ticket247.co.uk/Venue/10061	todo			carried over: WebFetch returned old stored copy with no current events
-swansea-council-what-s-on	Friday	Swansea Council what's on	https://swansea.gov.uk/whatson	todo			carried over: WebFetch: no adult events dated after 29 Dec on page
-swansea-minster	Tuesday	Swansea Minster	https://www.swanseaminster.org.uk/	todo			carried over: WebFetch: no dated events after 29 Dec, schedules in PDFs
-pontardawe-arts-centre	Tuesday	Pontardawe Arts Centre	https://pontardaweartscentre.com/	todo			carried over: WebFetch: titles only, no dates on listing; Lindisfarne etc already held
-depot-cardiff	Tuesday	Depot Cardiff	https://www.depotcardiff.com/	todo			carried over: WebFetch page 1 only (30 events to Apr 2027); all held; later pages not read
-utilita-arena-cardiff	Tuesday	Utilita Arena Cardiff	https://www.utilitaarenacardiff.co.uk/whats-on	todo			carried over: WebFetch returned navigation only (script-loaded)
-llandaff-cathedral	Tuesday	Llandaff Cathedral	https://www.llandaffcathedral.org.uk/events/	todo			carried over: WebFetch: no dated concerts; calendar is a flipbook not readable
-the-moon-cardiff	Tuesday	The Moon, Cardiff	https://themooncardiff.com/	todo			carried over: Not reached this run: WebFetch needed approval (no one present) and Firecrawl credits are low; went to carry-over
-welsh-national-opera	Sunday	Welsh National Opera	https://wno.org.uk/whats-on	todo			carried over: Not reached this run: WebFetch needed approval (no one present) and Firecrawl credits are low; went to carry-over
-cardiff-christmas-market	Friday	Cardiff Christmas Market	https://www.cardiffchristmasmarket.co.uk/	todo			carried over: Not reached this run: WebFetch needed approval (no one present) and Firecrawl credits are low; went to carry-over
-football-association-of-wales-fixtures	Tuesday	Football Association of Wales fixtures	https://faw.cymru/match-centre/	todo			carried over: Not reached this run: WebFetch needed approval (no one present) and Firecrawl credits are low; went to carry-over
-brangwyn-hall	Friday	Brangwyn Hall	https://www.brangwyn.co.uk/whatson	failed	0	0	WebFetch client_error; Firecrawl not tried (credits low)
-eventbrite-swansea-nightlife	Friday	Eventbrite Swansea: nightlife	https://www.eventbrite.co.uk/d/united-kingdom--swansea/nightlife/	todo			
-eventslist-swansea-nightlife	Friday	Eventslist Swansea: nightlife	https://eventslist.co.uk/swansea/nightlife	todo			
-morgans-hotel-murder-mysteries	Friday	Morgans Hotel (murder mysteries)	https://www.morganshotel.co.uk/upcoming-events/murder-mystery/	full	1	1	WebFetch
-mumbles-life-events	EVERY	Mumbles.life events	https://www.mumbles.life/event-list	full	20	20	Firecrawl links; per-date links refreshed
-national-waterfront-museum-adult-events	Friday	National Waterfront Museum (adult events)	https://museum.wales/swansea/whatson/	todo			
-swansea-building-society-arena	EVERY	Swansea Building Society Arena	https://www.swansea-arena.co.uk/whats-on	full	35	35	WebFetch whats-on list
-swansea-city-afc-fixtures	Friday	Swansea City AFC fixtures	https://www.swanseacity.com/news/swansea-citys-2026-27-championship-fixtures-confirmed	todo			
-visit-swansea-bay-theatre-and-performing-arts	Friday	Visit Swansea Bay: theatre and performing arts	https://www.visitswanseabay.com/whats-on/theatre-and-performing-arts/	todo			
-dylan-thomas-theatre	Friday	Dylan Thomas Theatre	https://www.dylanthomastheatre.org.uk/	todo			
-super-rygbi-cymru-fixtures-swansea-rfc-aberavon-llanelli	Friday	Super Rygbi Cymru fixtures (Swansea RFC, Aberavon, Llanelli)	https://www.wru.wales/2026/06/super-rygbi-cymru-fixtures-for-2026-27-confirmed/	todo			
-swansea-museum	Friday	Swansea Museum	https://www.swanseamuseum.co.uk/whats-on	todo			
-eventbrite-mumbles	Friday	Eventbrite Mumbles	https://www.eventbrite.co.uk/d/united-kingdom--swansea--85684551/mumbles/	todo			
-skiddle-swansea	Friday	Skiddle Swansea	https://www.skiddle.com/whats-on/Swansea/	todo			
-swansea-university-public-events	Friday	Swansea University public events	https://www.swansea.ac.uk/events/	todo			
-ffos-las-racecourse	Friday	Ffos Las Racecourse	https://www.ffoslas-racecourse.co.uk/	todo			
-scarlets-fixtures	Friday	Scarlets fixtures	https://www.scarlets.wales/fixtures/	todo			
-cadw-events	Friday	Cadw events	https://cadw.gov.wales/events	todo			
-myspeeddate-swansea-and-cardiff	Friday	MySpeedDate (Swansea and Cardiff)	https://www.myspeeddate.co.uk/	todo			
-wales-rugby-internationals	Friday	Wales rugby internationals	https://www.rugbyworld.com/news/wales-rugby-fixtures-171083	todo			
-new-theatre-cardiff	Friday	New Theatre Cardiff	https://www.newtheatrecardiff.co.uk/whats-on/	todo			
-swansea-scoop-events-calendar	EVERY	Swansea Scoop events calendar	https://events.swanseascoop.com/	partial	70	70	WebFetch stored copy of 31 Dec only; Firecrawl not tried (credits low)
+awen-box-office-grand-pavilion-porthcawl-maesteg-town-hall	Tuesday	Awen box office (Grand Pavilion Porthcawl, Maesteg Town Hall)	https://awenboxoffice.com/whats-on	full		3	Firecrawl read: 3 Maesteg Town Hall shows in area (Legally Blonde amateur skipped, Made in Tennessee and Sandro Ford held); Porthcawl none listed; Met and Y Muni are outside area
+data-thistle-mumbles-and-swansea	Sunday	Data Thistle (Mumbles and Swansea)	https://www.datathistle.com/events/location:Mumbles(51.5693,-3.9998)/	limited		70	Permanent limit: only first 25 of 177 (popularity) and date-sorted first 45 visible, more needs Load more; read both views, added 2
+the-welfare-ystradgynlais	Sunday	The Welfare, Ystradgynlais	https://thewelfare.co.uk/whats-on	full		8	Firecrawl read: 8 items, all held
+eventbrite-swansea-comedy	Tuesday	Eventbrite Swansea: comedy	https://www.eventbrite.co.uk/d/united-kingdom--swansea/comedy/	limited		20	Firecrawl returned 20 event links and no next-page link for a visitor; read all 20, none new in area
+eventbrite-swansea-workshops	Sunday	Eventbrite Swansea: workshops	https://www.eventbrite.co.uk/d/united-kingdom--swansea/workshops/	limited		23	Firecrawl markdown shows 23 results and no next-page link for a visitor; read all 23, added Love Spoons clay workshop
+eventslist-cardiff-comedy	Sunday	Eventslist Cardiff: comedy	https://eventslist.co.uk/cardiff/comedy	full		24	Page reader text: 24 links; all comedy held except Mercure Cardiff Buti Ka Pa (unclear) and Sunday Social Monopoly (social game, skipped)
+gower-heritage-centre	Tuesday	Gower Heritage Centre	https://www.gowerheritagecentre.co.uk/events/	full		5	Page reader text: 5 monthly pages Jan to May read; extended 7 Intro classes with later dates, added Intro to Wild Paper
+swansea-university-students-union-events	Sunday	Swansea University Students' Union events	https://events.swansea-union.co.uk/	full		30	Page reader text: 30 pages read; student-focused, no public adult events clearly open to non-students; none added
+eventslist-cardiff	Friday	Eventslist Cardiff	https://eventslist.co.uk/cardiff	full		219	Page reader text: 219 links; added 5 Cardiff adult events and one Party Girl date; Cardiff City home games, business, kids and unclear items skipped
+eventslist-swansea	Friday	Eventslist Swansea	https://eventslist.co.uk/swansea	full		199	Page reader text: hub 199 links read; added Adele candlelight, 2 singles nights, Dinenage, foraging date; rest business, family, training or unclear
+songkick-swansea-gigs	Tuesday	Songkick Swansea gigs	https://www.songkick.com/metro-areas/24471-uk-swansea	full	108	108	Page reader text: 3 pages, 114 rows read; added DS:UK and Kid Hyena; moved Jack Whitehall to 17 Feb per arena list; rest held
+norton-house-hotel-events	Sunday	Norton House Hotel events	https://www.handpickedhotels.co.uk/norton-house/events	limited	1	0	Page read earlier this run was the Handpicked Hotels Edinburgh Norton House events page, not the Mumbles venue; nothing relevant
+allevents-swansea	Tuesday	Allevents Swansea	https://allevents.in/swansea/all	limited		54	Permanent limit: list loads on scroll and the page reader's second page click times out; 54 first-screen items read
+chortle-comedy-guide-wales	Friday	Chortle comedy guide (Wales)	https://www.chortle.co.uk/venues/6/wales	full		86	Page reader text: 86 Wales entries read; added 6 Cardiff Glee Club line-ups; rest held or outside area
+swansea-scoop-newsletter	EVERY	Swansea Scoop newsletter	https://www.swanseascoop.com/archive	full	1	1	Firecrawl read January plan-ahead article; all dated adult items checked against EVENTS, 1 new card added (Sindependence Day)
+mumbles-events	Sunday	Mumbles Events	https://www.mumbles.events/	full		0	Page reader text read: no dated events (only a 2025 Christmas lights note, spam links). Parked in source list.
+swansea-bay-news-what-s-on	Sunday	Swansea Bay News what's on	https://swanseabaynews.com/category/news/in-your-area/swansea/	full		0	Page reader text read: news stories only, no event listings. Parked in source list.
+the-new-gower-hotel-bishopston	Tuesday	The New Gower Hotel, Bishopston	https://thenewgowerhotel.wales/events	full		0	Page reader text: 'No upcoming events' on the events page
+margam-country-park	Tuesday	Margam Country Park	https://www.margamcountrypark.co.uk/events/	full	8	8	Page reader text: 8 events, all Feb 2027 children/family; none added
+national-trust-dinefwr	Sunday	National Trust Dinefwr	https://www.nationaltrust.org.uk/visit/wales/dinefwr/events	full		2	Page reader text: 2 events (Open for Christmas 2-3 Jan, Mari Lwyd 2 Jan), both family/all ages; none added
+theatrau-sir-gar-lyric-ffwrnes-miners	Tuesday	Theatrau Sir Gar (Lyric, Ffwrnes, Miners')	https://www.theatrausirgar.co.uk/en/whats-on/	full	91	91	Page reader text: 5 pages, 91 shows read; added 6 monthly comedy club nights (Feb to Apr); shows without a stated venue skipped; panto and family shows skipped
+aberglasney-gardens	Sunday	Aberglasney Gardens	https://aberglasney.org/events-exhibitions/list/	full	1	1	Firecrawl read events list; all adult items already held
+eventbrite-swansea	Tuesday	Eventbrite, Swansea	https://www.eventbrite.co.uk/d/united-kingdom--swansea/sip-and-paint/	limited		20	Firecrawl markdown shows 20 results and no next-page link for a visitor; read all 20, none new in area
+king-arthur-hotel-reynoldston	Tuesday	King Arthur Hotel, Reynoldston	https://www.kingarthurhotel.co.uk/news-events/	full		0	Page reader text: NYE dinner party (31 Dec, past) and wedding open day only; no new adult events
+the-patti-pavilion	Tuesday	The Patti Pavilion	https://ticket247.co.uk/Venue/10061	full	0	0	Page reader text: Upcoming Events says coming soon, only past events listed
+swansea-council-what-s-on	Friday	Swansea Council what's on	https://swansea.gov.uk/whatson	limited	1	0	Page read by Firecrawl shows only category links (no dated events list) so nothing to read
+swansea-minster	Tuesday	Swansea Minster	https://www.swanseaminster.org.uk/	full		0	Page reader text: home page only, no dated events; schedules are PDFs
+pontardawe-arts-centre	Tuesday	Pontardawe Arts Centre	https://pontardaweartscentre.com/	full	50	50	Firecrawl read listing, 50 items parsed; 1 adult item not held (Sam Kelly and Jamie Francis, 17 Jun 2027, price shown 15.73)
+depot-cardiff	Tuesday	Depot Cardiff	https://www.depotcardiff.com/	limited		0	Page reader text: only 3 stale featured events (Nov, Sept, Aug dates no year); list is script-loaded. Try another route next run
+utilita-arena-cardiff	Tuesday	Utilita Arena Cardiff	https://www.utilitaarenacardiff.co.uk/whats-on	full	1	1	Firecrawl read what's on; all adult events already held
+llandaff-cathedral	Tuesday	Llandaff Cathedral	https://www.llandaffcathedral.org.uk/events/	full	1	1	Firecrawl read events page; 4 cards added or updated
+the-moon-cardiff	Tuesday	The Moon, Cardiff	https://themooncardiff.com/	limited		0	Venue closed: page says keys handed back, The Moon is closed. No events. Retire.
+welsh-national-opera	Sunday	Welsh National Opera	https://wno.org.uk/whats-on	full	1	1	Firecrawl read what's on; added Love Notes 14 Feb
+football-association-of-wales-fixtures	Tuesday	Football Association of Wales fixtures	https://faw.cymru/match-centre/	full		65	Page reader text: fixtures list read; Wales games listed have no venue or kick-off (TBC) so none added
+brangwyn-hall	Friday	Brangwyn Hall	https://www.brangwyn.co.uk/whatson	full	1	1	Firecrawl read what's on; all already held
+eventbrite-swansea-nightlife	Friday	Eventbrite Swansea: nightlife	https://www.eventbrite.co.uk/d/united-kingdom--swansea/nightlife/	limited		20	Firecrawl markdown shows 20 results and no next-page link for a visitor; read all 20, added Craig-y-Nos ghost tour
+eventslist-swansea-nightlife	Friday	Eventslist Swansea: nightlife	https://eventslist.co.uk/swansea/nightlife	full	12	12	Page reader text: 12 of 12 events read; new ones not adult-clear or added; Adele candlelight added
+national-waterfront-museum-adult-events	Friday	National Waterfront Museum (adult events)	https://museum.wales/swansea/whatson/	full	1	1	Firecrawl read what's on; all adult events already held
+swansea-city-afc-fixtures	Friday	Swansea City AFC fixtures	https://www.swanseacity.com/news/swansea-citys-2026-27-championship-fixtures-confirmed	full			Read club fixtures article from page reader text; all home games already held; no kick-off times published yet
+visit-swansea-bay-theatre-and-performing-arts	Friday	Visit Swansea Bay: theatre and performing arts	https://www.visitswanseabay.com/whats-on/theatre-and-performing-arts/	full	1	1	Firecrawl read list; items held or without dates
+morgans-hotel-murder-mysteries	Friday	Morgans Hotel (murder mysteries)	https://www.morganshotel.co.uk/upcoming-events/murder-mystery/	full		1	Page reader text: one event, Murder Mystery Sat 13 Feb 2027 £74.95pp; already held as mm-morgans-val
+mumbles-life-events	EVERY	Mumbles.life events	https://www.mumbles.life/event-list	full		19	Page reader text: 19 listings plus per-date links; updated links on 4 cards, others already held; run clubs, church and group items skipped
+swansea-building-society-arena	EVERY	Swansea Building Society Arena	https://www.swansea-arena.co.uk/whats-on	full		20	Page reader text: 20 shows, all already held except Disney Princess concert (family, skipped)
+visit-swansea-bay-comedy	Friday	Visit Swansea Bay: comedy	https://www.visitswanseabay.com/whats-on/theatre-and-performing-arts/comedy/	blocked	0	0	Firecrawl scrape of this address was refused by the run's auto mode safety check, so the page was not read; not retried per RUN_RULES
