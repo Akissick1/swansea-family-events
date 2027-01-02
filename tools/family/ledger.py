@@ -61,9 +61,10 @@ def plan(day):
         if sch == "EVERY" or sch == half or (sch == "MONTHLY" and monthly):
             due.append(dict(s, status="todo", page_total="", read_count="", note=""))
     ids = {d["id"] for d in due}
+    now = {s["id"]: s for s in read(SOURCES)}  # current name and address, in case either was corrected
     for r in read(RETRY):
-        if r["id"] not in ids:
-            due.append(dict(r, status="todo", page_total="", read_count="",
+        if r["id"] not in ids and now.get(r["id"], {}).get("schedule", "PARKED") != "PARKED":
+            due.append(dict(now[r["id"]], status="todo", page_total="", read_count="",
                             note="carried over: " + r.get("note", "")))
             ids.add(r["id"])
     # anything not read in full for 14 days is due regardless of its schedule
@@ -73,9 +74,10 @@ def plan(day):
             last_full[h["id"]] = max(last_full.get(h["id"], ""), h["date"])
     cutoff = (day - dt.timedelta(days=14)).isoformat()
     for s in read(SOURCES):
-        if s["id"] not in ids and s["schedule"] != "MONTHLY" and s["id"] in last_full and last_full[s["id"]] < cutoff:
+        if s["id"] not in ids and s["schedule"] not in ("MONTHLY", "PARKED") and s["id"] in last_full and last_full[s["id"]] < cutoff:
             due.append(dict(s, status="todo", page_total="", read_count="", note="stale: not read in full for 14 days"))
             ids.add(s["id"])
+    # PARKED sources have a dead address. The page reader still tries them and brief.py says when one is back.
     write(LEDGER, due, COLS)
     print(f"{day} {half} half{' + monthly' if monthly else ''}: {len(due)} sources due")
     for d in due:

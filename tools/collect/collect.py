@@ -17,7 +17,8 @@ from urllib.robotparser import RobotFileParser
 HERE = os.path.dirname(os.path.abspath(__file__))
 TOOLS = os.path.dirname(HERE)
 AGENT = "SwanseaFamilyEventsBot"
-MAX_PAGES = {"default": 12, "www.npt.gov.uk": 30, "www.visitswanseabay.com": 20}
+MAX_PAGES = {"default": 12, "www.npt.gov.uk": 30, "www.chortle.co.uk": 30, "events.swansea-union.co.uk": 40}
+ONE_PAGE = {"www.swanseascoop.com", "swanseabaynews.com"}  # archives: the newest page is the one that matters
 MAX_LINE = 180  # listing facts only, never whole descriptions
 COLS = ["key", "guides", "name", "url", "state", "http", "pages", "total", "lines", "hash", "read_at", "note"]
 WALL = re.compile(r"verify(ing)? (that )?you are (a )?human|checking your browser|just a moment|attention required|"
@@ -56,7 +57,8 @@ TEXT_JS = r"""() => {
   const line = s => { s = s.replace(/\s+/g, ' ').trim(); if (s.length > 1) out.push(s); };  // repeats kept: two events can share a date line
   const add = s => { if (!seen.has(s)) { seen.add(s); out.push(s); } };
   const skip = 'header,footer,nav,[role=navigation],[role=banner],[role=contentinfo],[id*=cookie],[class*=cookie],script,style,noscript';
-  const root = document.querySelector('main,[role=main],#main,#content') || document.body;
+  let root = document.querySelector('main,[role=main],#main,#content');
+  if (!root || (root.innerText || '').trim().length < 300) root = document.body;
   const keep = e => !e.closest(skip);
   (root.innerText || '').split('\n').forEach(line);
   for (const a of root.querySelectorAll('a[href]')) {
@@ -132,6 +134,20 @@ class Robots:
         return self.cache[host].can_fetch(AGENT, url)
 
 
+COOKIES = re.compile(r"^(reject( all)?( cookies)?|decline( all)?|refuse( all)?|(use )?(only )?(strictly )?necessary( cookies)?( only)?|deny|continue without accepting)$", re.I)
+
+
+async def decline_cookies(page):
+    """Say no to the cookie banner, which otherwise covers the page controls."""
+    try:
+        b = page.get_by_role("button", name=COOKIES).first
+        if await b.is_visible(timeout=800):
+            await b.click(timeout=3000)
+            await page.wait_for_timeout(600)
+    except Exception:
+        pass
+
+
 async def settle(page):
     try:
         await page.wait_for_load_state("networkidle", timeout=8000)
@@ -163,6 +179,7 @@ async def read_one(browser, robots, s):
             await asyncio.sleep(4)
         row["http"] = resp.status if resp else ""
         await settle(page)
+        await decline_cookies(page)
         cap = MAX_PAGES.get(urlsplit(url).netloc, MAX_PAGES["default"])
         ended = "last page"
         n = 0
@@ -188,6 +205,9 @@ async def read_one(browser, robots, s):
             lines = []
             for i, c in enumerate(chunks):
                 lines += ([f"=== page {i + 1} ==="] if i else []) + c
+            if urlsplit(url).netloc in ONE_PAGE:
+                ended = "last page"
+                break
             nxt = await page.evaluate(NEXT_JS)
             num = numbered_next(url, n + 1)
             if num and (find_total(lines) or 0) <= n * 100:

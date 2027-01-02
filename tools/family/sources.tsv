@@ -7,6 +7,10 @@ id	schedule	name	url
 6	MON	nationaltrust.org.uk	https://www.nationaltrust.org.uk/visit/wales/rhosili-and-south-gower-coast/events
 7	EVERY	whatsoninswansea.com	https://www.whatsoninswansea.com/events/
 8	EVERY	visitswanseabay.com	https://www.visitswanseabay.com/whats-on/
+8a	EVERY	Visit Swansea Bay, family friendly list	https://www.visitswanseabay.com/whats-on/family-friendly/
+8b	EVERY	Visit Swansea Bay, seasonal events list	https://www.visitswanseabay.com/whats-on/seasonal-events/
+8c	THU	Visit Swansea Bay, arts and culture list	https://www.visitswanseabay.com/whats-on/arts-and-culture/
+8d	MON	Visit Swansea Bay, sporting events list	https://www.visitswanseabay.com/whats-on/sporting-events/
 9	EVERY	npt.gov.uk	https://www.npt.gov.uk/culture-and-tourism/whats-on-in-npt/
 10	MON	mumbles-pier.co.uk	https://mumbles-pier.co.uk/whats-on
 11	MON	theatrausirgar.co.uk	https://www.theatrausirgar.co.uk/en/whats-on/
@@ -87,14 +91,14 @@ P1	MON	Stagecoach Swansea	https://www.stagecoach.co.uk/swansea
 P2	THU	Stagecoach Bridgend and Cowbridge	https://www.stagecoach.co.uk/bridgend
 P3	THU	Stagecoach Carmarthen	https://www.stagecoach.co.uk/carmarthen
 P4	MON	PQA Neath	https://pqacademy.com/academies/neath
-P5	MONTHLY	PQA Swansea (own page not found 16 Dec 2026)	https://www.pqacademy.com/academies/swansea
+P5	PARKED	PQA Swansea (own page not found 16 Dec 2026)	https://www.pqacademy.com/academies/swansea
 P6	MON	Mark Jermin Stage School, Swansea	https://markjermin.co.uk/product/swansea/
 P7	THU	Brave Arts Theatre Company classes	https://app.classmanager.com/classes/brave-arts-theatre-company
 P8	MON	Volcano Theatre, Young Volcano	https://volcanotheatre.wales/category/young-volcano/
 P9	MONTHLY	Academy Arts Studios (classes load by script)	https://academy-arts-by-ebony-jalisa.classforkids.io/
-P10	MONTHLY	Port Talbot Youth Theatre (NYAT)	https://nationalyouthartstrust.org.uk/events/list/
+P10	PARKED	Port Talbot Youth Theatre (NYAT)	https://nationalyouthartstrust.org.uk/events/list/
 P11	MONTHLY	Dyffryn Aman Youth Theatre (Mess Up The Mess)	https://www.herald.wales/?p=180413
 P12	MONTHLY	Dani Dee School of Dance	https://hoop.co.uk/dani-dee-school-of-dance
-P13	MONTHLY	Swansea Ballet School	https://cademy.co.uk/swansea-ballet-school
+P13	MONTHLY	Swansea Ballet School	https://danceswansea.com/
 P14	MONTHLY	Mellin Theatre Arts (Grand Theatre)	https://dt.istd.org/find-a/teachers/63929
 P15	MONTHLY	Swansea Little Theatre youth theatre	https://www.dylanthomastheatre.org.uk

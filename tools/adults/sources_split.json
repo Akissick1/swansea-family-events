@@ -227,9 +227,10 @@
     "n": "Swansea Fringe",
     "u": "https://www.swanseafringe.com/schedule",
     "s": "watch",
-    "note": "Schedule page returns 404; waiting for the next programme.",
+    "note": "Parked 2 January 2027. Schedule page returns 404 until the next programme. Dates also come through Visit Swansea Bay.",
     "group": "swansea",
-    "half": "Sunday"
+    "half": "Sunday",
+    "parked": true
   },
   {
     "n": "Swansea Grand Theatre",
@@ -369,9 +370,9 @@
   },
   {
     "n": "Swansea Museum",
-    "u": "https://www.swanseamuseum.co.uk/whats-on",
+    "u": "http://www.swanseamuseum.co.uk/whats-on/events-activities-at-the-museum/",
     "s": "watch",
-    "note": "No dated adult events on 31 October.",
+    "note": "Address corrected 2 January 2027.",
     "group": "swansea",
     "half": "Friday"
   },
@@ -425,9 +426,9 @@
   },
   {
     "n": "Swansea Bay News what's on",
-    "u": "https://swanseabaynews.com/whats-on/",
+    "u": "https://swanseabaynews.com/category/news/in-your-area/swansea/",
     "s": "watch",
-    "note": "Page returns 404.",
+    "note": "Address corrected 2 January 2027.",
     "group": "swansea",
     "half": "Sunday"
   },
@@ -441,9 +442,9 @@
   },
   {
     "n": "Swansea University public events",
-    "u": "https://www.swansea.ac.uk/events/",
+    "u": "https://www.swansea.ac.uk/press-office/news-events/events/",
     "s": "watch",
-    "note": "13 November: the events address loads but says page not found; the listing has moved.",
+    "note": "Address corrected 2 January 2027.",
     "group": "swansea",
     "half": "Friday"
   },
@@ -475,9 +476,10 @@
     "n": "Tŷ Tawe",
     "u": "https://www.tytawe.cymru/",
     "s": "watch",
-    "note": "17 November: the address no longer resolves. Its gigs come through Songkick. Failed 27 Dec: site unreachable.",
+    "note": "Parked 2 January 2027. Address is dead. Its gigs come through Songkick.",
     "group": "swansea",
-    "half": "Sunday"
+    "half": "Sunday",
+    "parked": true
   },
   {
     "n": "Craig-y-Nos Castle",
@@ -585,9 +587,9 @@
   },
   {
     "n": "Cadw events",
-    "u": "https://cadw.gov.wales/events",
-    "s": "blocked",
-    "note": "Old events address now gives page not found (6 November). The event finder is now at cadw.gov.wales/visit/whats-on/find-a-cadw-event.",
+    "u": "https://cadw.gov.wales/visit/whats-on/find-a-cadw-event",
+    "s": "watch",
+    "note": "Address corrected 2 January 2027.",
     "group": "nearby",
     "half": "Friday"
   },
@@ -603,9 +605,10 @@
     "n": "Planet Rockstock",
     "u": "https://www.planetrockstock.com/",
     "s": "watch",
-    "note": "Site now redirects to the Planet Rock radio home page (6 November); its date comes through Songkick. Failed 27 Dec: site unreachable.",
+    "note": "Parked 2 January 2027. Address is dead. Its date comes through Songkick.",
     "group": "nearby",
-    "half": "Tuesday"
+    "half": "Tuesday",
+    "parked": true
   },
   {
     "n": "Cardiff Castle",
@@ -755,9 +758,10 @@
     "n": "Chapter Arts Centre",
     "u": "https://www.chapter.org/whats-on/",
     "s": "watch",
-    "note": "Address redirects to an unrelated site.",
+    "note": "Parked 2 January 2027. chapter.org now belongs to an unrelated company. Needs the venue's new address.",
     "group": "touring",
-    "half": "Friday"
+    "half": "Friday",
+    "parked": true
   },
   {
     "n": "Glamorgan Cricket",
@@ -779,9 +783,10 @@
     "n": "St David's Hall",
     "u": "https://www.stdavidshallcardiff.co.uk/whats-on/",
     "s": "watch",
-    "note": "Site does not load; the hall is closed with no reopening date.",
+    "note": "Parked 2 January 2027. Address is dead and the hall is closed.",
     "group": "touring",
-    "half": "Friday"
+    "half": "Friday",
+    "parked": true
   },
   {
     "n": "The Globe, Cardiff",
@@ -819,17 +824,19 @@
     "n": "BBC National Orchestra of Wales",
     "u": "https://www.bbc.co.uk/events/now",
     "s": "watch",
-    "note": "Page returns 404; concerts come through other venue pages.",
+    "note": "Parked 2 January 2027. Page returns 404. Concerts come through Brangwyn Hall and other venues.",
     "group": "touring",
-    "half": "Tuesday"
+    "half": "Tuesday",
+    "parked": true
   },
   {
     "n": "Cardiff Christmas Market",
     "u": "https://www.cardiffchristmasmarket.co.uk/",
     "s": "blocked",
-    "note": "17 November: the address no longer resolves.",
+    "note": "Parked 2 January 2027. Address is dead.",
     "group": "touring",
-    "half": "Friday"
+    "half": "Friday",
+    "parked": true
   },
   {
     "n": "Cardiff Students' Union (Great Hall)",
@@ -989,6 +996,38 @@
     "s": "live",
     "note": "Lists BBC NOW concerts and other dated adult events in Cardiff.",
     "group": "touring",
+    "half": "Sunday"
+  },
+  {
+    "n": "Visit Swansea Bay: live music and concerts",
+    "u": "https://www.visitswanseabay.com/whats-on/live-music-and-concerts/",
+    "s": "live",
+    "note": "Category list. Added 2 January 2027 because the main list only loads its first 15 events.",
+    "group": "swansea",
+    "half": "Tuesday"
+  },
+  {
+    "n": "Visit Swansea Bay: comedy",
+    "u": "https://www.visitswanseabay.com/whats-on/theatre-and-performing-arts/comedy/",
+    "s": "live",
+    "note": "Category list. Added 2 January 2027 because the main list only loads its first 15 events.",
+    "group": "swansea",
+    "half": "Friday"
+  },
+  {
+    "n": "Visit Swansea Bay: food and drink",
+    "u": "https://www.visitswanseabay.com/whats-on/food-and-drink-events/",
+    "s": "live",
+    "note": "Category list. Added 2 January 2027 because the main list only loads its first 15 events.",
+    "group": "swansea",
+    "half": "Sunday"
+  },
+  {
+    "n": "Visit Swansea Bay: arts and culture",
+    "u": "https://www.visitswanseabay.com/whats-on/arts-and-culture/",
+    "s": "live",
+    "note": "Category list. Added 2 January 2027 because the main list only loads its first 15 events.",
+    "group": "swansea",
     "half": "Sunday"
   }
 ]

@@ -64,6 +64,8 @@ def write(path, rows, cols):
 def sources():
     out = []
     for s in json.load(open(SOURCES, encoding="utf-8")):
+        if s.get("parked"):  # dead address: the page reader still tries it, brief.py says when it is back
+            continue
         half = "EVERY" if EVERY_RUN.search(s["u"]) else s.get("half", "")
         out.append({"id": slug(s["n"]), "half": half, "name": s["n"], "url": s["u"], "site_status": s.get("s", "")})
     return out

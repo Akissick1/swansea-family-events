@@ -110,6 +110,20 @@ def main(guide):
     print("\nREAD THESE WITH FIRECRAWL, then mark each one:")
     for r, why in other:
         print(f"  {r['id']}  {r['name']}  {r['url']}  ({why})")
+    for i, n, u in back_online(guide, idx):
+        print(f"\nBACK ONLINE: {n} ({i}) loads again at {u}. Check it is the right site, then un-park it in the source list.")
+
+
+def back_online(guide, idx):
+    """Parked sources (dead addresses) that loaded in the last page read."""
+    if guide == "family":
+        with open(f"{TOOLS}/family/sources.tsv", encoding="utf-8") as f:
+            parked = {r["id"]: r["name"] for r in csv.DictReader(f, delimiter="\t") if r["schedule"] == "PARKED"}
+    else:
+        with open(f"{TOOLS}/adults/sources_split.json", encoding="utf-8") as f:
+            parked = {re.sub(r"[^a-z0-9]+", "-", s["n"].lower()).strip("-"): s["n"] for s in json.load(f) if s.get("parked")}
+    return [(i, n, idx[f"{guide}:{i}"]["url"]) for i, n in parked.items()
+            if idx.get(f"{guide}:{i}", {}).get("state") == "ok"]
 
 
 if __name__ == "__main__":
