@@ -52,7 +52,7 @@ id	schedule	name	url
 37g	THU	penllergare.org	https://penllergare.org/whatson/
 37h	THU	visitbridgend.co.uk	https://www.visitbridgend.co.uk/whats-on
 38	MONTHLY	swansea.gov.uk	https://www.swansea.gov.uk/whatson
-39	MONTHLY	swansea.gov.uk	https://www.swansea.gov.uk/article/23504/COAST---Children-and-young-people-events-calendar
+39	MONTHLY	swansea.gov.uk free and low cost events	https://www.swansea.gov.uk/freeevents
 40	MONTHLY	swanseamuseum.co.uk	http://www.swanseamuseum.co.uk/whats-on/
 41	MONTHLY	swanseacommunityfarm.org.uk	https://www.swanseacommunityfarm.org.uk/
 42	MONTHLY	thelcswansea.com	https://www.thelcswansea.com/
@@ -75,7 +75,7 @@ H1	MONTHLY	Happity Swansea, all 7 weekday pages	https://www.happity.co.uk/swanse
 H2	MONTHLY	Happity Neath, all 7 weekday pages	https://www.happity.co.uk/neath/baby-toddler-classes
 H3	MONTHLY	Happity Port Talbot, all 7 weekday pages	https://www.happity.co.uk/port-talbot/baby-toddler-classes
 H4	MONTHLY	Happity Llanelli, all 7 weekday pages	https://www.happity.co.uk/llanelli/baby-toddler-classes
-B1	EVERY	Libraries Wales events (rhyme times)	https://llyfrgelloedd.cymru/
+B1	EVERY	Libraries Wales events (rhyme times)	https://libraries.wales/all-events/
 B2	EVERY	NPT Bookstart song and rhyme	https://www.npt.gov.uk/libraries/learning-and-wellbeing/babies-and-toddlers/
 B3	MON	Baby Sensory Swansea East timetable	https://www.babysensory.com/swanseaeast/timetable
 B4	MON	Baby Sensory Swansea West timetable	https://www.babysensory.com/swanseawest/timetable

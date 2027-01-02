@@ -25,13 +25,13 @@ id	schedule	name	url	status	page_total	read_count	note
 T5	EVERY	visitswanseabay.com	https://www.visitswanseabay.com/swansea-christmas/christmas-parade/	partial	Page returned the generic VSB template		
 T6	EVERY	visitswanseabay.com	https://www.visitswanseabay.com/swansea-prom/swansea-bay-rider/	failed	not opened this run (time budget)		
 T10	EVERY	walesnationalairshow.com	https://www.walesnationalairshow.com/	blocked	Cookie banner only		
-B1	EVERY	Libraries Wales events (rhyme times)	https://llyfrgelloedd.cymru/	partial	Welsh landing page, no rhyme times		
+B1	EVERY	Libraries Wales events (rhyme times)	https://libraries.wales/all-events/	partial	Welsh landing page, no rhyme times		
 L1	EVERY	Freedom Leisure Swansea timetables, 6 centres (today only)	https://www.freedom-leisure.co.uk/centres/morriston-leisure-centre/timetables/	failed	not opened this run (time budget)		
 L2	EVERY	Wales National Pool Swansea timetable	https://www.swanseabaysportspark.wales/opening-hours/	todo			
 P3	THU	Stagecoach Carmarthen	https://www.stagecoach.co.uk/carmarthen	failed	not opened this run (time budget)		
 P7	THU	Brave Arts Theatre Company classes	https://app.classmanager.com/classes/brave-arts-theatre-company	failed	not opened this run (time budget)		
 14g	MON	woodrowscoffee.co.uk	https://www.woodrowscoffee.co.uk/tickets	failed	not opened this run (time budget)		
 L3	MON	Celtic Leisure pool programmes (Aberavon, Neath)	https://celticleisure.org/swimming/	failed	not opened this run (time budget)		
-39	MONTHLY	swansea.gov.uk	https://www.swansea.gov.uk/article/23504/COAST---Children-and-young-people-events-calendar	failed	not opened this run (time budget)		
+39	MONTHLY	swansea.gov.uk	https://www.swansea.gov.uk/freeevents	failed	not opened this run (time budget)		
 42	MONTHLY	thelcswansea.com	https://www.thelcswansea.com/	failed	not opened this run (time budget)		
 47	MONTHLY	skiddle.com	https://www.skiddle.com/whats-on/Swansea/	failed	not opened this run (time budget)		

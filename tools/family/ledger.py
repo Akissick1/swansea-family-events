@@ -12,6 +12,9 @@ Added 8 November 2026 after Ashley asked how to make sure every site is checked 
       permanent limit of the site (Freedom Leisure timetables show today only) and needs a note. Give the page's own total and how many
       items you captured whenever the page prints a total. full with READ_COUNT < PAGE_TOTAL
       is refused.
+  python3 tools/family/ledger.py gate
+      Lists every due source not opened yet and exits 3 while there are any. Run it before building the
+      page. "check" refuses to run until it passes, and "mark" refuses excuses such as "time budget".
   python3 tools/family/ledger.py check PAGE.html [PREVIOUS_PAGE.html]
       Exit code 0 only when every due source is "full" and the page passes its checks.
       Otherwise prints ATTENTION lines, writes tools/family/retry.tsv so the next run starts
@@ -21,6 +24,8 @@ Added 8 November 2026 after Ashley asked how to make sure every site is checked 
 import csv, datetime as dt, json, os, re, sys
 
 HERE = os.path.dirname(os.path.abspath(__file__))
+sys.path.insert(0, os.path.dirname(HERE))
+import gate as finish  # tools/gate.py: no source may be left unopened
 SOURCES = os.path.join(HERE, "sources.tsv")
 LEDGER = os.path.join(HERE, "ledger.tsv")
 RETRY = os.path.join(HERE, "retry.tsv")
@@ -85,6 +90,7 @@ def mark(sid, status, total="", count="", note=""):
     hit = [r for r in rows if r["id"] == sid]
     if not hit:
         sys.exit(f"{sid} is not in today's ledger; run plan first or check the id")
+    finish.check_mark(sid, status, total, count, note)
     if status == "full" and total and count and int(count) < int(total):
         sys.exit(f"refused: {sid} read {count} of {total}. That is partial, not full. Keep reading or mark it partial.")
     hit[0].update(status=status, page_total=total, read_count=count, note=note)
@@ -135,6 +141,7 @@ def check(page, prev=None):
     rows = read(LEDGER)
     if not rows:
         sys.exit("no ledger: run plan at the start of the run")
+    finish.gate(rows, quiet=True)  # stops here, writing nothing, while any source is unopened
     bad = [r for r in rows if r["status"] not in ("full", "limited")]
     limited = [r for r in rows if r["status"] == "limited"]
     problems = page_checks(page, prev)
@@ -168,6 +175,8 @@ if __name__ == "__main__":
     elif cmd == "mark":
         a = sys.argv[2:]
         mark(a[0], a[1], *(a[2:4]), " ".join(a[4:]))
+    elif cmd == "gate":
+        finish.gate(read(LEDGER))
     elif cmd == "check":
         check(sys.argv[2], sys.argv[3] if len(sys.argv) > 3 else None)
     else:
