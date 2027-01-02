@@ -1,13 +1,13 @@
 Showing 25 of 105 performances
-MATILDA THE MUSICAL
-9 Dec, 2026 - 17 Jan, 2027
-Donald Gordon Theatre
-Musicals
 FRAMERATE: PULSE OF THE EARTH
 by ScanLAB Projects
 27 Oct, 2026 - 31 Jan, 2027
 Annwn Immersive: Bocs + Arcêd
 Immersive experiences
+MATILDA THE MUSICAL
+9 Dec, 2026 - 17 Jan, 2027
+Donald Gordon Theatre
+Musicals
 A Wales Millennium Centre Production
 BARRYLESQUE (OH! IT'S A PARODY!)
 16 Dec, 2026 - 2 Jan, 2027
@@ -427,8 +427,8 @@ BALLET SHOES
 25 - 29 Jan, 2028
 Donald Gordon Theatre
 Drama and theatre
-LINK MATILDA THE MUSICAL 9 Dec, 2026 - 17 Jan, 2027 Donald Gordon Theatre Musicals | https://www.wmc.org.uk/events/matilda-the-musical
 LINK FRAMERATE: PULSE OF THE EARTH by ScanLAB Projects 27 Oct, 2026 - 31 Jan, 2027 Annwn Immersive: Bocs + Arcêd Immersive ex | https://www.wmc.org.uk/events/framerate-pulse-of-the-earth
+LINK MATILDA THE MUSICAL 9 Dec, 2026 - 17 Jan, 2027 Donald Gordon Theatre Musicals | https://www.wmc.org.uk/events/matilda-the-musical
 LINK A Wales Millennium Centre Production BARRYLESQUE (OH! IT'S A PARODY!) 16 Dec, 2026 - 2 Jan, 2027 Weston Studio Cabaret | https://www.wmc.org.uk/events/barrylesque-oh-its-a-parody
 LINK TCHAIKOVSKY 5 7 Jan BBC Hoddinott Hall Music | https://www.wmc.org.uk/events/tchaikovsky-5
 LINK DRAIG FEST 2027: QUEERING LUNAR NEW YEAR 16 Jan Cabaret | https://www.wmc.org.uk/events/draig-fest-2027-queering-lunar-new-year

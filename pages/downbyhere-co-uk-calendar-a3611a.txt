@@ -1,9 +1,4 @@
 UPCOMING EVENTS
-FUNKED UP! NEW YEARS' EVE PARTY!
-Thu, 31 Dec 202621:00 Fri, 1 Jan 202702:00
-Down By Here (map)
-The funkiest NYE party in town as the legendary Funked Up! DJs head to High Street!
-VIEW EVENT →
 ROGUES' GALLERY COMEDY CLUB: HARRIET DYER + MIKE REED
 Thursday 7 January 2027
 19:00 22:30
@@ -129,18 +124,13 @@ Down By Here (map)
 Midnight Tornado - Music News & Events presents The Heavy Souls plus We The Sun, Stone Deaf & Casey Maunder live in Swansea.
 Earlybird tickets limited to 50
 VIEW EVENT →
-LINK Live Music | https://www.downbyhere.co.uk/calendar?category=Live+Music
-LINK Community Events | https://www.downbyhere.co.uk/calendar?category=Community+Events
-LINK FUNKED UP! NEW YEARS' EVE PARTY! | https://www.downbyhere.co.uk/calendar/funked-up-new-years-eve-party
-LINK (map) | http://maps.google.com/?q=210%20High%20Street%20Swansea,%20Wales,%20SA1%201PE%20United%20Kingdom
-LINK Google Calendar | http://www.google.com/calendar/event?action=TEMPLATE&text=Funked%20Up%21%20New%20Years%27%20Eve%20Party%21&dates=20261231T210000Z/20270101T020000Z&location=210%20High%20Street%2C%20Swansea%2C%20Wales%2C%20SA1%201PE%2C%20United%20Kingdom
-LINK ICS | https://www.downbyhere.co.uk/calendar/funked-up-new-years-eve-party?format=ical
-LINK VIEW EVENT → | https://www.downbyhere.co.uk/calendar/funked-up-new-years-eve-party
 LINK Comedy & Cabaret | https://www.downbyhere.co.uk/calendar?category=Comedy+%26+Cabaret
 LINK ROGUES' GALLERY COMEDY CLUB: HARRIET DYER + MIKE REED | https://www.downbyhere.co.uk/calendar/rogues-gallery-comedy-club-harriet-dyer-mike-reed
+LINK (map) | http://maps.google.com/?q=210%20High%20Street%20Swansea,%20Wales,%20SA1%201PE%20United%20Kingdom
 LINK Google Calendar | http://www.google.com/calendar/event?action=TEMPLATE&text=Rogues%27%20Gallery%20Comedy%20Club%3A%20Harriet%20Dyer%20%2B%20Mike%20Reed&dates=20270107T190000Z/20270107T223000Z&location=210%20High%20Street%2C%20Swansea%2C%20Wales%2C%20SA1%201PE%2C%20United%20Kingdom
 LINK ICS | https://www.downbyhere.co.uk/calendar/rogues-gallery-comedy-club-harriet-dyer-mike-reed?format=ical
 LINK VIEW EVENT → | https://www.downbyhere.co.uk/calendar/rogues-gallery-comedy-club-harriet-dyer-mike-reed
+LINK Live Music | https://www.downbyhere.co.uk/calendar?category=Live+Music
 LINK SNAIL + ROSIE'S BAD DREAM + FRISBEES IN THE FOG + WINTER SUN | https://www.downbyhere.co.uk/calendar/snail-rosies-bad-dream-frisbees-in-the-fog-winter-sun
 LINK Google Calendar | http://www.google.com/calendar/event?action=TEMPLATE&text=Snail%20%2B%20Rosie%27s%20Bad%20Dream%20%2B%20Frisbees%20In%20The%20Fog%20%2B%20Winter%20Sun&dates=20270123T190000Z/20270123T230000Z&location=210%20High%20Street%2C%20Swansea%2C%20Wales%2C%20SA1%201PE%2C%20United%20Kingdom
 LINK ICS | https://www.downbyhere.co.uk/calendar/snail-rosies-bad-dream-frisbees-in-the-fog-winter-sun?format=ical
@@ -219,6 +209,11 @@ LINK HEAVY SOULS + SPECIAL GUESTS | https://www.downbyhere.co.uk/calendar/heavy-
 LINK Google Calendar | http://www.google.com/calendar/event?action=TEMPLATE&text=Heavy%20Souls%20%2B%20special%20guests&dates=20270522T180000Z/20270522T213000Z&location=210%20High%20Street%2C%20Swansea%2C%20Wales%2C%20SA1%201PE%2C%20United%20Kingdom
 LINK ICS | https://www.downbyhere.co.uk/calendar/heavy-souls-special-guests?format=ical
 LINK VIEW EVENT → | https://www.downbyhere.co.uk/calendar/heavy-souls-special-guests
+LINK Community Events | https://www.downbyhere.co.uk/calendar?category=Community+Events
+LINK Funked Up! New Years' Eve Party! | https://www.downbyhere.co.uk/calendar/funked-up-new-years-eve-party
+LINK Google Calendar | http://www.google.com/calendar/event?action=TEMPLATE&text=Funked%20Up%21%20New%20Years%27%20Eve%20Party%21&dates=20261231T210000Z/20270101T020000Z&location=210%20High%20Street%2C%20Swansea%2C%20Wales%2C%20SA1%201PE%2C%20United%20Kingdom
+LINK ICS | https://www.downbyhere.co.uk/calendar/funked-up-new-years-eve-party?format=ical
+LINK View Event → | https://www.downbyhere.co.uk/calendar/funked-up-new-years-eve-party
 LINK The Down By Here Open Mic | https://www.downbyhere.co.uk/calendar/the-down-by-here-open-mic-ybksl-t7lds
 LINK Google Calendar | http://www.google.com/calendar/event?action=TEMPLATE&text=The%20Down%20By%20Here%20Open%20Mic&dates=20261223T190000Z/20261223T200000Z&location=210%20High%20Street%2C%20Swansea%2C%20Wales%2C%20SA1%201PE%2C%20United%20Kingdom
 LINK ICS | https://www.downbyhere.co.uk/calendar/the-down-by-here-open-mic-ybksl-t7lds?format=ical
@@ -337,7 +332,3 @@ LINK Blind Yeo + Ice Baths + josh Ace | https://www.downbyhere.co.uk/calendar/sa
 LINK Google Calendar | http://www.google.com/calendar/event?action=TEMPLATE&text=Blind%20Yeo%20%2B%20Ice%20Baths%20%2B%20josh%20Ace&dates=20261121T190000Z/20261121T223000Z&location=210%20High%20Street%2C%20Swansea%2C%20Wales%2C%20SA1%201PE%2C%20United%20Kingdom
 LINK ICS | https://www.downbyhere.co.uk/calendar/saqwbrq2ycunpi0kijj7l0cteu81ad?format=ical
 LINK View Event → | https://www.downbyhere.co.uk/calendar/saqwbrq2ycunpi0kijj7l0cteu81ad
-LINK Yscolan: Ceri Rhys Matthews' Welsh Folk Tune School | https://www.downbyhere.co.uk/calendar/yscolan-ceri-rhys-matthews-welsh-folk-tune-school-xdep4
-LINK Google Calendar | http://www.google.com/calendar/event?action=TEMPLATE&text=Yscolan%3A%20Ceri%20Rhys%20Matthews%27%20Welsh%20Folk%20Tune%20School&dates=20261121T120000Z/20261121T140000Z&location=210%20High%20Street%2C%20Swansea%2C%20Wales%2C%20SA1%201PE%2C%20United%20Kingdom
-LINK ICS | https://www.downbyhere.co.uk/calendar/yscolan-ceri-rhys-matthews-welsh-folk-tune-school-xdep4?format=ical
-LINK View Event → | https://www.downbyhere.co.uk/calendar/yscolan-ceri-rhys-matthews-welsh-folk-tune-school-xdep4

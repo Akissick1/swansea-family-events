@@ -125,12 +125,6 @@ Venue: Cardiff Glee Club
 Price: £15 (£10 concs)
 Plus: McClain Beirne
 Show starts: 19:30 (Doors open approx 30 mins earlier)
-Hatty Preston, Michael Odewale, Phil Chapman
-Date: Fri 15 Jan 2027
-Venue: Cardiff Glee Club
-Price: £23.50 (£15 concs)
-Plus: Ben Treloar
-Show starts: 19:30 (Doors open approx 30 mins earlier)
 Paul Smith: Happy
 Date: Fri 15 Jan 2027
 Venue: Cardiff Utilita Arena
@@ -141,6 +135,12 @@ Date: Fri 15 Jan 2027
 Venue: Wrexham Stiwt Theatre
 Price: £25
 Plus: Faizan Shah, Harvey Hawkins
+Show starts: 19:30 (Doors open approx 30 mins earlier)
+Hatty Preston, Michael Odewale, Phil Chapman
+Date: Fri 15 Jan 2027
+Venue: Cardiff Glee Club
+Price: £23.50 (£15 concs)
+Plus: Ben Treloar
 Show starts: 19:30 (Doors open approx 30 mins earlier)
 Hatty Preston, Michael Odewale, Phil Chapman
 Date: Sat 16 Jan 2027
@@ -295,8 +295,8 @@ ABOUT US
 PRIVACY NOTICE
 CONTACT US
 Quote
-“Comedy is created when someone is trying very earnestly to do what he feels is the right thing to do at that moment.”
-– Madelaine Khan
+“Comedy is simply a funny way of being serious.”
+– Peter Ustinov
 Website and all original content copyright © Chortle 2000 - 2027.
 Designed and build by Powder Blue in association with Chortle.
 This web site uses cookies, read our policy.
@@ -312,14 +312,14 @@ LINK Roger Monkhouse | https://www.chortle.co.uk/comics/r/81/roger_monkhouse
 LINK Tom Houghton | https://www.chortle.co.uk/comics/t/34359/tom_houghton
 LINK Hatty Preston | https://www.chortle.co.uk/comics/h/34651/hatty_preston
 LINK Robin Morgan | https://www.chortle.co.uk/comics/r/34193/robin_morgan
-LINK Michael Odewale | https://www.chortle.co.uk/comics/m/34320/michael_odewale
-LINK Phil Chapman | https://www.chortle.co.uk/comics/p/34491/phil_chapman
 LINK Paul Smith: Happy | https://www.chortle.co.uk/shows/tour/p/38692/_paul_smith%3A_happy
 LINK Cardiff Utilita Arena | https://www.chortle.co.uk/venues/6/wales/392/cardiff_utilita_arena
 LINK BOOK NOW | https://ticketmaster-uk.pxf.io/c/1296141/431519/7559?u=https://www.ticketmaster.co.uk/paul-smith-happy-cardiff-15-01-2027/event/36006458E0558F72
 LINK Russell Kane | https://www.chortle.co.uk/comics/r/160/russell_kane
 LINK Tony Law | https://www.chortle.co.uk/comics/t/299/tony_law
 LINK Wrexham Stiwt Theatre | https://www.chortle.co.uk/venues/6/wales/612/wrexham_stiwt_theatre
+LINK Michael Odewale | https://www.chortle.co.uk/comics/m/34320/michael_odewale
+LINK Phil Chapman | https://www.chortle.co.uk/comics/p/34491/phil_chapman
 LINK BOOK NOW | https://ticketmaster-uk.pxf.io/c/1296141/431519/7559?u=https://www.ticketmaster.co.uk/paul-smith-happy-cardiff-16-01-2027/event/36006458E0568F74
 LINK Jack Whitehall: Bad Influence | https://www.chortle.co.uk/shows/tour/j/38690/_jack_whitehall%3A_bad_influence
 LINK Swansea Building Society Arena | https://www.chortle.co.uk/venues/6/wales/7551/swansea_building_society_arena
@@ -657,366 +657,8 @@ ABOUT US
 PRIVACY NOTICE
 CONTACT US
 Quote
-“I like nonsense, it wakes up the brain cells”
-– Dr Seuss
-Website and all original content copyright © Chortle 2000 - 2027.
-Designed and build by Powder Blue in association with Chortle.
-LINK ADD A LISTING | https://www.chortle.co.uk/add-listing
-LINK LONDON | https://www.chortle.co.uk/comedy-region/10/london
-LINK MANCHESTER | https://www.chortle.co.uk/comedy-region/35/greater_manchester
-LINK SCOTLAND | https://www.chortle.co.uk/comedy-region/7/scotland
-LINK Kiri Pritchard-McLean: Josgin | https://www.chortle.co.uk/shows/tour/k/40584/_kiri_pritchard-mclean%3A_josgin
-LINK Bangor Pontio | https://www.chortle.co.uk/venues/6/wales/5230/bangor_pontio
-LINK Riona O'Connor & Olga Thompson: Middle Rage | https://www.chortle.co.uk/shows/tour/r/40555/_riona_oconnor_%26_olga_thompson%3A_middle_rage
-LINK Cardiff Glee Club | https://www.chortle.co.uk/venues/6/wales/193/cardiff_glee_club
-LINK BOOK NOW | https://ticketmaster-uk.pxf.io/c/1296141/431519/7559?u=https://www.ticketmaster.co.uk/riona-oconnor-olga-thompson-middle-rage-cardiff-24-10-2027/event/1F0065145102631F
-LINK Robin Morgan: Silly Goose | https://www.chortle.co.uk/shows/tour/r/40546/_robin_morgan%3A_silly_goose
-LINK Wankernomics: Hard Stop | https://www.chortle.co.uk/shows/tour/w/40606/_wankernomics%3A_hard_stop
-LINK Cardiff New Theatre | https://www.chortle.co.uk/venues/6/wales/72/cardiff_new_theatre
-LINK BOOK NOW | https://ticketmaster-uk.pxf.io/c/1296141/431519/7559?u=https://www.ticketmaster.co.uk/wnkernomics-hard-stop-cardiff-30-10-2027/event/350065788DF4271C
-LINK Mike Bubbins: Ideasman | https://www.chortle.co.uk/shows/tour/m/38495/_mike_bubbins%3A_ideasman
-LINK Llandudno Venue Cymru | https://www.chortle.co.uk/venues/6/wales/336/llandudno_venue_cymru
-LINK BOOK NOW | https://ticketmaster-uk.pxf.io/c/1296141/431519/7559?u=https://www.ticketmaster.co.uk/mike-bubbins-ideas-man-llandudno-31-10-2027/event/1F006359C3047E25
-LINK Josh Jones: Confessions Of A Leggy Blonde | https://www.chortle.co.uk/shows/tour/j/40582/_josh_jones%3A_confessions_of_a_leggy_blonde
-LINK Paddy McGuinness: Blast From the Past | https://www.chortle.co.uk/shows/tour/p/40595/_paddy_mcguinness%3A_blast_from_the_past
-LINK Rhyl Pavilion Theatre | https://www.chortle.co.uk/venues/6/wales/888/rhyl_pavilion_theatre
-LINK BOOK NOW | https://www.seetickets.com/event/paddy-mcguinness/rhyl-pavilion/3748181?aff=id1chortle
-LINK Sophie McCartney: Queenage Dirtbag | https://www.chortle.co.uk/shows/tour/s/40587/_sophie_mccartney%3A_queenage_dirtbag
-LINK Wrexham William Aston Hall | https://www.chortle.co.uk/venues/6/wales/2064/wrexham_william_aston_hall
-LINK BOOK NOW | https://ticketmaster-uk.pxf.io/c/1296141/431519/7559?u=https://www.ticketmaster.co.uk/sophie-mccartney-queenage-dirtbag-wrexham-12-11-2027/event/1F006556A7223ECE
-LINK We Saw That: Don't Die On That Hill | https://www.chortle.co.uk/shows/tour/w/40615/_we_saw_that%3A_dont_die_on_that_hill
-LINK BOOK NOW | https://ticketmaster-uk.pxf.io/c/1296141/431519/7559?u=https://www.ticketmaster.co.uk/we-saw-that-dont-die-on-cardiff-05-12-2027/event/1F0065835049D1A6
-LINK Joe Lycett: Do You Really Lycett? | https://www.chortle.co.uk/shows/tour/j/40228/_joe_lycett%3A_do_you_really_lycett%3F
-LINK Swansea Building Society Arena | https://www.chortle.co.uk/venues/6/wales/7551/swansea_building_society_arena
-LINK BOOK NOW | https://prf.hn/l/xEMlpoz/
-LINK Chris McCausland: Waffle | https://www.chortle.co.uk/shows/tour/c/40583/_chris_mccausland%3A_waffle
-LINK BOOK NOW | https://ticketmaster-uk.pxf.io/c/1296141/431519/7559?u=https://www.ticketmaster.co.uk/chris-mccausland-waffle-llandudno-26-01-2028/event/1F006564811A139C
-LINK Aberystwyth Arts Centre | https://www.chortle.co.uk/venues/6/wales/306/aberystwyth_arts_centre
-LINK BOOK NOW | https://ticketmaster-uk.pxf.io/c/1296141/431519/7559?u=https://www.ticketmaster.co.uk/chris-mccausland-waffle-aberystwyth-27-01-2028/event/37006563388A995F
-LINK Swansea Grand Theatre | https://www.chortle.co.uk/venues/6/wales/39/swansea_grand_theatre
-LINK BOOK NOW | https://ticketmaster-uk.pxf.io/c/1296141/431519/7559?u=https://www.ticketmaster.co.uk/chris-mccausland-waffle-swansea-29-01-2028/event/1F006564A336390A
-LINK BOOK NOW | https://ticketmaster-uk.pxf.io/c/1296141/431519/7559?u=https://www.ticketmaster.co.uk/chris-mccausland-waffle-cardiff-30-01-2028/event/35006564E8059AE1
-LINK Jimmy Carr: Killing Jokes | https://www.chortle.co.uk/shows/tour/j/40578/_jimmy_carr%3A_killing_jokes
-LINK BOOK NOW | https://ticketmaster-uk.pxf.io/c/1296141/431519/7559?u=https://www.ticketmaster.co.uk/jimmy-carr-killing-jokes-llandudno-02-02-2028/event/1F00654FB7CC4B57
-LINK BOOK NOW | https://ticketmaster-uk.pxf.io/c/1296141/431519/7559?u=https://www.ticketmaster.co.uk/jimmy-carr-killing-jokes-llandudno-02-02-2028/event/1F00654FB7D14B62
-LINK Pete Firman: Jokus Pokus | https://www.chortle.co.uk/shows/tour/p/40581/_pete_firman%3A_jokus_pokus
-LINK Monmouth Savoy Theatre | https://www.chortle.co.uk/venues/6/wales/1601/monmouth_savoy_theatre
-LINK BOOK NOW | https://ticketmaster-uk.pxf.io/c/1296141/431519/7559?u=https://www.ticketmaster.co.uk/pete-firman-jokus-pokus-monmouth-12-02-2028/event/37006553EC8692B5
-LINK BOOK NOW | https://www.seetickets.com/event/paddy-mcguinness/swansea-building-society-arena/3748195?aff=id1chortle
-LINK BOOK NOW | https://www.seetickets.com/event/paddy-mcguinness/new-theatre/3748196?aff=id1chortle
-LINK Tom Allen: Totally | https://www.chortle.co.uk/shows/tour/t/40564/_tom_allen%3A_totally
-LINK BOOK NOW | https://ticketmaster-uk.pxf.io/c/1296141/431519/7559?u=https://www.ticketmaster.co.uk/tom-allen-totally-cardiff-19-02-2028/event/3500653DF8B4F52D
-LINK George Lewis: It Goes By So Fast | https://www.chortle.co.uk/shows/tour/g/40618/_george_lewis%3A_it_goes_by_so_fast
-LINK MC Hammersmith: Ice Ice Nepo Baby | https://www.chortle.co.uk/shows/edinburgh_fringe_2026/m/39252/_mc_hammersmith%3A_ice_ice_nepo_baby
-LINK BOOK NOW | https://ticketmaster-uk.pxf.io/c/1296141/431519/7559?u=https://www.ticketmaster.co.uk/mc-hammersmith-ice-ice-nepo-baby-cardiff-25-03-2028/event/3500657084A313E2
-LINK BOOK NOW | https://ticketmaster-uk.pxf.io/c/1296141/431519/7559?u=https://www.ticketmaster.co.uk/george-lewis-it-goes-by-so-cardiff-28-05-2028/event/35006588E6BDC1DB
-LINK BOOK NOW | https://ticketmaster-uk.pxf.io/c/1296141/431519/7559?u=https://www.ticketmaster.co.uk/tom-allen-totally-swansea-03-06-2028/event/3E00653C01BB8EB5
-LINK « | https://www.chortle.co.uk/venues/6/wales/p1
-LINK 2 | https://www.chortle.co.uk/venues/6/wales/p2
-LINK 3 | https://www.chortle.co.uk/venues/6/wales/p3
-LINK 4 | https://www.chortle.co.uk/venues/6/wales/p4
-LINK 5 | https://www.chortle.co.uk/venues/6/wales/p5
-LINK 6 | https://www.chortle.co.uk/venues/6/wales/p6
-LINK 7 | https://www.chortle.co.uk/venues/6/wales/p7
-LINK » | https://www.chortle.co.uk/venues/6/wales/p7
-LINK Barry The Small Space | https://www.chortle.co.uk/venues/6/wales/8499/barry_the_small_space
-LINK Blackwood Miners' Institute | https://www.chortle.co.uk/venues/6/wales/436/blackwood_miners_institute
-LINK Cardiff Chapter Arts Centre | https://www.chortle.co.uk/venues/6/wales/954/cardiff_chapter_arts_centre
-LINK Cardiff Gate Arts Centre | https://www.chortle.co.uk/venues/6/wales/999/cardiff_gate_arts_centre
-LINK Cardiff Sherman Theatre | https://www.chortle.co.uk/venues/6/wales/225/cardiff_sherman_theatre
-LINK Cardiff Utilita Arena | https://www.chortle.co.uk/venues/6/wales/392/cardiff_utilita_arena
-LINK Cardiff Wales Millennium Centre | https://www.chortle.co.uk/venues/6/wales/638/cardiff_wales_millennium_centre
-LINK Cardigan Theatr Mwldan | https://www.chortle.co.uk/venues/6/wales/3315/cardigan_theatr_mwldan
-LINK Carmarthen Lyric | https://www.chortle.co.uk/venues/6/wales/3300/carmarthen_lyric
-LINK Hay-on-Wye Festival | https://www.chortle.co.uk/venues/6/wales/2216/hay-on-wye_festival
-LINK Llanelli Y Ffwrnes | https://www.chortle.co.uk/venues/6/wales/4773/llanelli_y_ffwrnes
-LINK Milford Haven Torch Theatre | https://www.chortle.co.uk/venues/6/wales/1063/milford_haven_torch_theatre
-LINK Mold Theatr Clwyd | https://www.chortle.co.uk/venues/6/wales/700/mold_theatr_clwyd
-LINK Newport Riverfront Theatre | https://www.chortle.co.uk/venues/6/wales/518/newport_riverfront_theatre
-LINK Newtown Theatr Hafren | https://www.chortle.co.uk/venues/6/wales/581/newtown_theatr_hafren
-LINK Pontardawe Arts Centre | https://www.chortle.co.uk/venues/6/wales/127/pontardawe_arts_centre
-LINK Swansea Problematic Pub Comedy Club | https://www.chortle.co.uk/venues/6/wales/8770/swansea_problematic_pub_comedy_club
-LINK Swansea Taliesin Arts Centre | https://www.chortle.co.uk/venues/6/wales/3312/swansea_taliesin_arts_centre
-LINK Wrexham Stiwt Theatre | https://www.chortle.co.uk/venues/6/wales/612/wrexham_stiwt_theatre
-LINK × | https://www.chortle.co.uk/venues/6/wales/p7
-=== page 3 ===
-COMEDY NEWS COMEDIANS ON TOUR FEATURES MAILING LIST CONTACT
-FIND LIVE COMEDY
-Where?
-England
-All London
-London - Central
-London - North
-London - South
-London - East
-London - West
-North East
-All North West
-North West - Greater Manchester
-North West - Liverpool
-All Midlands
-Midlands - West Midlands
-Midlands - East Midlands
-Yorkshire
-The East
-All South East
-South East - Surrey, Kent and Sussex
-South East - Hants, Dorset and Wiltshire
-South East - South Midlands
-South West
-Scotland
-Wales
-Northern Ireland
-Republic of Ireland
-Channel Islands
-When?
-Yesterday
-Today
-Sunday, 3rd January
-Monday, 4th January
-Tuesday, 5th January
-Wednesday, 6th January
-Thursday, 7th January
-Friday, 8th January
-Saturday, 9th January
-Sunday, 10th January
-Monday, 11th January
-Tuesday, 12th January
-Wednesday, 13th January
-Thursday, 14th January
-Friday, 15th January
-Saturday, 16th January
-Sunday, 17th January
-Monday, 18th January
-Tuesday, 19th January
-Wednesday, 20th January
-Thursday, 21st January
-Friday, 22nd January
-Saturday, 23rd January
-Sunday, 24th January
-Monday, 25th January
-Tuesday, 26th January
-Wednesday, 27th January
-Thursday, 28th January
-Friday, 29th January
-Saturday, 30th January
-Sunday, 31st January
-Monday, 1st February
-Tuesday, 2nd February
-Wednesday, 3rd February
-Thursday, 4th February
-Friday, 5th February
-Saturday, 6th February
-Sunday, 7th February
-Monday, 8th February
-Tuesday, 9th February
-Wednesday, 10th February
-Thursday, 11th February
-Friday, 12th February
-Saturday, 13th February
-Sunday, 14th February
-Monday, 15th February
-Tuesday, 16th February
-Wednesday, 17th February
-Thursday, 18th February
-Friday, 19th February
-Saturday, 20th February
-Sunday, 21st February
-Monday, 22nd February
-Tuesday, 23rd February
-Wednesday, 24th February
-Thursday, 25th February
-Friday, 26th February
-Saturday, 27th February
-Sunday, 28th February
-Monday, 1st March
-Tuesday, 2nd March
-Wednesday, 3rd March
-Thursday, 4th March
-Friday, 5th March
-FIND GIGS
-ADD A LISTING
-LIVE COMEDY IN LONDON
-MANCHESTER | SCOTLAND
-Comedy in Wales
-Stand-up comedy listings. These line-ups are as accurate as we can make them, but things change, and it may be worth checking before you travel.
-What's on
-Kiri Pritchard-McLean: Josgin
-Date: Sat 23 Oct 2027
-Venue: Bangor Pontio
-Riona O'Connor & Olga Thompson: Middle Rage
-Date: Sun 24 Oct 2027
-Venue: Cardiff Glee Club
-Show starts: 14:30 (Doors open approx 30 mins earlier)
-BOOK NOW
-Robin Morgan: Silly Goose
-Date: Sat 30 Oct 2027
-Venue: Bangor Pontio
-Wankernomics: Hard Stop
-Date: Sat 30 Oct 2027
-Venue: Cardiff New Theatre
-Show starts: 19:30 (Doors open approx 30 mins earlier)
-BOOK NOW
-Mike Bubbins: Ideasman
-Date: Sun 31 Oct 2027
-Venue: Llandudno Venue Cymru
-Show starts: 19:30 (Doors open approx 30 mins earlier)
-BOOK NOW
-Josh Jones: Confessions Of A Leggy Blonde
-Date: Thu 4 Nov 2027
-Venue: Cardiff Glee Club
-Paddy McGuinness: Blast From the Past
-Date: Sun 7 Nov 2027
-Venue: Rhyl Pavilion Theatre
-Show starts: 19:45 (Doors open approx 30 mins earlier)
-BOOK NOW
-Sophie McCartney: Queenage Dirtbag
-Date: Fri 12 Nov 2027
-Venue: Wrexham William Aston Hall
-Show starts: 19:30 (Doors open approx 30 mins earlier)
-BOOK NOW
-Robin Morgan: Silly Goose
-Date: Sun 28 Nov 2027
-Venue: Cardiff Glee Club
-We Saw That: Don't Die On That Hill
-Date: Sun 5 Dec 2027
-Venue: Cardiff Glee Club
-Show starts: 18:45 (Doors open approx 30 mins earlier)
-BOOK NOW
-Joe Lycett: Do You Really Lycett?
-Date: Thu 9 Dec 2027
-Venue: Swansea Building Society Arena
-Show starts: 19:30 (Doors open approx 30 mins earlier)
-BOOK NOW
-Joe Lycett: Do You Really Lycett?
-Date: Fri 10 Dec 2027
-Venue: Swansea Building Society Arena
-Show starts: 19:30 (Doors open approx 30 mins earlier)
-BOOK NOW
-Chris McCausland: Waffle
-Date: Wed 26 Jan 2028
-Venue: Llandudno Venue Cymru
-Show starts: 19:30 (Doors open approx 30 mins earlier)
-BOOK NOW
-Chris McCausland: Waffle
-Date: Thu 27 Jan 2028
-Venue: Aberystwyth Arts Centre
-Show starts: 19:30 (Doors open approx 30 mins earlier)
-BOOK NOW
-Chris McCausland: Waffle
-Date: Fri 28 Jan 2028
-Venue: Wrexham William Aston Hall
-Chris McCausland: Waffle
-Date: Sat 29 Jan 2028
-Venue: Swansea Grand Theatre
-Show starts: 19:00 (Doors open approx 30 mins earlier)
-BOOK NOW
-Chris McCausland: Waffle
-Date: Sun 30 Jan 2028
-Venue: Cardiff New Theatre
-Show starts: 19:30 (Doors open approx 30 mins earlier)
-BOOK NOW
-Jimmy Carr: Killing Jokes
-Date: Wed 2 Feb 2028
-Venue: Llandudno Venue Cymru
-Show starts: 19:00 (Doors open approx 30 mins earlier)
-BOOK NOW
-Jimmy Carr: Killing Jokes
-Date: Wed 2 Feb 2028
-Venue: Llandudno Venue Cymru
-Show starts: 21:30 (Doors open approx 30 mins earlier)
-BOOK NOW
-Pete Firman: Jokus Pokus
-Date: Sat 12 Feb 2028
-Venue: Monmouth Savoy Theatre
-Show starts: 19:30 (Doors open approx 30 mins earlier)
-BOOK NOW
-Paddy McGuinness: Blast From the Past
-Date: Sat 12 Feb 2028
-Venue: Swansea Building Society Arena
-Show starts: 19:45 (Doors open approx 30 mins earlier)
-BOOK NOW
-Paddy McGuinness: Blast From the Past
-Date: Sun 13 Feb 2028
-Venue: Cardiff New Theatre
-Show starts: 19:45 (Doors open approx 30 mins earlier)
-BOOK NOW
-Tom Allen: Totally
-Date: Sat 19 Feb 2028
-Venue: Cardiff New Theatre
-Show starts: 19:30 (Doors open approx 30 mins earlier)
-BOOK NOW
-George Lewis: It Goes By So Fast
-Date: Thu 16 Mar 2028
-Venue: Bangor Pontio
-MC Hammersmith: Ice Ice Nepo Baby
-Date: Sat 25 Mar 2028
-Venue: Cardiff New Theatre
-Show starts: 19:30 (Doors open approx 30 mins earlier)
-BOOK NOW
-Josh Jones: Confessions Of A Leggy Blonde
-Date: Thu 6 Apr 2028
-Venue: Bangor Pontio
-George Lewis: It Goes By So Fast
-Date: Sun 28 May 2028
-Venue: Cardiff New Theatre
-Show starts: 20:00 (Doors open approx 30 mins earlier)
-BOOK NOW
-Tom Allen: Totally
-Date: Sat 3 Jun 2028
-Venue: Swansea Building Society Arena
-Show starts: 19:30 (Doors open approx 30 mins earlier)
-BOOK NOW
-Skip to page
-« 234567 »
-Local Venues
-Aberystwyth Arts Centre
-Bangor Pontio
-Barry The Small Space
-Blackwood Miners' Institute
-Cardiff Chapter Arts Centre
-Cardiff Gate Arts Centre
-Cardiff Glee Club
-Cardiff New Theatre
-Cardiff Sherman Theatre
-Cardiff Utilita Arena
-Cardiff Wales Millennium Centre
-Cardigan Theatr Mwldan
-Carmarthen Lyric
-Hay-on-Wye Festival
-Llandudno Venue Cymru
-Llanelli Y Ffwrnes
-Milford Haven Torch Theatre
-Mold Theatr Clwyd
-Monmouth Savoy Theatre
-Newport Riverfront Theatre
-Newtown Theatr Hafren
-Pontardawe Arts Centre
-Rhyl Pavilion Theatre
-Swansea Building Society Arena
-Swansea Grand Theatre
-Swansea Problematic Pub Comedy Club
-Swansea Taliesin Arts Centre
-Wrexham Stiwt Theatre
-Wrexham William Aston Hall
-Chortle had 242,000 unique visitors in December 2026. We are currently listing 6,526 upcoming comedy events.
-COMEDY IN LONDON | COMEDY IN MANCHESTER | COMEDY IN SCOTLAND
-Quick Links
-COMEDY NEWS
-COMEDIANS
-MAILING LIST
-ON TOUR
-RSS FEED
-FEATURES
-ADD LISTINGS
-TERMS
-COOKIES
-ABOUT US
-PRIVACY NOTICE
-CONTACT US
-Quote
-“Comedy is the ultimate anarchist. ”
-– Tim Allen
+“With comedy I can search for the profound. ”
+– Dario Fo
 Website and all original content copyright © Chortle 2000 - 2027.
 Designed and build by Powder Blue in association with Chortle.
 LINK ADD A LISTING | https://www.chortle.co.uk/add-listing

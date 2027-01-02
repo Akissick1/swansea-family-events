@@ -16,6 +16,8 @@ School Holidays
 Talk
 Welly Wednesday
 Workshop
+Sat 26 Dec 2026 - Fri 01 Jan 2027 10am - 3pm
+Your Back Garden
 Tue 05 Jan 2027 11am - 2:30pm
 Tai Chi Tuesdays
 See all
@@ -70,6 +72,7 @@ LINK School Holidays | https://botanicgarden.wales/visit/whats-on/cat/school-hol
 LINK Talk | https://botanicgarden.wales/visit/whats-on/cat/talk/
 LINK Welly Wednesday | https://botanicgarden.wales/visit/whats-on/cat/welly-wednesday/
 LINK Workshop | https://botanicgarden.wales/visit/whats-on/cat/workshop/
+LINK Your Back Garden | https://botanicgarden.wales/visit/whats-on/event/your-back-garden/
 LINK Tai Chi Tuesdays | https://botanicgarden.wales/visit/whats-on/event/tai-chi-tuesdays/
 LINK See all dates | https://botanicgarden.wales/visit/whats-on/event/tai-chi-tuesdays/
 LINK Tai Chi Tuesdays | https://botanicgarden.wales/visit/whats-on/event/tai-chi-tuesdays-2/
