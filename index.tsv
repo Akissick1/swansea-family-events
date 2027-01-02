@@ -1,212 +1,212 @@
 key	guides	name	url	state	http	pages	total	lines	hash	read_at	note
-aberglasney-org-events-exhibitions-799e40	family:14f	aberglasney.org	https://aberglasney.org/events-exhibitions/	failed		0				2027-01-02T14:20Z	error: Page.goto: net::ERR_HTTP2_PROTOCOL_ERROR at https://aberglasney.org/events-exhibitions/
-aberglasney-org-events-exhibitions-list-4484e8	adults:aberglasney-gardens	Aberglasney Gardens	https://aberglasney.org/events-exhibitions/list/	failed		0				2027-01-02T14:22Z	error: Page.goto: net::ERR_HTTP2_PROTOCOL_ERROR at https://aberglasney.org/events-exhibitions/list/
-academy-arts-by-ebony-jalisa-classforkids-io-f3296f	family:P9	Academy Arts Studios (classes load by script)	https://academy-arts-by-ebony-jalisa.classforkids.io/	blocked	403	0				2027-01-02T14:21Z	HTTP 403
-actif-wales-timetables-00db43	family:L4	Actif Carmarthenshire timetables (Llanelli)	https://actif.wales/timetables/	ok	200	1		50	ec3708a5005d	2027-01-02T14:21Z	last page
-allevents-in-swansea-all-436ddc	adults:allevents-swansea	Allevents Swansea	https://allevents.in/swansea/all	ok	200	3		511	434374e3db06	2027-01-02T14:21Z	last page
-app-classmanager-com-classes-brave-arts-theatre-company-267c69	family:P7	Brave Arts Theatre Company classes	https://app.classmanager.com/classes/brave-arts-theatre-company	blocked	403	0				2027-01-02T14:21Z	HTTP 403
-awenboxoffice-com-whats-on-d5da1d	adults:awen-box-office-grand-pavilion-porthcawl-maesteg-town-hall	Awen box office (Grand Pavilion Porthcawl, Maesteg Town Hall)	https://awenboxoffice.com/whats-on	failed		0				2027-01-02T14:21Z	error: Page.goto: net::ERR_HTTP2_PROTOCOL_ERROR at https://awenboxoffice.com/whats-on
-babysensory-com-swanseaeast-timetable-686b05	family:B3	Baby Sensory Swansea East timetable	https://www.babysensory.com/swanseaeast/timetable	ok	200	1		99	4af4231be0b1	2027-01-02T14:20Z	last page
-babysensory-com-swanseawest-timetable-1b51c4	family:B4	Baby Sensory Swansea West timetable	https://www.babysensory.com/swanseawest/timetable	ok	200	1		97	0bc2f1934114	2027-01-02T14:22Z	last page
-bbc-co-uk-events-now-4ff94b	adults:bbc-national-orchestra-of-wales	BBC National Orchestra of Wales	https://www.bbc.co.uk/events/now	failed	404	0				2027-01-02T14:22Z	HTTP 404
-botanicgarden-wales-visit-whats-on-17b1e1	family:14a,adults:national-botanic-garden-of-wales	botanicgarden.wales	https://botanicgarden.wales/visit/whats-on/	ok	200	1		92	6cdadfac3f9a	2027-01-02T14:19Z	last page
-brangwyn-co-uk-whatson-bc5c58	adults:brangwyn-hall	Brangwyn Hall	https://www.brangwyn.co.uk/whatson	blocked	403	0				2027-01-02T14:21Z	HTTP 403
-brynmeadows-co-uk-services-murder-mystery-dinner-84d1a6	adults:bryn-meadows-murder-mystery-dinners	Bryn Meadows murder mystery dinners	https://www.brynmeadows.co.uk/services/murder-mystery-dinner/	ok	200	1		29	b042cee01b0a	2027-01-02T14:22Z	last page
-bunkersuk-com-location-swansea-3ed4d8	family:37e	bunkersuk.com	https://bunkersuk.com/location/swansea/	ok	200	1		84	f6b76df27b0b	2027-01-02T14:20Z	last page
-cadw-gov-wales-visit-whats-on-find-a-cadw-event-f7b5c8	family:32,adults:cadw-events	cadw.gov.wales	https://cadw.gov.wales/visit/whats-on/find-a-cadw-event	ok	200	1		232	2083d509af9e	2027-01-02T14:20Z	last page
-cardiffcastle-com-events-538420	adults:cardiff-castle	Cardiff Castle	https://www.cardiffcastle.com/events/	partial	200	2		307	2e7f49b7124d	2027-01-02T14:21Z	page 3 gave HTTP 404
-cardiffchristmasmarket-co-uk-af3cff	adults:cardiff-christmas-market	Cardiff Christmas Market	https://www.cardiffchristmasmarket.co.uk/	failed		0				2027-01-02T14:22Z	error: Page.goto: net::ERR_NAME_NOT_RESOLVED at https://www.cardiffchristmasmarket.co.uk/
-cardiffcityfc-co-uk-news-202627-sky-bet-championship-fixture-66f32e	adults:cardiff-city-fc-fixtures	Cardiff City FC fixtures	https://www.cardiffcityfc.co.uk/news/202627-sky-bet-championship-fixtures	ok	202	1		74	a31dab0beb63	2027-01-02T14:21Z	last page
-cardiffdevils-com-7a28bf	adults:cardiff-devils	Cardiff Devils	https://www.cardiffdevils.com/	ok	200	1		112	a8ff4ed6e2a1	2027-01-02T14:22Z	last page
-cardiffphilharmonic-com-future-concerts-a1e0f5	adults:cardiff-philharmonic-orchestra	Cardiff Philharmonic Orchestra	https://cardiffphilharmonic.com/future-concerts	ok	200	1		44	c737b1bf300c	2027-01-02T14:22Z	last page
-cardiffrugby-wales-news-2026-27-urc-fixture-list-confirmed-i-c9f993	adults:cardiff-rugby-fixtures	Cardiff Rugby fixtures	https://www.cardiffrugby.wales/news/2026-27-urc-fixture-list-confirmed-in-landmark-150th-season/	ok	200	1		89	f2ddc9d9fde9	2027-01-02T14:21Z	last page
-cardiffstudents-com-whatson-e0fa84	adults:cardiff-students-union-great-hall	Cardiff Students' Union (Great Hall)	https://www.cardiffstudents.com/whatson/	blocked	403	0				2027-01-02T14:22Z	HTTP 403
-celticleisure-org-swimming-746985	family:L3	Celtic Leisure pool programmes (Aberavon, Neath)	https://celticleisure.org/swimming/	failed		0				2027-01-02T14:21Z	error: Page.goto: net::ERR_HTTP2_PROTOCOL_ERROR at https://celticleisure.org/swimming/
-chapter-org-whats-on-803e56	adults:chapter-arts-centre	Chapter Arts Centre	https://www.chapter.org/whats-on/	failed	404	0				2027-01-02T14:22Z	HTTP 404
-chortle-co-uk-venues-6-wales-4263f5	adults:chortle-comedy-guide-wales	Chortle comedy guide (Wales)	https://www.chortle.co.uk/venues/6/wales	ok	200	5		740	80c5bdc5242d	2027-01-02T14:21Z	last page
-circus-starr-org-uk-events-map-866ccc	family:T9	circus-starr.org.uk	https://www.circus-starr.org.uk/events/map/	ok	200	1		102	e5717f3d8ed3	2027-01-02T14:20Z	last page
-circus-zyair-co-uk-fe2f0b	family:T1	circus-zyair.co.uk	https://circus-zyair.co.uk/	ok	200	1		266	107297dc6043	2027-01-02T14:20Z	last page
-clwb-net-a1a419	adults:clwb-ifor-bach	Clwb Ifor Bach	https://www.clwb.net/	blocked	401	0				2027-01-02T14:21Z	HTTP 401
-clynefarm-com-whats-on-in-swansea-in-2026-226892	family:28	clynefarm.com	https://clynefarm.com/whats-on-in-swansea-in-2026/	ok	200	1		374	6df080161253	2027-01-02T14:20Z	last page
-danceswansea-com-e77ca3	family:P13	Swansea Ballet School	https://danceswansea.com/	ok	200	1		27	f44b9532358f	2027-01-02T14:21Z	last page
-datathistle-com-events-location-mumbles-51-5693-3-9998-b217b9	adults:data-thistle-mumbles-and-swansea	Data Thistle (Mumbles and Swansea)	https://www.datathistle.com/events/location:Mumbles(51.5693,-3.9998)/	failed		0				2027-01-02T14:21Z	error: Page.goto: net::ERR_HTTP2_PROTOCOL_ERROR at https://www.datathistle.com/events/location:Mumbles(51.5693,-3.9998)/
-depotcardiff-com-4c44c0	adults:depot-cardiff	Depot Cardiff	https://www.depotcardiff.com/	ok	200	1		203	0b90dda66195	2027-01-02T14:21Z	last page
-discovercarmarthenshire-com-whats-on-f07ec4	family:45	discovercarmarthenshire.com	https://www.discovercarmarthenshire.com/whats-on/	partial	200	1		281	ce72b2529125	2027-01-02T14:20Z	page 2 error: Locator.click: Timeout 8000ms exceeded.
-downbyhere-co-uk-calendar-a3611a	adults:down-by-here	Down By Here	https://www.downbyhere.co.uk/calendar	ok	200	1		334	be23b552acf6	2027-01-02T14:22Z	last page
-dt-istd-org-find-a-teachers-63929-d53d95	family:P14	Mellin Theatre Arts (Grand Theatre)	https://dt.istd.org/find-a/teachers/63929	ok	200	1		43	096a9601c24c	2027-01-02T14:21Z	last page
-dylanthomasbirthplace-com-events-cc73c9	family:25	dylanthomasbirthplace.com	https://www.dylanthomasbirthplace.com/events/	ok	200	1		103	f2f5e657a331	2027-01-02T14:20Z	last page
-dylanthomastheatre-org-uk-8d3b52	family:P15,adults:dylan-thomas-theatre	Swansea Little Theatre youth theatre	https://www.dylanthomastheatre.org.uk/	blocked	401	0				2027-01-02T14:21Z	HTTP 401
-ents24-com-swansea-events-singleton-park-718181	family:34	ents24.com	https://www.ents24.com/swansea-events/singleton-park	ok	200	1		54	22797a0813fd	2027-01-02T14:20Z	last page
-ents24-com-whatson-swansea-f3eeda	adults:ents24-swansea	Ents24 Swansea	https://www.ents24.com/whatson/swansea	partial	200	1		168	b2c87f718219	2027-01-02T14:22Z	page 2 error: Locator.click: Timeout 8000ms exceeded.
-eventbrite-co-uk-b-united-kingdom-swansea-family-and-educati-feab14	family:14b	Eventbrite browse pages	https://www.eventbrite.co.uk/b/united-kingdom--swansea/family-and-education/	ok	200	1		88	2a670840c44a	2027-01-02T14:19Z	last page
-eventbrite-co-uk-d-united-kingdom-swansea-85684551-mumbles-f08fdd	adults:eventbrite-mumbles	Eventbrite Mumbles	https://www.eventbrite.co.uk/d/united-kingdom--swansea--85684551/mumbles/	failed	405	0				2027-01-02T14:23Z	HTTP 405
-eventbrite-co-uk-d-united-kingdom-swansea-comedy-ca1a0f	adults:eventbrite-swansea-comedy	Eventbrite Swansea: comedy	https://www.eventbrite.co.uk/d/united-kingdom--swansea/comedy/	failed	405	0				2027-01-02T14:22Z	HTTP 405
-eventbrite-co-uk-d-united-kingdom-swansea-nightlife-dcce73	adults:eventbrite-swansea-nightlife	Eventbrite Swansea: nightlife	https://www.eventbrite.co.uk/d/united-kingdom--swansea/nightlife/	failed	405	0				2027-01-02T14:23Z	HTTP 405
-eventbrite-co-uk-d-united-kingdom-swansea-sip-and-paint-defb07	adults:eventbrite-swansea	Eventbrite, Swansea	https://www.eventbrite.co.uk/d/united-kingdom--swansea/sip-and-paint/	failed	405	0				2027-01-02T14:23Z	HTTP 405
-eventbrite-co-uk-d-united-kingdom-swansea-workshops-26a82d	adults:eventbrite-swansea-workshops	Eventbrite Swansea: workshops	https://www.eventbrite.co.uk/d/united-kingdom--swansea/workshops/	failed	405	0				2027-01-02T14:23Z	HTTP 405
-events-dobbies-com-events-by-venue-v-49-0bb671	family:14c	events.dobbies.com	https://events.dobbies.com/events-by-venue/?v=49	ok	200	1		66	965927e8e6a4	2027-01-02T14:19Z	last page
-events-swansea-union-co-uk-85db87	adults:swansea-university-students-union-events	Swansea University Students' Union events	https://events.swansea-union.co.uk/	ok	200	30		1072	cceb63386941	2027-01-02T14:21Z	last page
-events-swanseascoop-com-9a31fe	adults:swansea-scoop-events-calendar	Swansea Scoop events calendar	https://events.swanseascoop.com/	ok	200	1		326	cceac357292c	2027-01-02T14:22Z	last page
-eventslist-co-uk-cardiff-5de69a	adults:eventslist-cardiff	Eventslist Cardiff	https://eventslist.co.uk/cardiff	ok	200	1		1813	487ef91e329c	2027-01-02T14:23Z	last page
-eventslist-co-uk-cardiff-comedy-61f281	adults:eventslist-cardiff-comedy	Eventslist Cardiff: comedy	https://eventslist.co.uk/cardiff/comedy	ok	200	1		268	59b2746e2f8b	2027-01-02T14:23Z	last page
-eventslist-co-uk-cardiff-food-and-drink-ea3394	adults:eventslist-cardiff-food-and-drink	Eventslist Cardiff: food and drink	https://eventslist.co.uk/cardiff/food-and-drink	ok	200	1		264	d085b4816efe	2027-01-02T14:24Z	last page
-eventslist-co-uk-swansea-3d89c1	adults:eventslist-swansea	Eventslist Swansea	https://eventslist.co.uk/swansea	ok	200	1		1698	79f8a09e6c5d	2027-01-02T14:21Z	last page
-eventslist-co-uk-swansea-comedy-8c5a09	adults:eventslist-swansea-comedy	Eventslist Swansea: comedy	https://eventslist.co.uk/swansea/comedy	ok	200	1		249	d5e0791de6a6	2027-01-02T14:23Z	last page
-eventslist-co-uk-swansea-film-bb3ffd	adults:eventslist-swansea-film	Eventslist Swansea: film	https://eventslist.co.uk/swansea/film	ok	200	1		120	3c65d010e85e	2027-01-02T14:23Z	last page
-eventslist-co-uk-swansea-food-and-drink-fe5ffa	adults:eventslist-swansea-food-and-drink	Eventslist Swansea: food and drink	https://eventslist.co.uk/swansea/food-and-drink	ok	200	1		177	720d7650fab7	2027-01-02T14:23Z	last page
-eventslist-co-uk-swansea-lgbtq-f17372	adults:eventslist-swansea-lgbtq	Eventslist Swansea: LGBTQ+	https://eventslist.co.uk/swansea/lgbtq	ok	200	1		107	37d6a5b9f725	2027-01-02T14:23Z	last page
-eventslist-co-uk-swansea-markets-73bf18	adults:eventslist-swansea-markets	Eventslist Swansea: markets	https://eventslist.co.uk/swansea/markets	ok	200	1		206	5c9a7ae24eee	2027-01-02T14:23Z	last page
-eventslist-co-uk-swansea-nightlife-529067	adults:eventslist-swansea-nightlife	Eventslist Swansea: nightlife	https://eventslist.co.uk/swansea/nightlife	ok	200	1		199	481d1708e37f	2027-01-02T14:23Z	last page
-eventslist-co-uk-swansea-talks-c9f81e	adults:eventslist-swansea-talks	Eventslist Swansea: talks	https://eventslist.co.uk/swansea/talks	ok	200	1		202	9641ddcb272c	2027-01-02T14:23Z	last page
-eventslist-co-uk-swansea-venues-b739ed	adults:eventslist-swansea-venues-directory	Eventslist Swansea venues directory	https://eventslist.co.uk/swansea/venues	ok	200	7		1899	54b9fe20b1e5	2027-01-02T14:24Z	last page
-eventslist-co-uk-swansea-venues-founders-co-swansea-swansea-a3c756	adults:founders-co-wind-street	Founders & Co., Wind Street	https://eventslist.co.uk/swansea/venues/founders-co-swansea-swansea	ok	200	1		125	6d75bd22072c	2027-01-02T14:23Z	last page
-eventslist-co-uk-swansea-workshops-09b3d2	adults:eventslist-swansea-workshops	Eventslist Swansea: workshops	https://eventslist.co.uk/swansea/workshops	ok	200	1		256	cef88f827704	2027-01-02T14:23Z	last page
-faw-cymru-match-centre-dbb782	adults:football-association-of-wales-fixtures	Football Association of Wales fixtures	https://faw.cymru/match-centre/	ok	200	1		470	5b70795d90c4	2027-01-02T14:22Z	last page
-ffoslas-racecourse-co-uk-21eb93	adults:ffos-las-racecourse	Ffos Las Racecourse	https://www.ffoslas-racecourse.co.uk/	ok	200	1		132	707770a68cd2	2027-01-02T14:21Z	last page
-folly-farm-co-uk-plan-your-day-whats-on-3f379f	family:37d	folly-farm.co.uk	https://www.folly-farm.co.uk/plan-your-day/whats-on/	ok	200	1		58	175fa2d91c8a	2027-01-02T14:20Z	last page
-freedom-leisure-co-uk-centres-morriston-leisure-centre-timet-74b587	family:L1	Freedom Leisure Swansea timetables, 6 centres (today only)	https://www.freedom-leisure.co.uk/centres/morriston-leisure-centre/timetables/	ok	200	1		101	42ccd4e93005	2027-01-02T14:22Z	last page
-freedom-leisure-co-uk-news-swansea-school-holidays-02f6d3	family:37b	freedom-leisure.co.uk	https://www.freedom-leisure.co.uk/news/swansea-school-holidays/	ok	200	1		115	bed3832bd74d	2027-01-02T14:20Z	last page
-glamorgancricket-com-fixtures-tab-tab2-f9b7ef	adults:glamorgan-cricket	Glamorgan Cricket	https://glamorgancricket.com/fixtures?tab=tab2	blocked	403	0				2027-01-02T14:22Z	HTTP 403
-glee-co-uk-cardiff-efabe3	adults:the-glee-club-cardiff	The Glee Club Cardiff	https://www.glee.co.uk/cardiff/	ok	200	1		2250	4ef0d76db587	2027-01-02T14:22Z	last page
-glynnvivian-co-uk-164794	family:21	glynnvivian.co.uk	https://www.glynnvivian.co.uk/	blocked	403	0				2027-01-02T14:20Z	HTTP 403
-glynnvivian-co-uk-whats-on-7593aa	adults:glynn-vivian-art-gallery	Glynn Vivian Art Gallery	https://www.glynnvivian.co.uk/whats-on/	blocked	403	0				2027-01-02T14:22Z	HTTP 403
-gowerheritagecentre-co-uk-events-ed8f7d	family:18,adults:gower-heritage-centre	gowerheritagecentre.co.uk	https://www.gowerheritagecentre.co.uk/events/	ok	200	5		529	638545833f08	2027-01-02T14:20Z	last page
-gwili-railway-co-uk-murder-mystery-c4a30c	adults:gwili-railway-murder-mystery-trains	Gwili Railway (murder mystery trains)	https://gwili-railway.co.uk/murder-mystery	ok	200	1		21	ddad4d8f6c0f	2027-01-02T14:22Z	last page
-gwili-railway-co-uk-train-rides-1008b9	family:14e	gwili-railway.co.uk	https://gwili-railway.co.uk/train-rides/	ok	200	1		97	51852bdb42d8	2027-01-02T14:19Z	last page
-gwynhall-com-live-listings-e6c21a	adults:gwyn-hall-neath	Gwyn Hall, Neath	https://gwynhall.com/live-listings/	failed		0				2027-01-02T14:22Z	error: Page.goto: net::ERR_HTTP2_PROTOCOL_ERROR at https://gwynhall.com/live-listings/
-gwynhall-com-whats-on-99f2c3	family:49	gwynhall.com	https://gwynhall.com/whats-on/	failed		0				2027-01-02T14:20Z	error: Page.goto: net::ERR_HTTP2_PROTOCOL_ERROR at https://gwynhall.com/whats-on/
-handpickedhotels-co-uk-norton-house-events-538237	adults:norton-house-hotel-events	Norton House Hotel events	https://www.handpickedhotels.co.uk/norton-house/events	blocked	403	0				2027-01-02T14:22Z	HTTP 403
-happity-co-uk-llanelli-baby-toddler-classes-908d8c	family:H4	Happity Llanelli, all 7 weekday pages	https://www.happity.co.uk/llanelli/baby-toddler-classes	blocked	403	0				2027-01-02T14:23Z	HTTP 403
-happity-co-uk-neath-baby-toddler-classes-f0be10	family:H2	Happity Neath, all 7 weekday pages	https://www.happity.co.uk/neath/baby-toddler-classes	blocked	403	0				2027-01-02T14:22Z	HTTP 403
-happity-co-uk-port-talbot-baby-toddler-classes-ad7635	family:H3	Happity Port Talbot, all 7 weekday pages	https://www.happity.co.uk/port-talbot/baby-toddler-classes	blocked	403	0				2027-01-02T14:23Z	HTTP 403
-happity-co-uk-swansea-baby-toddler-classes-73055f	family:H1	Happity Swansea, all 7 weekday pages	https://www.happity.co.uk/swansea/baby-toddler-classes	blocked	403	0				2027-01-02T14:20Z	HTTP 403
-hensolcastle-com-event-murder-mystery-night-4b1c2d	adults:hensol-castle-murder-mystery-night	Hensol Castle murder mystery night	https://www.hensolcastle.com/event/murder-mystery-night/	ok	200	1		40	9d506c12f553	2027-01-02T14:22Z	last page
-herald-wales-p-180413-21a63a	family:P11	Dyffryn Aman Youth Theatre (Mess Up The Mess)	https://www.herald.wales/?p=180413	blocked	403	0				2027-01-02T14:21Z	HTTP 403
-hoop-co-uk-dani-dee-school-of-dance-ff5b3a	family:P12	Dani Dee School of Dance	https://hoop.co.uk/dani-dee-school-of-dance	ok	200	1		38	c7ef6d343c63	2027-01-02T14:21Z	last page
-kingarthurhotel-co-uk-news-events-6a960f	adults:king-arthur-hotel-reynoldston	King Arthur Hotel, Reynoldston	https://www.kingarthurhotel.co.uk/news-events/	ok	200	1		76	89d598456efd	2027-01-02T14:21Z	last page
-letsgowiththechildren-co-uk-events-swansea-a942db	family:26	letsgowiththechildren.co.uk	https://letsgowiththechildren.co.uk/events/swansea/	ok	200	1		156	6249b2c2145f	2027-01-02T14:20Z	last page
-libraries-wales-all-events-f0fe35	family:B1	Libraries Wales events (rhyme times)	https://libraries.wales/all-events/	blocked	403	0				2027-01-02T14:20Z	HTTP 403
-llandaffcathedral-org-uk-events-af8c4d	adults:llandaff-cathedral	Llandaff Cathedral	https://www.llandaffcathedral.org.uk/events/	ok	200	1		296	045ee829e0f1	2027-01-02T14:22Z	last page
-margamcountrypark-co-uk-events-5a6ac4	adults:margam-country-park	Margam Country Park	https://www.margamcountrypark.co.uk/events/	ok	200	1	8	88	23d30f55a133	2027-01-02T14:22Z	last page
-margamcountrypark-co-uk-whats-on-98c5ff	family:4	margamcountrypark.co.uk	https://www.margamcountrypark.co.uk/whats-on/	ok	200	1	8	88	87bbb30da03f	2027-01-02T14:19Z	last page
-markjermin-co-uk-product-swansea-afc79f	family:P6	Mark Jermin Stage School, Swansea	https://markjermin.co.uk/product/swansea/	ok	200	1		20	70bf31ca3517	2027-01-02T14:21Z	last page
-missiongallery-co-uk-2fca13	family:43,adults:mission-gallery	missiongallery.co.uk	https://www.missiongallery.co.uk/	ok	200	1		35	848fe23ae818	2027-01-02T14:20Z	last page
-morganshotel-co-uk-upcoming-events-murder-mystery-53cfa4	adults:morgans-hotel-murder-mysteries	Morgans Hotel (murder mysteries)	https://www.morganshotel.co.uk/upcoming-events/murder-mystery/	ok	200	1		21	20eccfe18626	2027-01-02T14:21Z	last page
-mosthauntedcastle-com-murder-mystery-html-17bd46	adults:craig-y-nos-castle	Craig-y-Nos Castle	https://www.mosthauntedcastle.com/murder-mystery.html	ok	200	1		214	c906b9cdf6a1	2027-01-02T14:21Z	last page
-mumbles-events-109488	adults:mumbles-events	Mumbles Events	https://www.mumbles.events/	ok	200	1		32	38f5ebbdc7a1	2027-01-02T14:21Z	last page
-mumbles-life-event-list-1e2aca	adults:mumbles-life-events	Mumbles.life events	https://www.mumbles.life/event-list	ok	200	1		147	ea9810df9528	2027-01-02T14:21Z	last page
-mumbles-pier-co-uk-whats-on-45bcae	family:10,adults:mumbles-pier	mumbles-pier.co.uk	https://mumbles-pier.co.uk/whats-on	ok	200	1		64	bf7901b2bdf4	2027-01-02T14:19Z	last page
-murder57-com-events-4be558	adults:murder-57-at-mercure-swansea	Murder 57 at Mercure Swansea	https://murder57.com/events	thin	200	1		5	167518527622	2027-01-02T14:21Z	almost no text on the page
-museum-wales-swansea-whatson-d15d7b	family:1,adults:national-waterfront-museum-adult-events	museum.wales	https://museum.wales/swansea/whatson/	blocked	403	0				2027-01-02T14:19Z	HTTP 403
-myspeeddate-co-uk-ce39f3	adults:myspeeddate-swansea-and-cardiff	MySpeedDate (Swansea and Cardiff)	https://www.myspeeddate.co.uk/	ok	200	1		131	31458017f3a0	2027-01-02T14:21Z	last page
-nationaltrust-org-uk-visit-wales-aberdulais-events-336b05	family:44,adults:national-trust-aberdulais	nationaltrust.org.uk	https://www.nationaltrust.org.uk/visit/wales/aberdulais/events	ok	200	1		66	654663e0ff30	2027-01-02T14:22Z	last page
-nationaltrust-org-uk-visit-wales-dinefwr-events-45d58c	adults:national-trust-dinefwr	National Trust Dinefwr	https://www.nationaltrust.org.uk/visit/wales/dinefwr/events	ok	200	1		91	67449c3c64ce	2027-01-02T14:23Z	last page
-nationaltrust-org-uk-visit-wales-rhosili-and-south-gower-coa-4a03bc	family:6	nationaltrust.org.uk	https://www.nationaltrust.org.uk/visit/wales/rhosili-and-south-gower-coast/events	ok	200	1		66	15382fe762c1	2027-01-02T14:19Z	last page
-nationalyouthartstrust-org-uk-events-list-5c2b59	family:P10	Port Talbot Youth Theatre (NYAT)	https://nationalyouthartstrust.org.uk/events/list/	failed	404	0				2027-01-02T14:21Z	HTTP 404
-newtheatrecardiff-co-uk-whats-on-451303	adults:new-theatre-cardiff	New Theatre Cardiff	https://www.newtheatrecardiff.co.uk/whats-on/	ok	200	1		156	d18c62864500	2027-01-02T14:22Z	last page
-nortonhousehotel-co-uk-whatson-f327a5	adults:norton-house-hotel-what-s-on-mumbles	Norton House Hotel What's On, Mumbles	https://www.nortonhousehotel.co.uk/whatson/	ok	200	1		36	a99b12fc3769	2027-01-02T14:22Z	last page
-npt-gov-uk-1411-venue-2-d9e262	adults:princess-royal-theatre-port-talbot	Princess Royal Theatre, Port Talbot	https://www.npt.gov.uk/1411?venue=2	ok	200	1		12	4c2df2549c55	2027-01-02T14:25Z	last page
-npt-gov-uk-culture-and-tourism-whats-on-in-npt-9bdb8c	family:9	npt.gov.uk	https://www.npt.gov.uk/culture-and-tourism/whats-on-in-npt/	ok	200	28	2713	14440	05728ea79c10	2027-01-02T14:19Z	last page
-npt-gov-uk-libraries-learning-and-wellbeing-babies-and-toddl-6cf14e	family:B2	NPT Bookstart song and rhyme	https://www.npt.gov.uk/libraries/learning-and-wellbeing/babies-and-toddlers/	ok	200	1		37	ab4bfd492f38	2027-01-02T14:25Z	last page
-orielscience-co-uk-city-centre-venue-b44071	family:24	orielscience.co.uk	https://www.orielscience.co.uk/city-centre-venue	ok	200	1		56	b412e18be3e4	2027-01-02T14:20Z	last page
-ospreysrugby-com-30bab6	family:14	ospreysrugby.com	https://www.ospreysrugby.com/	ok	202	1		129	456d8a506716	2027-01-02T14:19Z	last page
-ospreysrugby-com-news-2627-bkt-urc-fixtures-annouced-st-hele-9046ee	adults:ospreys-fixtures	Ospreys fixtures	https://www.ospreysrugby.com/news/2627-bkt-urc-fixtures-annouced-st-helens	ok	202	1		158	17c225865452	2027-01-02T14:22Z	last page
-oystermouthcastle-org-uk-whats-on-7508a1	family:3,adults:oystermouth-castle	oystermouthcastle.org.uk	https://oystermouthcastle.org.uk/whats-on	ok	200	1		33	26ac9291f518	2027-01-02T14:19Z	last page
-parkrun-org-uk-swanseabay-33acee	family:16	parkrun.org.uk	https://www.parkrun.org.uk/swanseabay/	failed	405	0				2027-01-02T14:22Z	HTTP 405
-parkrun-org-uk-swanseaprom-juniors-d9e825	family:15	parkrun.org.uk	https://www.parkrun.org.uk/swanseaprom-juniors/	failed	405	0				2027-01-02T14:20Z	HTTP 405
-pembreycountrypark-wales-whats-on-whats-on-01bf6f	family:14d	pembreycountrypark.wales	https://www.pembreycountrypark.wales/whats-on/whats-on/	ok	200	1		63	a17615aeb51a	2027-01-02T14:19Z	last page
-penllergare-org-news-events-02354f	family:23	penllergare.org	https://penllergare.org/news-events/	ok	200	1		88	3b38592d0788	2027-01-02T14:20Z	last page
-penllergare-org-whatson-2fcbca	family:37g	penllergare.org	https://penllergare.org/whatson/	ok	200	1		88	3b38592d0788	2027-01-02T14:22Z	last page
-planetrockstock-com-184314	adults:planet-rockstock	Planet Rockstock	https://www.planetrockstock.com/	failed		0				2027-01-02T14:21Z	error: Page.goto: net::ERR_SSL_PROTOCOL_ERROR at https://www.planetrockstock.com/
-plantasiaswansea-co-uk-whats-on-5e286f	family:2	plantasiaswansea.co.uk	https://www.plantasiaswansea.co.uk/whats-on/	ok	200	1		40	75799ac7d261	2027-01-02T14:19Z	last page
-pontardaweartscentre-com-532ee9	family:37a,adults:pontardawe-arts-centre	pontardaweartscentre.com	https://pontardaweartscentre.com/	failed		0				2027-01-02T14:20Z	error: Page.goto: net::ERR_HTTP2_PROTOCOL_ERROR at https://pontardaweartscentre.com/
-pontardaweartscentre-com-events-82f249	adults:pontardawe-arts-centre-events-archive	Pontardawe Arts Centre events archive	https://pontardaweartscentre.com/events/	failed		0				2027-01-02T14:22Z	error: Page.goto: net::ERR_HTTP2_PROTOCOL_ERROR at https://pontardaweartscentre.com/events/
-pqacademy-com-academies-neath-0ac46c	family:P4	PQA Neath	https://pqacademy.com/academies/neath	ok	200	1		163	22834bb20eb9	2027-01-02T14:21Z	last page
-pqacademy-com-academies-swansea-82a2c3	family:P5	PQA Swansea (own page not found 16 Dec 2026)	https://www.pqacademy.com/academies/swansea	failed	404	0				2027-01-02T14:21Z	HTTP 404
-principalitystadium-wales-events-and-ticket-information-0389e0	adults:principality-stadium	Principality Stadium	https://www.principalitystadium.wales/events-and-ticket-information/	ok	200	1		36	3fe7bdb0824b	2027-01-02T14:22Z	last page
-risw-org-events-and-activities-htm-92df07	adults:royal-institution-of-south-wales	Royal Institution of South Wales	https://risw.org/events-and-activities.htm	ok	200	1		177	46cb19ae7d81	2027-01-02T14:22Z	last page
-rugbyworld-com-news-wales-rugby-fixtures-171083-85ea33	adults:wales-rugby-internationals	Wales rugby internationals	https://www.rugbyworld.com/news/wales-rugby-fixtures-171083	ok	200	1		176	6013b5509da5	2027-01-02T14:22Z	last page
-scarlets-wales-fixtures-db8205	adults:scarlets-fixtures	Scarlets fixtures	https://www.scarlets.wales/fixtures/	ok	200	1		47	279828d1a9f9	2027-01-02T14:21Z	last page
-school-term-dates-co-uk-wales-swansea-school-term-dates-78809b	family:37	school-term-dates.co.uk	https://school-term-dates.co.uk/wales/swansea-school-term-dates/	blocked	403	0				2027-01-02T14:20Z	HTTP 403
-screamtime-co-uk-family-42b934	family:29	screamtime.co.uk	https://screamtime.co.uk/family/	ok	200	1		114	58517eed4439	2027-01-02T14:20Z	last page
-shermantheatre-co-uk-whats-on-e4d10d	adults:sherman-theatre	Sherman Theatre	https://www.shermantheatre.co.uk/whats-on/	ok	200	3		489	39a5ce28bbc1	2027-01-02T14:22Z	last page
-showcaveschristmas-co-uk-before-you-visit-php-c5eb90	family:37c	showcaveschristmas.co.uk	https://showcaveschristmas.co.uk/before-you-visit.php	ok	200	1		67	b5c7ba4bc32b	2027-01-02T14:20Z	last page
-sincityclub-co-uk-events-6715dc	adults:sin-city	Sin City	https://www.sincityclub.co.uk/events/	ok	200	1		55	935e62d746ce	2027-01-02T14:21Z	last page
-skiddle-com-whats-on-bridgend-luna-live-lounge-3018a3	adults:luna-live-lounge-bridgend	Luna Live Lounge, Bridgend	https://www.skiddle.com/whats-on/Bridgend/Luna-Live-Lounge/	blocked	403	0				2027-01-02T14:22Z	the site shows a security check
-skiddle-com-whats-on-swansea-1051dc	family:47,adults:skiddle-swansea	skiddle.com	https://www.skiddle.com/whats-on/Swansea/	blocked	403	0				2027-01-02T14:20Z	the site shows a security check
-songkick-com-metro-areas-24471-uk-swansea-792634	adults:songkick-swansea-gigs	Songkick Swansea gigs	https://www.songkick.com/metro-areas/24471-uk-swansea	ok	200	3		893	fb1cc0160c24	2027-01-02T14:22Z	last page
-songkick-com-venues-16114-singleton-park-41fc0c	family:35	songkick.com	https://www.songkick.com/venues/16114-singleton-park	ok	200	1		142	0ddab4604139	2027-01-02T14:20Z	last page
-stagecoach-co-uk-bridgend-7539f5	family:P2	Stagecoach Bridgend and Cowbridge	https://www.stagecoach.co.uk/bridgend	ok	200	1		305	28621a938e41	2027-01-02T14:23Z	last page
-stagecoach-co-uk-carmarthen-39da41	family:P3	Stagecoach Carmarthen	https://www.stagecoach.co.uk/carmarthen	ok	200	1		118	97808a51847e	2027-01-02T14:23Z	last page
-stagecoach-co-uk-swansea-2bfef2	family:P1	Stagecoach Swansea	https://www.stagecoach.co.uk/swansea	ok	200	1		187	6cac02626bfe	2027-01-02T14:21Z	last page
-stdavidshallcardiff-co-uk-whats-on-d33dfd	adults:st-david-s-hall	St David's Hall	https://www.stdavidshallcardiff.co.uk/whats-on/	failed		0				2027-01-02T14:22Z	error: Page.goto: net::ERR_NAME_NOT_RESOLVED at https://www.stdavidshallcardiff.co.uk/whats-on/
-studtsfunfairs-co-uk-events-index-html-9dcaea	family:T2	studtsfunfairs.co.uk	https://www.studtsfunfairs.co.uk/events/index.html	failed	520	0				2027-01-02T14:20Z	HTTP 520
-swansea-ac-uk-press-office-news-events-events-8083ff	adults:swansea-university-public-events	Swansea University public events	https://www.swansea.ac.uk/press-office/news-events/events/	ok	200	1		69	a475601f3641	2027-01-02T14:22Z	last page
-swansea-ac-uk-swansea-science-festival-11e8b1	family:30	swansea.ac.uk	https://www.swansea.ac.uk/swansea-science-festival/	ok	200	1		24	591d4584842b	2027-01-02T14:20Z	last page
-swansea-arena-co-uk-whats-on-c73dcf	family:36,adults:swansea-building-society-arena	swansea-arena.co.uk	https://www.swansea-arena.co.uk/whats-on	ok	200	1		178	e331608bdcc6	2027-01-02T14:20Z	last page
-swansea-gov-uk-freeevents-b23259	family:39	swansea.gov.uk free and low cost events	https://www.swansea.gov.uk/freeevents	blocked	403	0				2027-01-02T14:22Z	HTTP 403
-swansea-gov-uk-whatson-8a332d	family:38,adults:swansea-council-what-s-on	swansea.gov.uk	https://www.swansea.gov.uk/whatson	blocked	403	0				2027-01-02T14:20Z	HTTP 403
-swanseabaynews-com-category-news-in-your-area-swansea-b3cd73	family:13,adults:swansea-bay-news-what-s-on	swanseabaynews.com	https://swanseabaynews.com/category/news/in-your-area/swansea/	ok	200	1		108	0b685d0ee7e2	2027-01-02T14:19Z	last page
-swanseabaysportspark-wales-opening-hours-346e8d	family:L2	Wales National Pool Swansea timetable	https://www.swanseabaysportspark.wales/opening-hours/	ok	200	1		11	dd3b5f7e2c94	2027-01-02T14:20Z	last page
-swanseacity-com-news-swansea-citys-2026-27-championship-fixt-c24015	adults:swansea-city-afc-fixtures	Swansea City AFC fixtures	https://www.swanseacity.com/news/swansea-citys-2026-27-championship-fixtures-confirmed	ok	202	1		97	3a5d57b13348	2027-01-02T14:21Z	last page
-swanseacitycentre-com-events-28922f	adults:swansea-city-centre-events	Swansea City Centre events	https://www.swanseacitycentre.com/events	ok	200	1		17	851b1d7ebf24	2027-01-02T14:23Z	last page
-swanseacitycentre-com-events-christmasmarket-0098fe	family:T7	swanseacitycentre.com	https://www.swanseacitycentre.com/events/christmasmarket	ok	200	1		22	c16b583b5d51	2027-01-02T14:20Z	last page
-swanseacommunityfarm-org-uk-6b9bd6	family:41	swanseacommunityfarm.org.uk	https://www.swanseacommunityfarm.org.uk/	ok	200	1		48	fffbfb77d223	2027-01-02T14:20Z	last page
-swanseafringe-com-schedule-173c8b	adults:swansea-fringe	Swansea Fringe	https://www.swanseafringe.com/schedule	failed	404	0				2027-01-02T14:21Z	HTTP 404
-swanseagrand-co-uk-whatson-ce9f0e	adults:swansea-grand-theatre	Swansea Grand Theatre	https://www.swanseagrand.co.uk/WhatsOn	blocked	403	0				2027-01-02T14:21Z	HTTP 403
-swanseajazzland-co-uk-dd51b5	adults:swansea-jazzland	Swansea Jazzland	https://www.swanseajazzland.co.uk/	ok	200	1		60	1cb4a4646351	2027-01-02T14:21Z	last page
-swanseaminster-org-uk-538e95	family:31,adults:swansea-minster	swanseaminster.org.uk	https://swanseaminster.org.uk/	ok	200	1		119	823aa47d5263	2027-01-02T14:20Z	last page
-swanseamuseum-co-uk-whats-on-events-activities-at-the-museum-c6bc16	adults:swansea-museum	Swansea Museum	http://www.swanseamuseum.co.uk/whats-on/events-activities-at-the-museum/	ok	200	1		27	d39eb4fa5634	2027-01-02T14:22Z	last page
-swanseamuseum-co-uk-whats-on-f8df01	family:40	swanseamuseum.co.uk	http://www.swanseamuseum.co.uk/whats-on/	ok	200	1		76	e19b6665fe40	2027-01-02T14:20Z	last page
-swanseascoop-com-archive-4318c5	adults:swansea-scoop-newsletter	Swansea Scoop newsletter	https://www.swanseascoop.com/archive	ok	200	1		65	0a49b0a957f4	2027-01-02T14:21Z	last page
-swanseatheatre-co-uk-shows-64bad8	family:20	swanseatheatre.co.uk	https://www.swanseatheatre.co.uk/shows	ok	200	1		136	bbcea57c55c0	2027-01-02T14:20Z	last page
-swanseawinterwonderland-co-uk-opening-times-492238	family:T3	swanseawinterwonderland.co.uk	https://swanseawinterwonderland.co.uk/opening-times/	ok	200	1		21	933f9a2bb240	2027-01-02T14:20Z	last page
-taliesinartscentre-co-uk-en-all-events-ac905c	family:22,adults:taliesin-arts-centre	taliesinartscentre.co.uk	https://www.taliesinartscentre.co.uk/en/all-events	ok	200	7		1219	2775149669f3	2027-01-02T14:20Z	last page
-theatrausirgar-co-uk-en-whats-on-97e029	family:11,adults:theatrau-sir-gar-lyric-ffwrnes-miners	theatrausirgar.co.uk	https://www.theatrausirgar.co.uk/en/whats-on/	ok	200	5		438	9be547b49b1a	2027-01-02T14:19Z	last page
-thegate-org-uk-whats-on-1c67a6	adults:the-gate-arts-centre	The Gate Arts Centre	https://www.thegate.org.uk/whats-on/	ok	200	1		98	2877b5146b15	2027-01-02T14:22Z	last page
-thelcswansea-com-8dd8d7	family:42	thelcswansea.com	https://www.thelcswansea.com/	ok	200	1		322	48946122a89d	2027-01-02T14:20Z	last page
-themooncardiff-com-512ace	adults:the-moon-cardiff	The Moon, Cardiff	https://themooncardiff.com/	ok	200	1		19	c54e675c615f	2027-01-02T14:22Z	last page
-thenewgowerhotel-wales-events-d1b342	adults:the-new-gower-hotel-bishopston	The New Gower Hotel, Bishopston	https://thenewgowerhotel.wales/events	ok	200	1		36	d71f3c41395c	2027-01-02T14:21Z	last page
-thewelfare-co-uk-whats-on-f5da5d	adults:the-welfare-ystradgynlais	The Welfare, Ystradgynlais	https://thewelfare.co.uk/whats-on	failed		0				2027-01-02T14:21Z	error: Page.goto: net::ERR_HTTP2_PROTOCOL_ERROR at https://thewelfare.co.uk/whats-on
-ticket247-co-uk-page-cinemaco-2d03f0	adults:cinema-co-swansea	Cinema & Co., Swansea	https://ticket247.co.uk/Page/CinemaCo	ok	200	1		67	01c577d931f9	2027-01-02T14:23Z	last page
-ticket247-co-uk-page-id-2-19b002	adults:hangar-18-events-page-ticket247	Hangar 18 events page (ticket247)	https://ticket247.co.uk/Page?id=2	ok	200	1		99	78f4b5481551	2027-01-02T14:23Z	last page
-ticket247-co-uk-page-problematic-pub-comedy-club-70cda6	adults:problematic-pub-comedy-club	Problematic Pub Comedy Club	https://ticket247.co.uk/Page/Problematic-Pub-Comedy-Club	ok	200	1		70	894866f05fef	2027-01-02T14:23Z	last page
-ticket247-co-uk-venue-10061-39071a	adults:the-patti-pavilion	The Patti Pavilion	https://ticket247.co.uk/Venue/10061	ok	200	1		26	3129076e3785	2027-01-02T14:23Z	last page
-ticket247-co-uk-venue-354-75134f	adults:hangar-18-music-venue	Hangar 18 Music Venue	https://ticket247.co.uk/Venue/354	ok	200	1		175	a69498769a6c	2027-01-02T14:21Z	last page
-tickets-visitswanseabay-com-swanseagrandtheatre-website-even-790dd9	family:19	tickets.visitswanseabay.com	https://tickets.visitswanseabay.com/swanseagrandtheatre/website/EventList.aspx	blocked	403	0				2027-01-02T14:20Z	HTTP 403
-ticketsource-co-uk-whats-on-swansea-932dee	family:48	ticketsource.co.uk	https://www.ticketsource.co.uk/whats-on/swansea	blocked	403	0				2027-01-02T14:20Z	HTTP 403
-ticketsource-com-glynnvivian-1e03c6	adults:ticketsource-glynn-vivian	Ticketsource Glynn Vivian	https://www.ticketsource.com/glynnvivian	blocked	403	0				2027-01-02T14:23Z	HTTP 403
-ticketsource-com-whats-on-abertawe-swansea-5de848	adults:ticketsource-swansea	TicketSource Swansea	https://www.ticketsource.com/whats-on/abertawe-swansea	blocked	403	0				2027-01-02T14:21Z	HTTP 403
-tixr-com-groups-theglobe-f4537e	adults:the-globe-cardiff	The Globe, Cardiff	https://www.tixr.com/groups/theglobe	blocked	403	0				2027-01-02T14:22Z	HTTP 403
-tramshedcardiff-com-57fcaa	adults:tramshed-cardiff	Tramshed Cardiff	https://tramshedcardiff.com/	blocked	403	0				2027-01-02T14:22Z	HTTP 403
-tytawe-cymru-b69b46	adults:t-tawe	Tŷ Tawe	https://www.tytawe.cymru/	failed		0				2027-01-02T14:21Z	error: Page.goto: net::ERR_NAME_NOT_RESOLVED at https://www.tytawe.cymru/
-utilitaarenacardiff-co-uk-whats-on-c28321	adults:utilita-arena-cardiff	Utilita Arena Cardiff	https://www.utilitaarenacardiff.co.uk/whats-on	blocked	403	0				2027-01-02T14:22Z	HTTP 403
-visitbridgend-co-uk-whats-on-f98bfc	family:37h	visitbridgend.co.uk	https://www.visitbridgend.co.uk/whats-on	ok	200	1		27	a50d2c062c67	2027-01-02T14:20Z	last page
-visitswanseabay-com-spooks-3a7e64	family:T4	visitswanseabay.com	https://www.visitswanseabay.com/spooks/	blocked	403	0				2027-01-02T14:23Z	the site shows a security check
-visitswanseabay-com-swansea-christmas-christmas-parade-d1d83c	family:T5	visitswanseabay.com	https://www.visitswanseabay.com/swansea-christmas/christmas-parade/	blocked	403	0				2027-01-02T14:23Z	the site shows a security check
-visitswanseabay-com-swansea-fireworks-display-6ff0e3	family:17	visitswanseabay.com	https://www.visitswanseabay.com/swansea-fireworks-display/	blocked	403	0				2027-01-02T14:23Z	the site shows a security check
-visitswanseabay-com-swansea-prom-swansea-bay-rider-fcc9c8	family:T6	visitswanseabay.com	https://www.visitswanseabay.com/swansea-prom/swansea-bay-rider/	blocked	403	0				2027-01-02T14:23Z	the site shows a security check
-visitswanseabay-com-whats-on-648bd0	family:8	visitswanseabay.com	https://www.visitswanseabay.com/whats-on/	blocked	403	0				2027-01-02T14:19Z	the site shows a security check
-visitswanseabay-com-whats-on-arts-and-culture-ebbb27	family:8c,adults:visit-swansea-bay-arts-and-culture	Visit Swansea Bay, arts and culture list	https://www.visitswanseabay.com/whats-on/arts-and-culture/	blocked	403	0				2027-01-02T14:23Z	the site shows a security check
-visitswanseabay-com-whats-on-family-friendly-64ea16	family:8a	Visit Swansea Bay, family friendly list	https://www.visitswanseabay.com/whats-on/family-friendly/	blocked	403	0				2027-01-02T14:22Z	the site shows a security check
-visitswanseabay-com-whats-on-food-and-drink-events-57925c	adults:visit-swansea-bay-food-and-drink	Visit Swansea Bay: food and drink	https://www.visitswanseabay.com/whats-on/food-and-drink-events/	blocked	403	0				2027-01-02T14:23Z	the site shows a security check
-visitswanseabay-com-whats-on-live-music-and-concerts-78635a	adults:visit-swansea-bay-live-music-and-concerts	Visit Swansea Bay: live music and concerts	https://www.visitswanseabay.com/whats-on/live-music-and-concerts/	blocked	403	0				2027-01-02T14:23Z	the site shows a security check
-visitswanseabay-com-whats-on-seasonal-events-208daa	family:8b	Visit Swansea Bay, seasonal events list	https://www.visitswanseabay.com/whats-on/seasonal-events/	blocked	403	0				2027-01-02T14:23Z	the site shows a security check
-visitswanseabay-com-whats-on-sporting-events-2cd17d	family:8d	Visit Swansea Bay, sporting events list	https://www.visitswanseabay.com/whats-on/sporting-events/	blocked	403	0				2027-01-02T14:23Z	the site shows a security check
-visitswanseabay-com-whats-on-theatre-and-performing-arts-5cabad	adults:visit-swansea-bay-theatre-and-performing-arts	Visit Swansea Bay: theatre and performing arts	https://www.visitswanseabay.com/whats-on/theatre-and-performing-arts/	blocked	403	0				2027-01-02T14:23Z	the site shows a security check
-visitswanseabay-com-whats-on-theatre-and-performing-arts-com-7853b1	adults:visit-swansea-bay-comedy	Visit Swansea Bay: comedy	https://www.visitswanseabay.com/whats-on/theatre-and-performing-arts/comedy/	blocked	403	0				2027-01-02T14:23Z	the site shows a security check
-visitwales-com-things-do-events-b30a82	family:33	visitwales.com	https://www.visitwales.com/things-do/events	ok	200	4		1788	5a237dc78b65	2027-01-02T14:20Z	last page
-volcanotheatre-wales-750b94	adults:volcano-theatre	Volcano Theatre	https://volcanotheatre.wales/	ok	200	1		87	8eebcb263ef9	2027-01-02T14:23Z	last page
-volcanotheatre-wales-category-young-volcano-3fa2b2	family:P8	Volcano Theatre, Young Volcano	https://volcanotheatre.wales/category/young-volcano/	ok	200	1		46	dcd29a530aaa	2027-01-02T14:21Z	last page
-walesnationalairshow-com-d0a4dc	family:T10	walesnationalairshow.com	https://www.walesnationalairshow.com/	ok	200	1		83	b564e3cb9660	2027-01-02T14:20Z	last page
-wegottickets-com-location-swansea-fd6500	adults:wegottickets-swansea	WeGotTickets Swansea	https://wegottickets.com/location/Swansea	ok	200	1		40	67baa9774890	2027-01-02T14:21Z	last page
-welshwildlife-org-events-500565	family:12	welshwildlife.org	https://www.welshwildlife.org/events	blocked		0				2027-01-02T14:19Z	the site's robots.txt asks automated readers to stay out
-westwalesfamilylife-co-uk-whats-on-in-swansea-6db17f	family:27	westwalesfamilylife.co.uk	https://www.westwalesfamilylife.co.uk/whats-on-in-swansea/	ok	200	1		71	0b7b2ef20ba3	2027-01-02T14:20Z	last page
-whatsoninswansea-com-events-b426ed	family:7	whatsoninswansea.com	https://www.whatsoninswansea.com/events/	ok	200	1		41	585700062aa0	2027-01-02T14:19Z	last page
-wmc-org-uk-en-whats-on-909039	adults:wales-millennium-centre-what-s-on	Wales Millennium Centre what's on	https://www.wmc.org.uk/en/whats-on	ok	200	1		84	b46d1731370b	2027-01-02T14:23Z	last page
-wmc-org-uk-whats-on-everything-cd4554	adults:wales-millennium-centre	Wales Millennium Centre	https://www.wmc.org.uk/whats-on/everything	ok	200	1		534	db42575c985a	2027-01-02T14:22Z	last page
-wno-org-uk-whats-on-ed0de2	adults:welsh-national-opera	Welsh National Opera	https://wno.org.uk/whats-on	blocked	403	0				2027-01-02T14:22Z	the site shows a security check
-woodrowscoffee-co-uk-tickets-3bbd37	family:14g,adults:woodrows-coffee-shop-cinema-and-nights-brynmill	woodrowscoffee.co.uk	https://www.woodrowscoffee.co.uk/tickets	ok	200	1		45	21f64ca41b2f	2027-01-02T14:20Z	last page
-wru-wales-2026-06-super-rygbi-cymru-fixtures-for-2026-27-con-6bfc8a	adults:super-rygbi-cymru-fixtures-swansea-rfc-aberavon-llanelli	Super Rygbi Cymru fixtures (Swansea RFC, Aberavon, Llanelli)	https://www.wru.wales/2026/06/super-rygbi-cymru-fixtures-for-2026-27-confirmed/	ok	200	1		26	214fc677dacb	2027-01-02T14:21Z	last page
-wwt-org-uk-wetland-centres-llanelli-whats-on-241645	family:5	wwt.org.uk	https://www.wwt.org.uk/wetland-centres/llanelli/whats-on/	ok	200	1		51	efc859c906a2	2027-01-02T14:19Z	last page
-zipworld-co-uk-monsters-of-the-mine-a65411	family:37f	zipworld.co.uk	https://www.zipworld.co.uk/monsters-of-the-mine	ok	200	1		167	8a47c30649fb	2027-01-02T14:20Z	last page
+aberglasney-org-events-exhibitions-799e40	family:14f	aberglasney.org	https://aberglasney.org/events-exhibitions/	failed		0				2027-01-02T14:27Z	error: Page.goto: net::ERR_HTTP2_PROTOCOL_ERROR at https://aberglasney.org/events-exhibitions/
+aberglasney-org-events-exhibitions-list-4484e8	adults:aberglasney-gardens	Aberglasney Gardens	https://aberglasney.org/events-exhibitions/list/	failed		0				2027-01-02T14:29Z	error: Page.goto: net::ERR_HTTP2_PROTOCOL_ERROR at https://aberglasney.org/events-exhibitions/list/
+academy-arts-by-ebony-jalisa-classforkids-io-f3296f	family:P9	Academy Arts Studios (classes load by script)	https://academy-arts-by-ebony-jalisa.classforkids.io/	blocked	403	0				2027-01-02T14:28Z	HTTP 403
+actif-wales-timetables-00db43	family:L4	Actif Carmarthenshire timetables (Llanelli)	https://actif.wales/timetables/	ok	200	1		50	ec3708a5005d	2027-01-02T14:28Z	last page
+allevents-in-swansea-all-436ddc	adults:allevents-swansea	Allevents Swansea	https://allevents.in/swansea/all	partial	200	1		242	93a0f7572cd1	2027-01-02T14:28Z	page 2 error: Locator.click: Timeout 8000ms exceeded.
+app-classmanager-com-classes-brave-arts-theatre-company-267c69	family:P7	Brave Arts Theatre Company classes	https://app.classmanager.com/classes/brave-arts-theatre-company	blocked	403	0				2027-01-02T14:28Z	HTTP 403
+awenboxoffice-com-whats-on-d5da1d	adults:awen-box-office-grand-pavilion-porthcawl-maesteg-town-hall	Awen box office (Grand Pavilion Porthcawl, Maesteg Town Hall)	https://awenboxoffice.com/whats-on	failed		0				2027-01-02T14:28Z	error: Page.goto: net::ERR_HTTP2_PROTOCOL_ERROR at https://awenboxoffice.com/whats-on
+babysensory-com-swanseaeast-timetable-686b05	family:B3	Baby Sensory Swansea East timetable	https://www.babysensory.com/swanseaeast/timetable	ok	200	1		99	4af4231be0b1	2027-01-02T14:28Z	last page
+babysensory-com-swanseawest-timetable-1b51c4	family:B4	Baby Sensory Swansea West timetable	https://www.babysensory.com/swanseawest/timetable	ok	200	1		97	0bc2f1934114	2027-01-02T14:29Z	last page
+bbc-co-uk-events-now-4ff94b	adults:bbc-national-orchestra-of-wales	BBC National Orchestra of Wales	https://www.bbc.co.uk/events/now	failed	404	0				2027-01-02T14:29Z	HTTP 404
+botanicgarden-wales-visit-whats-on-17b1e1	family:14a,adults:national-botanic-garden-of-wales	botanicgarden.wales	https://botanicgarden.wales/visit/whats-on/	ok	200	1		89	a8470044c24d	2027-01-02T14:27Z	last page
+brangwyn-co-uk-whatson-bc5c58	adults:brangwyn-hall	Brangwyn Hall	https://www.brangwyn.co.uk/whatson	blocked	403	0				2027-01-02T14:28Z	HTTP 403
+brynmeadows-co-uk-services-murder-mystery-dinner-84d1a6	adults:bryn-meadows-murder-mystery-dinners	Bryn Meadows murder mystery dinners	https://www.brynmeadows.co.uk/services/murder-mystery-dinner/	ok	200	1		29	b042cee01b0a	2027-01-02T14:29Z	last page
+bunkersuk-com-location-swansea-3ed4d8	family:37e	bunkersuk.com	https://bunkersuk.com/location/swansea/	ok	200	1		84	f6b76df27b0b	2027-01-02T14:27Z	last page
+cadw-gov-wales-visit-whats-on-find-a-cadw-event-f7b5c8	family:32,adults:cadw-events	cadw.gov.wales	https://cadw.gov.wales/visit/whats-on/find-a-cadw-event	ok	200	1		232	2083d509af9e	2027-01-02T14:27Z	last page
+cardiffcastle-com-events-538420	adults:cardiff-castle	Cardiff Castle	https://www.cardiffcastle.com/events/	partial	200	2		307	2e7f49b7124d	2027-01-02T14:28Z	page 3 gave HTTP 404
+cardiffchristmasmarket-co-uk-af3cff	adults:cardiff-christmas-market	Cardiff Christmas Market	https://www.cardiffchristmasmarket.co.uk/	failed		0				2027-01-02T14:29Z	error: Page.goto: net::ERR_NAME_NOT_RESOLVED at https://www.cardiffchristmasmarket.co.uk/
+cardiffcityfc-co-uk-news-202627-sky-bet-championship-fixture-66f32e	adults:cardiff-city-fc-fixtures	Cardiff City FC fixtures	https://www.cardiffcityfc.co.uk/news/202627-sky-bet-championship-fixtures	ok	202	1		74	a31dab0beb63	2027-01-02T14:28Z	last page
+cardiffdevils-com-7a28bf	adults:cardiff-devils	Cardiff Devils	https://www.cardiffdevils.com/	ok	200	1		112	a8ff4ed6e2a1	2027-01-02T14:29Z	last page
+cardiffphilharmonic-com-future-concerts-a1e0f5	adults:cardiff-philharmonic-orchestra	Cardiff Philharmonic Orchestra	https://cardiffphilharmonic.com/future-concerts	ok	200	1		44	c737b1bf300c	2027-01-02T14:29Z	last page
+cardiffrugby-wales-news-2026-27-urc-fixture-list-confirmed-i-c9f993	adults:cardiff-rugby-fixtures	Cardiff Rugby fixtures	https://www.cardiffrugby.wales/news/2026-27-urc-fixture-list-confirmed-in-landmark-150th-season/	ok	200	1		89	f2ddc9d9fde9	2027-01-02T14:28Z	last page
+cardiffstudents-com-whatson-e0fa84	adults:cardiff-students-union-great-hall	Cardiff Students' Union (Great Hall)	https://www.cardiffstudents.com/whatson/	blocked	403	0				2027-01-02T14:29Z	HTTP 403
+celticleisure-org-swimming-746985	family:L3	Celtic Leisure pool programmes (Aberavon, Neath)	https://celticleisure.org/swimming/	failed		0				2027-01-02T14:28Z	error: Page.goto: net::ERR_HTTP2_PROTOCOL_ERROR at https://celticleisure.org/swimming/
+chapter-org-whats-on-803e56	adults:chapter-arts-centre	Chapter Arts Centre	https://www.chapter.org/whats-on/	failed	404	0				2027-01-02T14:29Z	HTTP 404
+chortle-co-uk-venues-6-wales-4263f5	adults:chortle-comedy-guide-wales	Chortle comedy guide (Wales)	https://www.chortle.co.uk/venues/6/wales	ok	200	14		1097	0f4c17465071	2027-01-02T14:28Z	last page
+circus-starr-org-uk-events-map-866ccc	family:T9	circus-starr.org.uk	https://www.circus-starr.org.uk/events/map/	ok	200	1		102	e5717f3d8ed3	2027-01-02T14:28Z	last page
+circus-zyair-co-uk-fe2f0b	family:T1	circus-zyair.co.uk	https://circus-zyair.co.uk/	ok	200	1		266	107297dc6043	2027-01-02T14:28Z	last page
+clwb-net-a1a419	adults:clwb-ifor-bach	Clwb Ifor Bach	https://www.clwb.net/	blocked	401	0				2027-01-02T14:28Z	HTTP 401
+clynefarm-com-whats-on-in-swansea-in-2026-226892	family:28	clynefarm.com	https://clynefarm.com/whats-on-in-swansea-in-2026/	ok	200	1		374	6df080161253	2027-01-02T14:27Z	last page
+danceswansea-com-e77ca3	family:P13	Swansea Ballet School	https://danceswansea.com/	ok	200	1		27	f44b9532358f	2027-01-02T14:28Z	last page
+datathistle-com-events-location-mumbles-51-5693-3-9998-b217b9	adults:data-thistle-mumbles-and-swansea	Data Thistle (Mumbles and Swansea)	https://www.datathistle.com/events/location:Mumbles(51.5693,-3.9998)/	failed		0				2027-01-02T14:28Z	error: Page.goto: net::ERR_HTTP2_PROTOCOL_ERROR at https://www.datathistle.com/events/location:Mumbles(51.5693,-3.9998)/
+depotcardiff-com-4c44c0	adults:depot-cardiff	Depot Cardiff	https://www.depotcardiff.com/	ok	200	1		203	0b90dda66195	2027-01-02T14:28Z	last page
+discovercarmarthenshire-com-whats-on-f07ec4	family:45	discovercarmarthenshire.com	https://www.discovercarmarthenshire.com/whats-on/	partial	200	1		281	ce72b2529125	2027-01-02T14:27Z	page 2 error: Locator.click: Timeout 8000ms exceeded.
+downbyhere-co-uk-calendar-a3611a	adults:down-by-here	Down By Here	https://www.downbyhere.co.uk/calendar	ok	200	1		343	7347da41d15b	2027-01-02T14:29Z	last page
+dt-istd-org-find-a-teachers-63929-d53d95	family:P14	Mellin Theatre Arts (Grand Theatre)	https://dt.istd.org/find-a/teachers/63929	ok	200	1		43	096a9601c24c	2027-01-02T14:28Z	last page
+dylanthomasbirthplace-com-events-cc73c9	family:25	dylanthomasbirthplace.com	https://www.dylanthomasbirthplace.com/events/	ok	200	1		103	f2f5e657a331	2027-01-02T14:27Z	last page
+dylanthomastheatre-org-uk-8d3b52	family:P15,adults:dylan-thomas-theatre	Swansea Little Theatre youth theatre	https://www.dylanthomastheatre.org.uk/	blocked	401	0				2027-01-02T14:28Z	HTTP 401
+ents24-com-swansea-events-singleton-park-718181	family:34	ents24.com	https://www.ents24.com/swansea-events/singleton-park	ok	200	1		54	22797a0813fd	2027-01-02T14:27Z	last page
+ents24-com-whatson-swansea-f3eeda	adults:ents24-swansea	Ents24 Swansea	https://www.ents24.com/whatson/swansea	partial	200	1		168	b2c87f718219	2027-01-02T14:29Z	page 2 error: Locator.click: Timeout 8000ms exceeded.
+eventbrite-co-uk-b-united-kingdom-swansea-family-and-educati-feab14	family:14b	Eventbrite browse pages	https://www.eventbrite.co.uk/b/united-kingdom--swansea/family-and-education/	ok	200	1		88	2a670840c44a	2027-01-02T14:27Z	last page
+eventbrite-co-uk-d-united-kingdom-swansea-85684551-mumbles-f08fdd	adults:eventbrite-mumbles	Eventbrite Mumbles	https://www.eventbrite.co.uk/d/united-kingdom--swansea--85684551/mumbles/	failed	405	0				2027-01-02T14:30Z	HTTP 405
+eventbrite-co-uk-d-united-kingdom-swansea-comedy-ca1a0f	adults:eventbrite-swansea-comedy	Eventbrite Swansea: comedy	https://www.eventbrite.co.uk/d/united-kingdom--swansea/comedy/	failed	405	0				2027-01-02T14:29Z	HTTP 405
+eventbrite-co-uk-d-united-kingdom-swansea-nightlife-dcce73	adults:eventbrite-swansea-nightlife	Eventbrite Swansea: nightlife	https://www.eventbrite.co.uk/d/united-kingdom--swansea/nightlife/	failed	405	0				2027-01-02T14:30Z	HTTP 405
+eventbrite-co-uk-d-united-kingdom-swansea-sip-and-paint-defb07	adults:eventbrite-swansea	Eventbrite, Swansea	https://www.eventbrite.co.uk/d/united-kingdom--swansea/sip-and-paint/	failed	405	0				2027-01-02T14:30Z	HTTP 405
+eventbrite-co-uk-d-united-kingdom-swansea-workshops-26a82d	adults:eventbrite-swansea-workshops	Eventbrite Swansea: workshops	https://www.eventbrite.co.uk/d/united-kingdom--swansea/workshops/	failed	405	0				2027-01-02T14:30Z	HTTP 405
+events-dobbies-com-events-by-venue-v-49-0bb671	family:14c	events.dobbies.com	https://events.dobbies.com/events-by-venue/?v=49	ok	200	1		66	965927e8e6a4	2027-01-02T14:27Z	last page
+events-swansea-union-co-uk-85db87	adults:swansea-university-students-union-events	Swansea University Students' Union events	https://events.swansea-union.co.uk/	ok	200	30		1072	cceb63386941	2027-01-02T14:28Z	last page
+events-swanseascoop-com-9a31fe	adults:swansea-scoop-events-calendar	Swansea Scoop events calendar	https://events.swanseascoop.com/	ok	200	1		326	cceac357292c	2027-01-02T14:29Z	last page
+eventslist-co-uk-cardiff-5de69a	adults:eventslist-cardiff	Eventslist Cardiff	https://eventslist.co.uk/cardiff	ok	200	1		1818	67765b1eee2d	2027-01-02T14:30Z	last page
+eventslist-co-uk-cardiff-comedy-61f281	adults:eventslist-cardiff-comedy	Eventslist Cardiff: comedy	https://eventslist.co.uk/cardiff/comedy	ok	200	1		268	59b2746e2f8b	2027-01-02T14:30Z	last page
+eventslist-co-uk-cardiff-food-and-drink-ea3394	adults:eventslist-cardiff-food-and-drink	Eventslist Cardiff: food and drink	https://eventslist.co.uk/cardiff/food-and-drink	ok	200	1		264	d085b4816efe	2027-01-02T14:31Z	last page
+eventslist-co-uk-swansea-3d89c1	adults:eventslist-swansea	Eventslist Swansea	https://eventslist.co.uk/swansea	ok	200	1		1698	79f8a09e6c5d	2027-01-02T14:28Z	last page
+eventslist-co-uk-swansea-comedy-8c5a09	adults:eventslist-swansea-comedy	Eventslist Swansea: comedy	https://eventslist.co.uk/swansea/comedy	ok	200	1		253	63f8fa2e3db3	2027-01-02T14:30Z	last page
+eventslist-co-uk-swansea-film-bb3ffd	adults:eventslist-swansea-film	Eventslist Swansea: film	https://eventslist.co.uk/swansea/film	ok	200	1		112	446f7b1e0e6c	2027-01-02T14:30Z	last page
+eventslist-co-uk-swansea-food-and-drink-fe5ffa	adults:eventslist-swansea-food-and-drink	Eventslist Swansea: food and drink	https://eventslist.co.uk/swansea/food-and-drink	ok	200	1		185	c2186e395f07	2027-01-02T14:30Z	last page
+eventslist-co-uk-swansea-lgbtq-f17372	adults:eventslist-swansea-lgbtq	Eventslist Swansea: LGBTQ+	https://eventslist.co.uk/swansea/lgbtq	ok	200	1		107	37d6a5b9f725	2027-01-02T14:30Z	last page
+eventslist-co-uk-swansea-markets-73bf18	adults:eventslist-swansea-markets	Eventslist Swansea: markets	https://eventslist.co.uk/swansea/markets	ok	200	1		206	5c9a7ae24eee	2027-01-02T14:30Z	last page
+eventslist-co-uk-swansea-nightlife-529067	adults:eventslist-swansea-nightlife	Eventslist Swansea: nightlife	https://eventslist.co.uk/swansea/nightlife	ok	200	1		203	a77ec1b94494	2027-01-02T14:30Z	last page
+eventslist-co-uk-swansea-talks-c9f81e	adults:eventslist-swansea-talks	Eventslist Swansea: talks	https://eventslist.co.uk/swansea/talks	ok	200	1		206	d3dad0be2b5c	2027-01-02T14:30Z	last page
+eventslist-co-uk-swansea-venues-b739ed	adults:eventslist-swansea-venues-directory	Eventslist Swansea venues directory	https://eventslist.co.uk/swansea/venues	ok	200	7		1899	07a936987f1b	2027-01-02T14:31Z	last page
+eventslist-co-uk-swansea-venues-founders-co-swansea-swansea-a3c756	adults:founders-co-wind-street	Founders & Co., Wind Street	https://eventslist.co.uk/swansea/venues/founders-co-swansea-swansea	ok	200	1		129	64580579c8d7	2027-01-02T14:30Z	last page
+eventslist-co-uk-swansea-workshops-09b3d2	adults:eventslist-swansea-workshops	Eventslist Swansea: workshops	https://eventslist.co.uk/swansea/workshops	ok	200	1		256	1e113e562bde	2027-01-02T14:30Z	last page
+faw-cymru-match-centre-dbb782	adults:football-association-of-wales-fixtures	Football Association of Wales fixtures	https://faw.cymru/match-centre/	ok	200	1		470	9a63d9072be1	2027-01-02T14:29Z	last page
+ffoslas-racecourse-co-uk-21eb93	adults:ffos-las-racecourse	Ffos Las Racecourse	https://www.ffoslas-racecourse.co.uk/	ok	200	1		132	707770a68cd2	2027-01-02T14:28Z	last page
+folly-farm-co-uk-plan-your-day-whats-on-3f379f	family:37d	folly-farm.co.uk	https://www.folly-farm.co.uk/plan-your-day/whats-on/	ok	200	1		58	175fa2d91c8a	2027-01-02T14:27Z	last page
+freedom-leisure-co-uk-centres-morriston-leisure-centre-timet-74b587	family:L1	Freedom Leisure Swansea timetables, 6 centres (today only)	https://www.freedom-leisure.co.uk/centres/morriston-leisure-centre/timetables/	ok	200	1		101	42ccd4e93005	2027-01-02T14:29Z	last page
+freedom-leisure-co-uk-news-swansea-school-holidays-02f6d3	family:37b	freedom-leisure.co.uk	https://www.freedom-leisure.co.uk/news/swansea-school-holidays/	ok	200	1		115	bed3832bd74d	2027-01-02T14:27Z	last page
+glamorgancricket-com-fixtures-tab-tab2-f9b7ef	adults:glamorgan-cricket	Glamorgan Cricket	https://glamorgancricket.com/fixtures?tab=tab2	blocked	403	0				2027-01-02T14:29Z	HTTP 403
+glee-co-uk-cardiff-efabe3	adults:the-glee-club-cardiff	The Glee Club Cardiff	https://www.glee.co.uk/cardiff/	ok	200	1		2250	4ef0d76db587	2027-01-02T14:29Z	last page
+glynnvivian-co-uk-164794	family:21	glynnvivian.co.uk	https://www.glynnvivian.co.uk/	blocked	403	0				2027-01-02T14:27Z	HTTP 403
+glynnvivian-co-uk-whats-on-7593aa	adults:glynn-vivian-art-gallery	Glynn Vivian Art Gallery	https://www.glynnvivian.co.uk/whats-on/	blocked	403	0				2027-01-02T14:29Z	HTTP 403
+gowerheritagecentre-co-uk-events-ed8f7d	family:18,adults:gower-heritage-centre	gowerheritagecentre.co.uk	https://www.gowerheritagecentre.co.uk/events/	ok	200	5		529	638545833f08	2027-01-02T14:27Z	last page
+gwili-railway-co-uk-murder-mystery-c4a30c	adults:gwili-railway-murder-mystery-trains	Gwili Railway (murder mystery trains)	https://gwili-railway.co.uk/murder-mystery	ok	200	1		21	ddad4d8f6c0f	2027-01-02T14:29Z	last page
+gwili-railway-co-uk-train-rides-1008b9	family:14e	gwili-railway.co.uk	https://gwili-railway.co.uk/train-rides/	ok	200	1		97	51852bdb42d8	2027-01-02T14:27Z	last page
+gwynhall-com-live-listings-e6c21a	adults:gwyn-hall-neath	Gwyn Hall, Neath	https://gwynhall.com/live-listings/	failed		0				2027-01-02T14:29Z	error: Page.goto: net::ERR_HTTP2_PROTOCOL_ERROR at https://gwynhall.com/live-listings/
+gwynhall-com-whats-on-99f2c3	family:49	gwynhall.com	https://gwynhall.com/whats-on/	failed		0				2027-01-02T14:27Z	error: Page.goto: net::ERR_HTTP2_PROTOCOL_ERROR at https://gwynhall.com/whats-on/
+handpickedhotels-co-uk-norton-house-events-538237	adults:norton-house-hotel-events	Norton House Hotel events	https://www.handpickedhotels.co.uk/norton-house/events	blocked	403	0				2027-01-02T14:29Z	HTTP 403
+happity-co-uk-llanelli-baby-toddler-classes-908d8c	family:H4	Happity Llanelli, all 7 weekday pages	https://www.happity.co.uk/llanelli/baby-toddler-classes	blocked	403	0				2027-01-02T14:30Z	HTTP 403
+happity-co-uk-neath-baby-toddler-classes-f0be10	family:H2	Happity Neath, all 7 weekday pages	https://www.happity.co.uk/neath/baby-toddler-classes	blocked	403	0				2027-01-02T14:29Z	HTTP 403
+happity-co-uk-port-talbot-baby-toddler-classes-ad7635	family:H3	Happity Port Talbot, all 7 weekday pages	https://www.happity.co.uk/port-talbot/baby-toddler-classes	blocked	403	0				2027-01-02T14:30Z	HTTP 403
+happity-co-uk-swansea-baby-toddler-classes-73055f	family:H1	Happity Swansea, all 7 weekday pages	https://www.happity.co.uk/swansea/baby-toddler-classes	blocked	403	0				2027-01-02T14:28Z	HTTP 403
+hensolcastle-com-event-murder-mystery-night-4b1c2d	adults:hensol-castle-murder-mystery-night	Hensol Castle murder mystery night	https://www.hensolcastle.com/event/murder-mystery-night/	ok	200	1		40	9d506c12f553	2027-01-02T14:29Z	last page
+herald-wales-p-180413-21a63a	family:P11	Dyffryn Aman Youth Theatre (Mess Up The Mess)	https://www.herald.wales/?p=180413	blocked	403	0				2027-01-02T14:28Z	HTTP 403
+hoop-co-uk-dani-dee-school-of-dance-ff5b3a	family:P12	Dani Dee School of Dance	https://hoop.co.uk/dani-dee-school-of-dance	ok	200	1		38	c7ef6d343c63	2027-01-02T14:28Z	last page
+kingarthurhotel-co-uk-news-events-6a960f	adults:king-arthur-hotel-reynoldston	King Arthur Hotel, Reynoldston	https://www.kingarthurhotel.co.uk/news-events/	ok	200	1		76	89d598456efd	2027-01-02T14:28Z	last page
+letsgowiththechildren-co-uk-events-swansea-a942db	family:26	letsgowiththechildren.co.uk	https://letsgowiththechildren.co.uk/events/swansea/	ok	200	1		156	31117375dbaa	2027-01-02T14:27Z	last page
+libraries-wales-all-events-f0fe35	family:B1	Libraries Wales events (rhyme times)	https://libraries.wales/all-events/	blocked	403	0				2027-01-02T14:28Z	HTTP 403
+llandaffcathedral-org-uk-events-af8c4d	adults:llandaff-cathedral	Llandaff Cathedral	https://www.llandaffcathedral.org.uk/events/	ok	200	1		296	045ee829e0f1	2027-01-02T14:29Z	last page
+margamcountrypark-co-uk-events-5a6ac4	adults:margam-country-park	Margam Country Park	https://www.margamcountrypark.co.uk/events/	ok	200	1	8	88	23d30f55a133	2027-01-02T14:29Z	last page
+margamcountrypark-co-uk-whats-on-98c5ff	family:4	margamcountrypark.co.uk	https://www.margamcountrypark.co.uk/whats-on/	ok	200	1	8	88	87bbb30da03f	2027-01-02T14:26Z	last page
+markjermin-co-uk-product-swansea-afc79f	family:P6	Mark Jermin Stage School, Swansea	https://markjermin.co.uk/product/swansea/	ok	200	1		20	70bf31ca3517	2027-01-02T14:28Z	last page
+missiongallery-co-uk-2fca13	family:43,adults:mission-gallery	missiongallery.co.uk	https://www.missiongallery.co.uk/	ok	200	1		35	848fe23ae818	2027-01-02T14:27Z	last page
+morganshotel-co-uk-upcoming-events-murder-mystery-53cfa4	adults:morgans-hotel-murder-mysteries	Morgans Hotel (murder mysteries)	https://www.morganshotel.co.uk/upcoming-events/murder-mystery/	ok	200	1		21	20eccfe18626	2027-01-02T14:28Z	last page
+mosthauntedcastle-com-murder-mystery-html-17bd46	adults:craig-y-nos-castle	Craig-y-Nos Castle	https://www.mosthauntedcastle.com/murder-mystery.html	ok	200	1		214	c906b9cdf6a1	2027-01-02T14:28Z	last page
+mumbles-events-109488	adults:mumbles-events	Mumbles Events	https://www.mumbles.events/	ok	200	1		32	38f5ebbdc7a1	2027-01-02T14:28Z	last page
+mumbles-life-event-list-1e2aca	adults:mumbles-life-events	Mumbles.life events	https://www.mumbles.life/event-list	ok	200	1		147	ea9810df9528	2027-01-02T14:28Z	last page
+mumbles-pier-co-uk-whats-on-45bcae	family:10,adults:mumbles-pier	mumbles-pier.co.uk	https://mumbles-pier.co.uk/whats-on	ok	200	1		64	bf7901b2bdf4	2027-01-02T14:27Z	last page
+murder57-com-events-4be558	adults:murder-57-at-mercure-swansea	Murder 57 at Mercure Swansea	https://murder57.com/events	thin	200	1		5	167518527622	2027-01-02T14:28Z	almost no text on the page
+museum-wales-swansea-whatson-d15d7b	family:1,adults:national-waterfront-museum-adult-events	museum.wales	https://museum.wales/swansea/whatson/	blocked	403	0				2027-01-02T14:26Z	HTTP 403
+myspeeddate-co-uk-ce39f3	adults:myspeeddate-swansea-and-cardiff	MySpeedDate (Swansea and Cardiff)	https://www.myspeeddate.co.uk/	ok	200	1		131	31458017f3a0	2027-01-02T14:28Z	last page
+nationaltrust-org-uk-visit-wales-aberdulais-events-336b05	family:44,adults:national-trust-aberdulais	nationaltrust.org.uk	https://www.nationaltrust.org.uk/visit/wales/aberdulais/events	ok	200	1		66	654663e0ff30	2027-01-02T14:29Z	last page
+nationaltrust-org-uk-visit-wales-dinefwr-events-45d58c	adults:national-trust-dinefwr	National Trust Dinefwr	https://www.nationaltrust.org.uk/visit/wales/dinefwr/events	ok	200	1		91	67449c3c64ce	2027-01-02T14:30Z	last page
+nationaltrust-org-uk-visit-wales-rhosili-and-south-gower-coa-4a03bc	family:6	nationaltrust.org.uk	https://www.nationaltrust.org.uk/visit/wales/rhosili-and-south-gower-coast/events	ok	200	1		66	15382fe762c1	2027-01-02T14:26Z	last page
+nationalyouthartstrust-org-uk-events-list-5c2b59	family:P10	Port Talbot Youth Theatre (NYAT)	https://nationalyouthartstrust.org.uk/events/list/	failed	404	0				2027-01-02T14:28Z	HTTP 404
+newtheatrecardiff-co-uk-whats-on-451303	adults:new-theatre-cardiff	New Theatre Cardiff	https://www.newtheatrecardiff.co.uk/whats-on/	ok	200	1		156	d18c62864500	2027-01-02T14:29Z	last page
+nortonhousehotel-co-uk-whatson-f327a5	adults:norton-house-hotel-what-s-on-mumbles	Norton House Hotel What's On, Mumbles	https://www.nortonhousehotel.co.uk/whatson/	ok	200	1		36	a99b12fc3769	2027-01-02T14:29Z	last page
+npt-gov-uk-1411-venue-2-d9e262	adults:princess-royal-theatre-port-talbot	Princess Royal Theatre, Port Talbot	https://www.npt.gov.uk/1411?venue=2	ok	200	1		12	4c2df2549c55	2027-01-02T14:33Z	last page
+npt-gov-uk-culture-and-tourism-whats-on-in-npt-9bdb8c	family:9	npt.gov.uk	https://www.npt.gov.uk/culture-and-tourism/whats-on-in-npt/	ok	200	28	2713	14440	05728ea79c10	2027-01-02T14:27Z	last page
+npt-gov-uk-libraries-learning-and-wellbeing-babies-and-toddl-6cf14e	family:B2	NPT Bookstart song and rhyme	https://www.npt.gov.uk/libraries/learning-and-wellbeing/babies-and-toddlers/	ok	200	1		37	ab4bfd492f38	2027-01-02T14:33Z	last page
+orielscience-co-uk-city-centre-venue-b44071	family:24	orielscience.co.uk	https://www.orielscience.co.uk/city-centre-venue	ok	200	1		56	b412e18be3e4	2027-01-02T14:27Z	last page
+ospreysrugby-com-30bab6	family:14	ospreysrugby.com	https://www.ospreysrugby.com/	ok	202	1		129	456d8a506716	2027-01-02T14:27Z	last page
+ospreysrugby-com-news-2627-bkt-urc-fixtures-annouced-st-hele-9046ee	adults:ospreys-fixtures	Ospreys fixtures	https://www.ospreysrugby.com/news/2627-bkt-urc-fixtures-annouced-st-helens	ok	202	1		158	17c225865452	2027-01-02T14:29Z	last page
+oystermouthcastle-org-uk-whats-on-7508a1	family:3,adults:oystermouth-castle	oystermouthcastle.org.uk	https://oystermouthcastle.org.uk/whats-on	ok	200	1		33	26ac9291f518	2027-01-02T14:26Z	last page
+parkrun-org-uk-swanseabay-33acee	family:16	parkrun.org.uk	https://www.parkrun.org.uk/swanseabay/	failed	405	0				2027-01-02T14:29Z	HTTP 405
+parkrun-org-uk-swanseaprom-juniors-d9e825	family:15	parkrun.org.uk	https://www.parkrun.org.uk/swanseaprom-juniors/	failed	405	0				2027-01-02T14:27Z	HTTP 405
+pembreycountrypark-wales-whats-on-whats-on-01bf6f	family:14d	pembreycountrypark.wales	https://www.pembreycountrypark.wales/whats-on/whats-on/	ok	200	1		63	a17615aeb51a	2027-01-02T14:27Z	last page
+penllergare-org-news-events-02354f	family:23	penllergare.org	https://penllergare.org/news-events/	ok	200	1		88	3b38592d0788	2027-01-02T14:27Z	last page
+penllergare-org-whatson-2fcbca	family:37g	penllergare.org	https://penllergare.org/whatson/	ok	200	1		88	3b38592d0788	2027-01-02T14:29Z	last page
+planetrockstock-com-184314	adults:planet-rockstock	Planet Rockstock	https://www.planetrockstock.com/	failed		0				2027-01-02T14:28Z	error: Page.goto: net::ERR_SSL_PROTOCOL_ERROR at https://www.planetrockstock.com/
+plantasiaswansea-co-uk-whats-on-5e286f	family:2	plantasiaswansea.co.uk	https://www.plantasiaswansea.co.uk/whats-on/	ok	200	1		40	75799ac7d261	2027-01-02T14:26Z	last page
+pontardaweartscentre-com-532ee9	family:37a,adults:pontardawe-arts-centre	pontardaweartscentre.com	https://pontardaweartscentre.com/	failed		0				2027-01-02T14:27Z	error: Page.goto: net::ERR_HTTP2_PROTOCOL_ERROR at https://pontardaweartscentre.com/
+pontardaweartscentre-com-events-82f249	adults:pontardawe-arts-centre-events-archive	Pontardawe Arts Centre events archive	https://pontardaweartscentre.com/events/	failed		0				2027-01-02T14:29Z	error: Page.goto: net::ERR_HTTP2_PROTOCOL_ERROR at https://pontardaweartscentre.com/events/
+pqacademy-com-academies-neath-0ac46c	family:P4	PQA Neath	https://pqacademy.com/academies/neath	ok	200	1		163	22834bb20eb9	2027-01-02T14:28Z	last page
+pqacademy-com-academies-swansea-82a2c3	family:P5	PQA Swansea (own page not found 16 Dec 2026)	https://www.pqacademy.com/academies/swansea	failed	404	0				2027-01-02T14:28Z	HTTP 404
+principalitystadium-wales-events-and-ticket-information-0389e0	adults:principality-stadium	Principality Stadium	https://www.principalitystadium.wales/events-and-ticket-information/	ok	200	1		36	3fe7bdb0824b	2027-01-02T14:29Z	last page
+risw-org-events-and-activities-htm-92df07	adults:royal-institution-of-south-wales	Royal Institution of South Wales	https://risw.org/events-and-activities.htm	ok	200	1		177	46cb19ae7d81	2027-01-02T14:29Z	last page
+rugbyworld-com-news-wales-rugby-fixtures-171083-85ea33	adults:wales-rugby-internationals	Wales rugby internationals	https://www.rugbyworld.com/news/wales-rugby-fixtures-171083	ok	200	1		176	9f1922991ae3	2027-01-02T14:29Z	last page
+scarlets-wales-fixtures-db8205	adults:scarlets-fixtures	Scarlets fixtures	https://www.scarlets.wales/fixtures/	ok	200	1		47	279828d1a9f9	2027-01-02T14:28Z	last page
+school-term-dates-co-uk-wales-swansea-school-term-dates-78809b	family:37	school-term-dates.co.uk	https://school-term-dates.co.uk/wales/swansea-school-term-dates/	blocked	403	0				2027-01-02T14:27Z	HTTP 403
+screamtime-co-uk-family-42b934	family:29	screamtime.co.uk	https://screamtime.co.uk/family/	ok	200	1		114	58517eed4439	2027-01-02T14:27Z	last page
+shermantheatre-co-uk-whats-on-e4d10d	adults:sherman-theatre	Sherman Theatre	https://www.shermantheatre.co.uk/whats-on/	ok	200	3		489	39a5ce28bbc1	2027-01-02T14:28Z	last page
+showcaveschristmas-co-uk-before-you-visit-php-c5eb90	family:37c	showcaveschristmas.co.uk	https://showcaveschristmas.co.uk/before-you-visit.php	ok	200	1		67	b5c7ba4bc32b	2027-01-02T14:27Z	last page
+sincityclub-co-uk-events-6715dc	adults:sin-city	Sin City	https://www.sincityclub.co.uk/events/	ok	200	1		55	935e62d746ce	2027-01-02T14:28Z	last page
+skiddle-com-whats-on-bridgend-luna-live-lounge-3018a3	adults:luna-live-lounge-bridgend	Luna Live Lounge, Bridgend	https://www.skiddle.com/whats-on/Bridgend/Luna-Live-Lounge/	blocked	403	0				2027-01-02T14:29Z	the site shows a security check
+skiddle-com-whats-on-swansea-1051dc	family:47,adults:skiddle-swansea	skiddle.com	https://www.skiddle.com/whats-on/Swansea/	blocked	403	0				2027-01-02T14:27Z	the site shows a security check
+songkick-com-metro-areas-24471-uk-swansea-792634	adults:songkick-swansea-gigs	Songkick Swansea gigs	https://www.songkick.com/metro-areas/24471-uk-swansea	ok	200	3		893	fb1cc0160c24	2027-01-02T14:29Z	last page
+songkick-com-venues-16114-singleton-park-41fc0c	family:35	songkick.com	https://www.songkick.com/venues/16114-singleton-park	ok	200	1		142	0ddab4604139	2027-01-02T14:27Z	last page
+stagecoach-co-uk-bridgend-7539f5	family:P2	Stagecoach Bridgend and Cowbridge	https://www.stagecoach.co.uk/bridgend	ok	200	1		305	28621a938e41	2027-01-02T14:30Z	last page
+stagecoach-co-uk-carmarthen-39da41	family:P3	Stagecoach Carmarthen	https://www.stagecoach.co.uk/carmarthen	ok	200	1		118	97808a51847e	2027-01-02T14:30Z	last page
+stagecoach-co-uk-swansea-2bfef2	family:P1	Stagecoach Swansea	https://www.stagecoach.co.uk/swansea	ok	200	1		187	6cac02626bfe	2027-01-02T14:28Z	last page
+stdavidshallcardiff-co-uk-whats-on-d33dfd	adults:st-david-s-hall	St David's Hall	https://www.stdavidshallcardiff.co.uk/whats-on/	failed		0				2027-01-02T14:29Z	error: Page.goto: net::ERR_NAME_NOT_RESOLVED at https://www.stdavidshallcardiff.co.uk/whats-on/
+studtsfunfairs-co-uk-events-index-html-9dcaea	family:T2	studtsfunfairs.co.uk	https://www.studtsfunfairs.co.uk/events/index.html	failed	520	0				2027-01-02T14:28Z	HTTP 520
+swansea-ac-uk-press-office-news-events-events-8083ff	adults:swansea-university-public-events	Swansea University public events	https://www.swansea.ac.uk/press-office/news-events/events/	ok	200	1		69	a475601f3641	2027-01-02T14:29Z	last page
+swansea-ac-uk-swansea-science-festival-11e8b1	family:30	swansea.ac.uk	https://www.swansea.ac.uk/swansea-science-festival/	ok	200	1		24	591d4584842b	2027-01-02T14:27Z	last page
+swansea-arena-co-uk-whats-on-c73dcf	family:36,adults:swansea-building-society-arena	swansea-arena.co.uk	https://www.swansea-arena.co.uk/whats-on	ok	200	1		178	e331608bdcc6	2027-01-02T14:27Z	last page
+swansea-gov-uk-freeevents-b23259	family:39	swansea.gov.uk free and low cost events	https://www.swansea.gov.uk/freeevents	blocked	403	0				2027-01-02T14:29Z	HTTP 403
+swansea-gov-uk-whatson-8a332d	family:38,adults:swansea-council-what-s-on	swansea.gov.uk	https://www.swansea.gov.uk/whatson	blocked	403	0				2027-01-02T14:27Z	HTTP 403
+swanseabaynews-com-category-news-in-your-area-swansea-b3cd73	family:13,adults:swansea-bay-news-what-s-on	swanseabaynews.com	https://swanseabaynews.com/category/news/in-your-area/swansea/	ok	200	1		108	0b685d0ee7e2	2027-01-02T14:27Z	last page
+swanseabaysportspark-wales-opening-hours-346e8d	family:L2	Wales National Pool Swansea timetable	https://www.swanseabaysportspark.wales/opening-hours/	ok	200	1		11	dd3b5f7e2c94	2027-01-02T14:28Z	last page
+swanseacity-com-news-swansea-citys-2026-27-championship-fixt-c24015	adults:swansea-city-afc-fixtures	Swansea City AFC fixtures	https://www.swanseacity.com/news/swansea-citys-2026-27-championship-fixtures-confirmed	ok	202	1		97	3a5d57b13348	2027-01-02T14:28Z	last page
+swanseacitycentre-com-events-28922f	adults:swansea-city-centre-events	Swansea City Centre events	https://www.swanseacitycentre.com/events	ok	200	1		17	851b1d7ebf24	2027-01-02T14:29Z	last page
+swanseacitycentre-com-events-christmasmarket-0098fe	family:T7	swanseacitycentre.com	https://www.swanseacitycentre.com/events/christmasmarket	ok	200	1		22	c16b583b5d51	2027-01-02T14:28Z	last page
+swanseacommunityfarm-org-uk-6b9bd6	family:41	swanseacommunityfarm.org.uk	https://www.swanseacommunityfarm.org.uk/	ok	200	1		48	fffbfb77d223	2027-01-02T14:27Z	last page
+swanseafringe-com-schedule-173c8b	adults:swansea-fringe	Swansea Fringe	https://www.swanseafringe.com/schedule	failed	404	0				2027-01-02T14:28Z	HTTP 404
+swanseagrand-co-uk-whatson-ce9f0e	adults:swansea-grand-theatre	Swansea Grand Theatre	https://www.swanseagrand.co.uk/WhatsOn	blocked	403	0				2027-01-02T14:28Z	HTTP 403
+swanseajazzland-co-uk-dd51b5	adults:swansea-jazzland	Swansea Jazzland	https://www.swanseajazzland.co.uk/	ok	200	1		60	1cb4a4646351	2027-01-02T14:28Z	last page
+swanseaminster-org-uk-538e95	family:31,adults:swansea-minster	swanseaminster.org.uk	https://swanseaminster.org.uk/	ok	200	1		119	823aa47d5263	2027-01-02T14:27Z	last page
+swanseamuseum-co-uk-whats-on-events-activities-at-the-museum-c6bc16	adults:swansea-museum	Swansea Museum	http://www.swanseamuseum.co.uk/whats-on/events-activities-at-the-museum/	ok	200	1		27	d39eb4fa5634	2027-01-02T14:29Z	last page
+swanseamuseum-co-uk-whats-on-f8df01	family:40	swanseamuseum.co.uk	http://www.swanseamuseum.co.uk/whats-on/	ok	200	1		76	e19b6665fe40	2027-01-02T14:27Z	last page
+swanseascoop-com-archive-4318c5	adults:swansea-scoop-newsletter	Swansea Scoop newsletter	https://www.swanseascoop.com/archive	ok	200	1		65	0a49b0a957f4	2027-01-02T14:28Z	last page
+swanseatheatre-co-uk-shows-64bad8	family:20	swanseatheatre.co.uk	https://www.swanseatheatre.co.uk/shows	ok	200	1		136	bbcea57c55c0	2027-01-02T14:27Z	last page
+swanseawinterwonderland-co-uk-opening-times-492238	family:T3	swanseawinterwonderland.co.uk	https://swanseawinterwonderland.co.uk/opening-times/	ok	200	1		21	933f9a2bb240	2027-01-02T14:28Z	last page
+taliesinartscentre-co-uk-en-all-events-ac905c	family:22,adults:taliesin-arts-centre	taliesinartscentre.co.uk	https://www.taliesinartscentre.co.uk/en/all-events	ok	200	7		1219	2775149669f3	2027-01-02T14:27Z	last page
+theatrausirgar-co-uk-en-whats-on-97e029	family:11,adults:theatrau-sir-gar-lyric-ffwrnes-miners	theatrausirgar.co.uk	https://www.theatrausirgar.co.uk/en/whats-on/	ok	200	5		438	9be547b49b1a	2027-01-02T14:27Z	last page
+thegate-org-uk-whats-on-1c67a6	adults:the-gate-arts-centre	The Gate Arts Centre	https://www.thegate.org.uk/whats-on/	ok	200	1		98	2877b5146b15	2027-01-02T14:28Z	last page
+thelcswansea-com-8dd8d7	family:42	thelcswansea.com	https://www.thelcswansea.com/	ok	200	1		322	48946122a89d	2027-01-02T14:27Z	last page
+themooncardiff-com-512ace	adults:the-moon-cardiff	The Moon, Cardiff	https://themooncardiff.com/	ok	200	1		19	c54e675c615f	2027-01-02T14:29Z	last page
+thenewgowerhotel-wales-events-d1b342	adults:the-new-gower-hotel-bishopston	The New Gower Hotel, Bishopston	https://thenewgowerhotel.wales/events	ok	200	1		36	d71f3c41395c	2027-01-02T14:28Z	last page
+thewelfare-co-uk-whats-on-f5da5d	adults:the-welfare-ystradgynlais	The Welfare, Ystradgynlais	https://thewelfare.co.uk/whats-on	failed		0				2027-01-02T14:28Z	error: Page.goto: net::ERR_HTTP2_PROTOCOL_ERROR at https://thewelfare.co.uk/whats-on
+ticket247-co-uk-page-cinemaco-2d03f0	adults:cinema-co-swansea	Cinema & Co., Swansea	https://ticket247.co.uk/Page/CinemaCo	ok	200	1		67	01c577d931f9	2027-01-02T14:30Z	last page
+ticket247-co-uk-page-id-2-19b002	adults:hangar-18-events-page-ticket247	Hangar 18 events page (ticket247)	https://ticket247.co.uk/Page?id=2	ok	200	1		99	78f4b5481551	2027-01-02T14:30Z	last page
+ticket247-co-uk-page-problematic-pub-comedy-club-70cda6	adults:problematic-pub-comedy-club	Problematic Pub Comedy Club	https://ticket247.co.uk/Page/Problematic-Pub-Comedy-Club	ok	200	1		70	894866f05fef	2027-01-02T14:30Z	last page
+ticket247-co-uk-venue-10061-39071a	adults:the-patti-pavilion	The Patti Pavilion	https://ticket247.co.uk/Venue/10061	ok	200	1		26	3129076e3785	2027-01-02T14:30Z	last page
+ticket247-co-uk-venue-354-75134f	adults:hangar-18-music-venue	Hangar 18 Music Venue	https://ticket247.co.uk/Venue/354	ok	200	1		175	a69498769a6c	2027-01-02T14:28Z	last page
+tickets-visitswanseabay-com-swanseagrandtheatre-website-even-790dd9	family:19	tickets.visitswanseabay.com	https://tickets.visitswanseabay.com/swanseagrandtheatre/website/EventList.aspx	blocked	403	0				2027-01-02T14:27Z	HTTP 403
+ticketsource-co-uk-whats-on-swansea-932dee	family:48	ticketsource.co.uk	https://www.ticketsource.co.uk/whats-on/swansea	blocked	403	0				2027-01-02T14:27Z	HTTP 403
+ticketsource-com-glynnvivian-1e03c6	adults:ticketsource-glynn-vivian	Ticketsource Glynn Vivian	https://www.ticketsource.com/glynnvivian	blocked	403	0				2027-01-02T14:30Z	HTTP 403
+ticketsource-com-whats-on-abertawe-swansea-5de848	adults:ticketsource-swansea	TicketSource Swansea	https://www.ticketsource.com/whats-on/abertawe-swansea	blocked	403	0				2027-01-02T14:28Z	HTTP 403
+tixr-com-groups-theglobe-f4537e	adults:the-globe-cardiff	The Globe, Cardiff	https://www.tixr.com/groups/theglobe	blocked	403	0				2027-01-02T14:29Z	HTTP 403
+tramshedcardiff-com-57fcaa	adults:tramshed-cardiff	Tramshed Cardiff	https://tramshedcardiff.com/	blocked	403	0				2027-01-02T14:29Z	HTTP 403
+tytawe-cymru-b69b46	adults:t-tawe	Tŷ Tawe	https://www.tytawe.cymru/	failed		0				2027-01-02T14:28Z	error: Page.goto: net::ERR_NAME_NOT_RESOLVED at https://www.tytawe.cymru/
+utilitaarenacardiff-co-uk-whats-on-c28321	adults:utilita-arena-cardiff	Utilita Arena Cardiff	https://www.utilitaarenacardiff.co.uk/whats-on	blocked	403	0				2027-01-02T14:29Z	HTTP 403
+visitbridgend-co-uk-whats-on-f98bfc	family:37h	visitbridgend.co.uk	https://www.visitbridgend.co.uk/whats-on	ok	200	1		27	a50d2c062c67	2027-01-02T14:27Z	last page
+visitswanseabay-com-spooks-3a7e64	family:T4	visitswanseabay.com	https://www.visitswanseabay.com/spooks/	blocked	403	0				2027-01-02T14:30Z	the site shows a security check
+visitswanseabay-com-swansea-christmas-christmas-parade-d1d83c	family:T5	visitswanseabay.com	https://www.visitswanseabay.com/swansea-christmas/christmas-parade/	blocked	403	0				2027-01-02T14:30Z	the site shows a security check
+visitswanseabay-com-swansea-fireworks-display-6ff0e3	family:17	visitswanseabay.com	https://www.visitswanseabay.com/swansea-fireworks-display/	blocked	403	0				2027-01-02T14:30Z	the site shows a security check
+visitswanseabay-com-swansea-prom-swansea-bay-rider-fcc9c8	family:T6	visitswanseabay.com	https://www.visitswanseabay.com/swansea-prom/swansea-bay-rider/	blocked	403	0				2027-01-02T14:30Z	the site shows a security check
+visitswanseabay-com-whats-on-648bd0	family:8	visitswanseabay.com	https://www.visitswanseabay.com/whats-on/	blocked	403	0				2027-01-02T14:26Z	the site shows a security check
+visitswanseabay-com-whats-on-arts-and-culture-ebbb27	family:8c,adults:visit-swansea-bay-arts-and-culture	Visit Swansea Bay, arts and culture list	https://www.visitswanseabay.com/whats-on/arts-and-culture/	blocked	403	0				2027-01-02T14:30Z	the site shows a security check
+visitswanseabay-com-whats-on-family-friendly-64ea16	family:8a	Visit Swansea Bay, family friendly list	https://www.visitswanseabay.com/whats-on/family-friendly/	blocked	403	0				2027-01-02T14:29Z	the site shows a security check
+visitswanseabay-com-whats-on-food-and-drink-events-57925c	adults:visit-swansea-bay-food-and-drink	Visit Swansea Bay: food and drink	https://www.visitswanseabay.com/whats-on/food-and-drink-events/	blocked	403	0				2027-01-02T14:30Z	the site shows a security check
+visitswanseabay-com-whats-on-live-music-and-concerts-78635a	adults:visit-swansea-bay-live-music-and-concerts	Visit Swansea Bay: live music and concerts	https://www.visitswanseabay.com/whats-on/live-music-and-concerts/	blocked	403	0				2027-01-02T14:30Z	the site shows a security check
+visitswanseabay-com-whats-on-seasonal-events-208daa	family:8b	Visit Swansea Bay, seasonal events list	https://www.visitswanseabay.com/whats-on/seasonal-events/	blocked	403	0				2027-01-02T14:30Z	the site shows a security check
+visitswanseabay-com-whats-on-sporting-events-2cd17d	family:8d	Visit Swansea Bay, sporting events list	https://www.visitswanseabay.com/whats-on/sporting-events/	blocked	403	0				2027-01-02T14:30Z	the site shows a security check
+visitswanseabay-com-whats-on-theatre-and-performing-arts-5cabad	adults:visit-swansea-bay-theatre-and-performing-arts	Visit Swansea Bay: theatre and performing arts	https://www.visitswanseabay.com/whats-on/theatre-and-performing-arts/	blocked	403	0				2027-01-02T14:30Z	the site shows a security check
+visitswanseabay-com-whats-on-theatre-and-performing-arts-com-7853b1	adults:visit-swansea-bay-comedy	Visit Swansea Bay: comedy	https://www.visitswanseabay.com/whats-on/theatre-and-performing-arts/comedy/	blocked	403	0				2027-01-02T14:30Z	the site shows a security check
+visitwales-com-things-do-events-b30a82	family:33	visitwales.com	https://www.visitwales.com/things-do/events	ok	200	4		1788	5a237dc78b65	2027-01-02T14:27Z	last page
+volcanotheatre-wales-750b94	adults:volcano-theatre	Volcano Theatre	https://volcanotheatre.wales/	ok	200	1		87	8eebcb263ef9	2027-01-02T14:30Z	last page
+volcanotheatre-wales-category-young-volcano-3fa2b2	family:P8	Volcano Theatre, Young Volcano	https://volcanotheatre.wales/category/young-volcano/	ok	200	1		46	dcd29a530aaa	2027-01-02T14:28Z	last page
+walesnationalairshow-com-d0a4dc	family:T10	walesnationalairshow.com	https://www.walesnationalairshow.com/	ok	200	1		83	b564e3cb9660	2027-01-02T14:28Z	last page
+wegottickets-com-location-swansea-fd6500	adults:wegottickets-swansea	WeGotTickets Swansea	https://wegottickets.com/location/Swansea	ok	200	1		40	67baa9774890	2027-01-02T14:28Z	last page
+welshwildlife-org-events-500565	family:12	welshwildlife.org	https://www.welshwildlife.org/events	blocked		0				2027-01-02T14:27Z	the site's robots.txt asks automated readers to stay out
+westwalesfamilylife-co-uk-whats-on-in-swansea-6db17f	family:27	westwalesfamilylife.co.uk	https://www.westwalesfamilylife.co.uk/whats-on-in-swansea/	ok	200	1		71	0b7b2ef20ba3	2027-01-02T14:27Z	last page
+whatsoninswansea-com-events-b426ed	family:7	whatsoninswansea.com	https://www.whatsoninswansea.com/events/	ok	200	1		41	585700062aa0	2027-01-02T14:26Z	last page
+wmc-org-uk-en-whats-on-909039	adults:wales-millennium-centre-what-s-on	Wales Millennium Centre what's on	https://www.wmc.org.uk/en/whats-on	ok	200	1		84	b46d1731370b	2027-01-02T14:30Z	last page
+wmc-org-uk-whats-on-everything-cd4554	adults:wales-millennium-centre	Wales Millennium Centre	https://www.wmc.org.uk/whats-on/everything	ok	200	1		534	db42575c985a	2027-01-02T14:29Z	last page
+wno-org-uk-whats-on-ed0de2	adults:welsh-national-opera	Welsh National Opera	https://wno.org.uk/whats-on	blocked	403	0				2027-01-02T14:29Z	the site shows a security check
+woodrowscoffee-co-uk-tickets-3bbd37	family:14g,adults:woodrows-coffee-shop-cinema-and-nights-brynmill	woodrowscoffee.co.uk	https://www.woodrowscoffee.co.uk/tickets	ok	200	1		45	21f64ca41b2f	2027-01-02T14:27Z	last page
+wru-wales-2026-06-super-rygbi-cymru-fixtures-for-2026-27-con-6bfc8a	adults:super-rygbi-cymru-fixtures-swansea-rfc-aberavon-llanelli	Super Rygbi Cymru fixtures (Swansea RFC, Aberavon, Llanelli)	https://www.wru.wales/2026/06/super-rygbi-cymru-fixtures-for-2026-27-confirmed/	ok	200	1		26	214fc677dacb	2027-01-02T14:28Z	last page
+wwt-org-uk-wetland-centres-llanelli-whats-on-241645	family:5	wwt.org.uk	https://www.wwt.org.uk/wetland-centres/llanelli/whats-on/	ok	200	1		51	efc859c906a2	2027-01-02T14:26Z	last page
+zipworld-co-uk-monsters-of-the-mine-a65411	family:37f	zipworld.co.uk	https://www.zipworld.co.uk/monsters-of-the-mine	ok	200	1		167	8a47c30649fb	2027-01-02T14:27Z	last page

@@ -3,7 +3,7 @@ Swansea
 Venues
 WHERE IT HAPPENS · SWANSEA
 Event venues in Swansea
-303 venues with upcoming events
+306 venues with upcoming events
 page 1 of 7
 5 theatres
 4 halls
@@ -12,11 +12,11 @@ page 1 of 7
 Swansea venues on the map
 🗺️
 Show Swansea venues on a map
-Browse 303 venues by location — tap a pin for what's on
+Browse 306 venues by location — tap a pin for what's on
 Peppermint Bar & Kitchen
 13 - 17 Wind Street, Swansea, SA1 1DP
 Peppermint Bar & Kitchen is a casual dining establishment located in Swansea, Wales. It offers a relaxed atmosphere with a focus on comfort food and cocktails.
-72
+73
 EVENTS
 RESTAURANT
 The Landmark Theatre
@@ -191,6 +191,10 @@ Founders & Co. Swansea
 Founders & Co. is a vibrant pub and eatery located in the heart of Swansea, known for its relaxed atmosphere and community spirit. It offers a selection of local craft beers, artis
 EVENTS
 PUB
+Studio KIND at The Corn Store
+Barnstaple Pannier Market, Barnstaple, EX31 1SY
+Nestled within the historic Barnstaple Pannier Market, Studio KIND at The Corn Store offers a creative haven for artists and enthusiasts alike. This versatile space hosts a variety
+EVENTS
 Wool&silk Art studio
 29 Hunter Street, Briton Ferry, SA11 2RL
 Offers felting classes and workshops at the studio located at 29 Hunter St, Briton Ferry, Neath SA11 2RL.
@@ -203,10 +207,6 @@ EVENTS
 Hwb y Gors
 Heol-Y-Gors Cwmgors Ammanford SA18 1RF, Ammanford, SA18 1RF
 Nestled in Ammanford, Hwb y Gors offers a welcoming space for film enthusiasts to enjoy a diverse selection of screenings. The venue hosts events like "Wild about Film: The Coal Be
-EVENTS
-Studio KIND at The Corn Store
-Barnstaple Pannier Market, Barnstaple, EX31 1SY
-Nestled within the historic Barnstaple Pannier Market, Studio KIND at The Corn Store offers a creative haven for artists and enthusiasts alike. This versatile space hosts a variety
 EVENTS
 Swansea.com Stadium
 Morfa, Swansea, SA1 2FA
@@ -249,20 +249,20 @@ EVENTS
 Next →
 THE DIRECTORY
 Discover event venues in Swansea
-Browse 303 event venues across Swansea — including 5 theatres, 4 halls and 2 churches. Each venue page includes upcoming events, contact details, directions and full event listings
+Browse 306 event venues across Swansea — including 5 theatres, 4 halls and 2 churches. Each venue page includes upcoming events, contact details, directions and full event listings
 SWANSEA EVENTS BY TYPE
 Music & Concerts
-284
+285
 Business & Networking
-158
+161
 Sports & Fitness
 118
 Workshops & Classes
-93
+92
 Wellness & Mindfulness
 85
 Theatre & Performing Arts
-76
+77
 Comedy
 52
 Markets & Fairs
@@ -315,10 +315,10 @@ LINK Aberystwyth Arts Centre / Canolfan Y Celfyddydau Aberystwyth University of 
 LINK Brangwyn Hall Guildhall Road South, Swansea, SA1 4PE Brangwyn Hall is a historic concert hall and civic venue located in | https://eventslist.co.uk/swansea/venues/brangwyn-hall-swansea
 LINK Down By Here 210 High Street, Swansea, SA1 1PE A live venue located at 210 High Street, Swansea. 6 EVENTS | https://eventslist.co.uk/swansea/venues/down-by-here-swansea
 LINK Founders & Co. Swansea 24 Wind Street, Swansea, SA1 1DY Founders & Co. is a vibrant pub and eatery located in the heart  | https://eventslist.co.uk/swansea/venues/founders-co-swansea-swansea
+LINK Studio KIND at The Corn Store Barnstaple Pannier Market, Barnstaple, EX31 1SY Nestled within the historic Barnstaple Pan | https://eventslist.co.uk/swansea/venues/studio-kind-at-the-corn-store-swansea
 LINK Wool&silk Art studio 29 Hunter Street, Briton Ferry, SA11 2RL Offers felting classes and workshops at the studio located | https://eventslist.co.uk/swansea/venues/woolsilk-art-studio-swansea
 LINK Gateway Resort Millennium Coastal Path, Bynea, SA14 9SN Situated along the Millennium Coastal Path in Bynea, this resort | https://eventslist.co.uk/swansea/venues/gateway-resort-swansea
 LINK Hwb y Gors Heol-Y-Gors Cwmgors Ammanford SA18 1RF, Ammanford, SA18 1RF Nestled in Ammanford, Hwb y Gors offers a welcomi | https://eventslist.co.uk/swansea/venues/hwb-y-gors-swansea
-LINK Studio KIND at The Corn Store Barnstaple Pannier Market, Barnstaple, EX31 1SY Nestled within the historic Barnstaple Pan | https://eventslist.co.uk/swansea/venues/studio-kind-at-the-corn-store-swansea
 LINK Swansea.com Stadium Morfa, Swansea, SA1 2FA Swansea.com Stadium is the premier venue for conference and events in South  | https://eventslist.co.uk/swansea/venues/swanseacom-stadium-swansea
 LINK Swansea Minster 11A Saint Mary's Square, Swansea, SA1 3LP Swansea Minster is a Grade I listed church in Swansea, Wales.  | https://eventslist.co.uk/swansea/venues/swansea-minster-swansea
 LINK Townhill community centre Nestled in the heart of Swansea, Townhill Community Centre offers a welcoming space for local  | https://eventslist.co.uk/swansea/venues/townhill-community-centre-swansea
@@ -328,12 +328,12 @@ LINK Black Cat Bridgend Derwen Road, Bridgend, CF31 1LH The Black Cat is a popul
 LINK Four Seasons Drive Four Seasons Drive, Nantgaredig, SA32 7NY Nestled in the tranquil surroundings of Nantgaredig, Four S | https://eventslist.co.uk/swansea/venues/four-seasons-drive-swansea
 LINK Peppermint Bar Swansea 53-54 Wind Street, Swansea, SA1 1EG Nestled on Wind Street in Swansea's city centre, this bar off | https://eventslist.co.uk/swansea/venues/peppermint-bar-swansea-swansea
 LINK Saint Donat's Castle UWC Atlantic College, Saint Donats, CF61 1WF Saint Donat's Castle is located at UWC Atlantic Colleg | https://eventslist.co.uk/swansea/venues/saint-donat-s-castle-swansea
-LINK Music & Concerts 284 | https://eventslist.co.uk/swansea/music
-LINK Business & Networking 158 | https://eventslist.co.uk/swansea/business
+LINK Music & Concerts 285 | https://eventslist.co.uk/swansea/music
+LINK Business & Networking 161 | https://eventslist.co.uk/swansea/business
 LINK Sports & Fitness 118 | https://eventslist.co.uk/swansea/sports
-LINK Workshops & Classes 93 | https://eventslist.co.uk/swansea/workshops
+LINK Workshops & Classes 92 | https://eventslist.co.uk/swansea/workshops
 LINK Wellness & Mindfulness 85 | https://eventslist.co.uk/swansea/wellness
-LINK Theatre & Performing Arts 76 | https://eventslist.co.uk/swansea/theatre
+LINK Theatre & Performing Arts 77 | https://eventslist.co.uk/swansea/theatre
 LINK Comedy 52 | https://eventslist.co.uk/swansea/comedy
 LINK Markets & Fairs 18 | https://eventslist.co.uk/swansea/markets
 LINK Family & Kids 18 | https://eventslist.co.uk/swansea/family
@@ -1833,9 +1833,9 @@ Nestled along Oxford Street in Swansea, Y Storfa - Room H offers a welcoming atm
 EVENT
 ← Prev
 Discover more
-Book Euro Travel
-Explore History
-Concert Tickets
+UK Event Tickets
+London Event Tickets
+Festival Tickets
 THE DIRECTORY
 Discover event venues in Swansea
 Browse 306 event venues across Swansea — including 5 theatres, 4 halls and 2 churches. Each venue page includes upcoming events, contact details, directions and full event listings

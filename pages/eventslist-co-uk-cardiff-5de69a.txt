@@ -31,10 +31,6 @@ Wellness & Mindfulness
 Comedy
 111
 Venues
-Discover more
-UK Event Tickets
-Buy Maps
-Book Local Tours
 BY MONTH
 Jan
 Feb
@@ -47,6 +43,15 @@ Music & Concerts in Cardiff
 View all
 SAT
 JAN
+Discover more
+UK Event Tickets
+Buy Maps
+Book Local Tours
+View Census Data
+London Event Tickets
+Festival Tickets
+concerts
+Book Concerts
 Candlelight: Tribute to Fleetwood Mac
 Llandaff Cathedral
 From £12 · 21:00
@@ -1457,7 +1462,7 @@ LINK May | https://eventslist.co.uk/cardiff/events/2027-05
 LINK Jun | https://eventslist.co.uk/cardiff/events/2027-06
 LINK 912 LISTED Music & Concerts in Cardiff | https://eventslist.co.uk/cardiff/music
 LINK View all | https://eventslist.co.uk/cardiff/music
-LINK SAT 2 JAN Candlelight: Tribute to Fleetwood Mac Llandaff Cathedral From £12 · 21:00 | https://eventslist.co.uk/cardiff/events/candlelight-tribute-to-fleetwood-mac-2027-01-02
+LINK SAT 2 JAN Discover more UK Event Tickets Buy Maps Book Local Tours View Census Data London Event Tickets Festival Ticket | https://eventslist.co.uk/cardiff/events/candlelight-tribute-to-fleetwood-mac-2027-01-02
 LINK FRI 8 JAN PARTY GIRL Clwb Ifor Bach From £4 · 23:00 | https://eventslist.co.uk/cardiff/events/party-girl-20270108
 LINK SUN 10 JAN Candlelight: Disney Journeys Cornerstone From £16 · 19:00 | https://eventslist.co.uk/cardiff/events/candlelight-disney-journeys-2027-01-10
 LINK SAT 2 JAN Candlelight: Tribute to Olivia Dean | Cardiff Llandaff Cathedral Check website · 19:00 | https://eventslist.co.uk/cardiff/events/candlelight-tribute-to-olivia-dean-cardiff-2027-01-02
