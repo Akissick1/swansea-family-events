@@ -84,6 +84,7 @@ def plan(day):
     due.sort(key=lambda d: d["id"] not in ids_carried)  # last run's gaps first
     # PARKED sources have a dead address. The page reader still tries them and brief.py says when one is back.
     write(LEDGER, due, COLS)
+    finish.stamp(HERE)
     print(f"{day} {half} half{' + monthly' if monthly else ''}: {len(due)} sources due")
     for d in due:
         print(f"  {d['id']:>5} [{d['schedule']}] {d['name']}  {d['url']}  {d['note']}")
@@ -151,6 +152,7 @@ def check(page, prev=None):
     rows = read(LEDGER)
     if not rows:
         sys.exit("no ledger: run plan at the start of the run")
+    finish.check_age(HERE)
     finish.gate(rows, quiet=True)  # stops here, writing nothing, while any source is unopened
     bad = [r for r in rows if r["status"] not in ("full", "limited")]
     limited = [r for r in rows if r["status"] == "limited"]
@@ -186,6 +188,7 @@ if __name__ == "__main__":
         a = sys.argv[2:]
         mark(a[0], a[1], *(a[2:4]), " ".join(a[4:]))
     elif cmd == "gate":
+        finish.check_age(HERE)
         finish.gate(read(LEDGER))
     elif cmd == "check":
         check(sys.argv[2], sys.argv[3] if len(sys.argv) > 3 else None)

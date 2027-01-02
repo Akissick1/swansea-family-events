@@ -115,6 +115,7 @@ def plan(day):
             due.append(dict(s, status="todo", page_total="", read_count="", note="stale: not read in full for 14 days"))
             ids.add(s["id"])
     write(LEDGER, due, COLS)
+    finish.stamp(HERE)
     write(DEFERRED, deferred, COLS)
     print(f"{day} {half} half: {len(due)} sources due ({len(deferred)} more carried over wait for later runs)")
     for d in due:
@@ -198,6 +199,7 @@ def check(page, prev=None):
     rows = read(LEDGER)
     if not rows:
         sys.exit("no ledger: run plan at the start of the run")
+    finish.check_age(HERE)
     finish.gate(rows, quiet=True)  # stops here, writing nothing, while any source is unopened
     bad = [r for r in rows if r["status"] not in ("full", "limited")]
     limited = [r for r in rows if r["status"] == "limited"]
@@ -235,6 +237,7 @@ if __name__ == "__main__":
             sys.exit("usage: mark ID STATUS [PAGE_TOTAL] [READ_COUNT] [NOTE...]")
         mark(a[0], a[1], *(a[2:4]), " ".join(a[4:]))
     elif cmd == "gate":
+        finish.check_age(HERE)
         finish.gate(read(LEDGER))
     elif cmd == "check":
         check(sys.argv[2], sys.argv[3] if len(sys.argv) > 3 else None)

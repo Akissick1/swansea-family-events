@@ -4,7 +4,7 @@ Why: the 31 December family run left 20 of 56 sources unopened and blamed a "tim
 not exist. The 1 January Grown-Ups run stopped after 3 minutes with 57 of 62 untouched.
 Rule: a source may fail, but it may not be left unopened. No run has a time limit.
 """
-import re, sys
+import datetime as dt, os, re, sys
 
 EXCUSE = re.compile(r"not opened|un-?opened|never opened|not tried|not visited|not attempted|not checked|"
                     r"skipped this run|time budget|time limit|out of time|no time|lack of time|ran out of time|"
@@ -45,3 +45,22 @@ def gate(rows, quiet=False):
         sys.exit(3)
     if not quiet:
         print(f"All {len(rows)} due sources have been opened. You can build, check and publish.")
+
+
+# A run that waited for an answer must not wake up days later and publish old data (Ashley, 2 January 2027).
+def stamp(guide_dir):
+    """plan writes when the run started."""
+    with open(os.path.join(guide_dir, "run_started.txt"), "w") as f:
+        f.write(dt.datetime.now(dt.timezone.utc).isoformat(timespec="minutes"))
+
+
+def check_age(guide_dir):
+    """Exit 4 when this run started more than 24 hours ago."""
+    path = os.path.join(guide_dir, "run_started.txt")
+    if not os.path.exists(path):
+        sys.exit("no start time: run plan at the start of the run")
+    age = dt.datetime.now(dt.timezone.utc) - dt.datetime.fromisoformat(open(path).read().strip())
+    if age > dt.timedelta(hours=24):
+        print(f"TOO OLD: this run started {age.days} day(s) ago. Throw it away: publish nothing, push nothing, "
+              "and finish with 'Old run discarded, nothing published.'")
+        sys.exit(4)
