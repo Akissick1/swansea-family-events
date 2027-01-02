@@ -332,7 +332,7 @@
     "n": "Mumbles Events",
     "u": "https://www.mumbles.events/",
     "s": "watch",
-    "note": "Parked 2 January 2027. Address redirects to an unrelated spam shop.",
+    "note": "Parked 2 January 2027. The site has been filled with gambling and replica-watch spam. Mumbles events come through Mumbles.life.",
     "group": "swansea",
     "half": "Sunday",
     "parked": true
@@ -429,10 +429,9 @@
     "n": "Swansea Bay News what's on",
     "u": "https://swanseabaynews.com/category/news/in-your-area/swansea/",
     "s": "watch",
-    "note": "Parked 2 January 2027. Address corrected 2 January 2027.",
+    "note": "Address corrected 2 January 2027. Loads in the page reader: do not park.",
     "group": "swansea",
-    "half": "Sunday",
-    "parked": true
+    "half": "Sunday"
   },
   {
     "n": "Swansea Minster",

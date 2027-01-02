@@ -246,7 +246,8 @@ def back_online(guide, idx):
             parked = {r["id"]: r["name"] for r in csv.DictReader(f, delimiter="\t") if r["schedule"] == "PARKED"}
     else:
         with open(f"{TOOLS}/adults/sources_split.json", encoding="utf-8") as f:
-            parked = {re.sub(r"[^a-z0-9]+", "-", s["n"].lower()).strip("-"): s["n"] for s in json.load(f) if s.get("parked")}
+            parked = {re.sub(r"[^a-z0-9]+", "-", s["n"].lower()).strip("-"): s["n"] for s in json.load(f)
+                      if s.get("parked") and not re.search(r"spam|closed|unrelated|different|wrong", s.get("note", ""), re.I)}
     return [(i, n, idx[f"{guide}:{i}"]["url"]) for i, n in parked.items()
             if idx.get(f"{guide}:{i}", {}).get("state") == "ok"]
 
