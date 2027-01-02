@@ -1,62 +1,54 @@
-# Family refresh, Thursday 31 December 2026 (Thursday half)
+# Family refresh 2027-01-02 (Saturday catch-up run, THU half plus January monthly sources)
 
-Partial run. 20 of 56 due sources were read in full or as far as the site allows; 36 go first next run. Most readable sources showed events already in the guide, so only 1 record was added (Antur Bach Nature Club, Penllergare, 23 January). 80 weekly records were rolled to 25 February on their stated patterns (97 dates added), plus Mark Jermin and Stagecoach Carmarthen after half term. Weekly sources were not each re-opened: parkrun, NPT Bookstart times and Stagecoach Bridgend spring table were re-read and match. Total records: 823 in the file. Firecrawl: about 60 credits of 150 (about one a page).
+Catch-up for the 31 December run. All 78 due sources were opened (gate passed). Nine agents read the source groups in parallel, then the results were merged here. 26 events were added, 41 existing records updated (weekly roll-forwards, Stagecoach and Academy Arts terms, NPT rhyme times, one wrong Ammanford date fixed), 2 duplicates dropped and 2 removed (Santes Dwynwen Sunday at the museum now shows 2026 only; Hairspray the Musical page no longer shows Swansea dates). 44 weekly Happity records rolled forward to 27 February after the sweep confirmed them. Listed now: 847 events, 632 marked indoors. Website: built and pushed, see self-check below.
 
-## Page counts
-- NPT what's on: page says 2612, read 100 (page 1 only, to 15 Jan).
-- Grand Theatre Jan and Feb read; Taliesin 3 pages; Penllergare what's on 12 of 12; Bridgend 7 of 7; whatsoninswansea 1 of 1.
-- Eventbrite 7 of 9 browse pages. Visit Swansea Bay featured and half term page only. Swansea Bay News first page, nothing dated.
+Firecrawl credits: about 246 of 250 (nine source agents 220, lead 10, link check and places agents 16). Firecrawl was used for every page; WebFetch was refused (PROVENANCE_REQUIRED) in every unattended call.
+
+## What was added
+Oriel Science "Journey Through the Body" (Saturdays 9, 16, 23, 30 Jan, 11am and 2pm, free) and "Science Corner: Body Detectives" (same Saturdays, 10am to 4pm drop-in, free), both dated on Visit Swansea Bay event pages (they run on Saturdays only, not every day). A Child's Christmas in Wales self-led (2 and 3 Jan), Room on the Broom (Grand, 16 and 17 Mar), Disney Princess concert (Arena, 14 Mar), Swansea Food and Drink Festival (27 to 29 Mar), Angry Birds Movie 3 (Gwyn Hall), Bishop Vaughan Little Mermaid JR, Margam Tangled Storytime (10 Feb), Coed Bach winter wonders, leisure centre sessions on 2 Jan (Morriston, Penlan), Carmarthen Library Christmas activities, Stagecoach Cowbridge (2 records), 12 Academy Arts Studios classes (Port Talbot and Margam).
 
 ## Not read in full
-See the ledger output below. Unopened this run: Clyne Farm, Screamtime, Science Festival, Minster, Cadw, Visit Wales, ents24, Songkick, Zip World, Penllergare news, Visit Swansea Bay fireworks and Bay Rider pages, Freedom Leisure timetables, Stagecoach Carmarthen, Brave Arts, Woodrows, Celtic Leisure and the monthly Tier 3 sources. Wales Airshow page returned a cookie banner only.
+Visit Swansea Bay (18 of about 594 render; script-built), NPT (read to 1 May, entries to 2 April all read; page total 2713 runs to 2028), Gower Heritage Centre (February unread), Swansea Theatre (12 of 31 shows readable), Taliesin (pages 1 to 5 to 30 April), Swansea Arena (titles carry no dates), swansea.gov.uk pages 38 and 39 (sub pages unread), Swansea Community Farm, LC Swansea news page, National Trust Aberdulais (script-built), Skiddle, TicketSource (category pages 404), Gwyn Hall (30 of 45, Load More), Libraries Wales (5793 events, script returns no titles), Actif Llanelli (needs a click), Celtic Leisure PDFs (image tables), PQA Swansea (Firecrawl HTTP 404), Dyffryn Aman Youth Theatre, Swansea News (page 1 of 585). Freedom Leisure Bishopston timetable 404.
 
-## Notes
-- Glynn Vivian, Oriel and Gower Heritage pages are cached on December content.
-- Gordon Buchanan show at the Grand (9 Feb) left out: no ages stated.
-- HOLS and OCCASIONS unchanged (cover to Easter, 22 March to 2 April). Occasion searches (Lunar New Year, half term, Easter) found no new dated local pages. SOURCES statuses not updated this run.
-- Link check of recent additions and the monthly full link check, Happity sweep, venue sweep and organiser bank not done this run.
+## Monthly extras
+- Link check of every src: NOT completed. WebFetch was refused for all 299 addresses and the agents had 2 Firecrawl credits each, so 10 of 299 were checked (9 OK, 2 removals above). The other 289 are unchecked.
+- PLACES re-check: 7 of 40 re-read (odeon, follyfarm, showcaves, brodies, lc, plantasia, ninja) and updated. `hangar` (Climbing Hangar) page returns 404: needs a human look. The other 33 places unchecked.
+- Happity weekday sweep: 28 of 28 pages read (Swansea 174, Neath 204, Port Talbot 192, Llanelli 142 slots). 228 distinct slots, only 2 new (Mini Athletics Carmarthen selected dates, Mini First Aid adult course) and both left out. Sweep file: tools/happity/sweep_2027-01-02.tsv.
+- Organiser bank and venue sweep: not done this run.
 
-## Weekend check (non-baby)
-- Sat 2 Jan: 35, Sun 3 Jan: 23, Sat 9 Jan: 46, Sun 10 Jan: 21
-
-Babies and bumps: NPT Bookstart times unchanged (term time only). Regulars: parkrun Saturday 9am and Prom junior parkrun confirmed.
+## Occasions and dates
+HOLS confirmed from school-term-dates.co.uk: half term 8 to 12 Feb, Easter 22 Mar to 2 Apr, May half term 31 May to 4 Jun (not yet in the window). Mothering Sunday 7 March, Easter Sunday 28 March, Eid al-Fitr expected Tuesday 9 March 2027. OCCASIONS: New Year row removed (passed), Easter weekend row added. Almost nothing dated 2027 is published yet for Pancake Day, half term specials, St David's Day, World Book Day, Eid or Easter trails, so the 5 event target was not met; organisers have not published. Waiting list: Swansea Bay Rider (reopens spring 2027), Spooks in the City 2027, Christmas parade 2027, Clyne Farm 2027 guide (source swapped to the 2027 page).
+Babies and bumps: no new records; Little Mice and Art Babas not on the museum or Glynn Vivian pages. Baby Sensory: Ammanford Thu 14 Jan to 11 Mar, Penllergaer Fri 15 Jan to 12 Mar (spring dates seen, records not yet added).
+Regulars: weekly records rolled by Happity pattern; weekend counts (non-baby): Sat 2 Jan 41, Sun 3 Jan 25, Sat 9 Jan 49, Sun 10 Jan 23, Sat 16 Jan 47, Sun 17 Jan 22. Searches for 9 and 10 Jan found nothing new.
+Touring: no Swansea-area dates from Zyair, Circus Starr or Studt's. No caveats lifted.
 
 ## Ledger check output
-Sources: 20 of 56 due sources read in full or as far as the site allows.
-ATTENTION: visitswanseabay.com only partly read ( of VSB featured and half term page only).
-ATTENTION: npt.gov.uk only partly read (100 of 2612). NPT page 1 only (to 15 Jan); library clubs already listed
-ATTENTION: swanseabaynews.com only partly read ( of Swansea Bay News first page only, no events).
-ATTENTION: Eventbrite browse pages only partly read (7 of 9). 7 of 9 browse pages; Halloween and Christmas pages skipped
-ATTENTION: visitswanseabay.com failed ( of not opened this run (time budget)).
-ATTENTION: gowerheritagecentre.co.uk only partly read ( of Page cached on December).
-ATTENTION: swanseatheatre.co.uk only partly read ( of Fetched, not checked in detail).
-ATTENTION: glynnvivian.co.uk only partly read ( of Page shows Dec and early Jan only).
-ATTENTION: penllergare.org failed ( of not opened this run (time budget)).
-ATTENTION: orielscience.co.uk only partly read ( of December hours only).
-ATTENTION: letsgowiththechildren.co.uk only partly read (4 of 4). Featured only
-ATTENTION: westwalesfamilylife.co.uk only partly read (6 of 6). Featured only
-ATTENTION: clynefarm.com failed ( of not opened this run (time budget)).
-ATTENTION: screamtime.co.uk failed ( of not opened this run (time budget)).
-ATTENTION: swansea.ac.uk failed ( of not opened this run (time budget)).
-ATTENTION: swanseaminster.org.uk failed ( of not opened this run (time budget)).
-ATTENTION: cadw.gov.wales failed ( of not opened this run (time budget)).
-ATTENTION: visitwales.com failed ( of not opened this run (time budget)).
-ATTENTION: ents24.com failed ( of not opened this run (time budget)).
-ATTENTION: songkick.com failed ( of not opened this run (time budget)).
-ATTENTION: swansea-arena.co.uk only partly read ( of Names read, adult shows).
-ATTENTION: freedom-leisure.co.uk only partly read ( of Page shows old October text).
-ATTENTION: zipworld.co.uk failed ( of not opened this run (time budget)).
-ATTENTION: visitswanseabay.com only partly read ( of Page returned the generic VSB template).
-ATTENTION: visitswanseabay.com failed ( of not opened this run (time budget)).
-ATTENTION: walesnationalairshow.com blocked ( of Cookie banner only).
-ATTENTION: Libraries Wales events (rhyme times) only partly read ( of Welsh landing page, no rhyme times).
-ATTENTION: Freedom Leisure Swansea timetables, 6 centres (today only) failed ( of not opened this run (time budget)).
-ATTENTION: Wales National Pool Swansea timetable not checked.
-ATTENTION: Stagecoach Carmarthen failed ( of not opened this run (time budget)).
-ATTENTION: Brave Arts Theatre Company classes failed ( of not opened this run (time budget)).
-ATTENTION: woodrowscoffee.co.uk failed ( of not opened this run (time budget)).
-ATTENTION: Celtic Leisure pool programmes (Aberavon, Neath) failed ( of not opened this run (time budget)).
-ATTENTION: swansea.gov.uk failed ( of not opened this run (time budget)).
-ATTENTION: thelcswansea.com failed ( of not opened this run (time budget)).
-ATTENTION: skiddle.com failed ( of not opened this run (time budget)).
-These 36 sources are first in the queue for the next run (tools/family/retry.tsv).
+Sources: 59 of 78 due sources read in full or as far as the site allows.
+Known limit: swanseabaynews.com: Page 1 only (10 items, none a dated family event); 585 pages exist; nothing to follow through
+Known limit: cadw.gov.wales: Default listing shows 2 events (Spot the Celebration Difference Trail at Caerleon Roman Baths, Beaufort Male Choir at Blaenafon Ironworks), both outside the 45 minute area. Location filter needs clicking so Swansea-area sites were not individually filtered
+Known limit: visitwales.com: Page shows only featured events grouped by season (winter, spring, summer, autumn); no Swansea-area event beyond those already listed (Winter Wonderland, Snow White, Luminate, British Art Show 10). Full search needs clicking
+Known limit: freedom-leisure.co.uk: Freedom Leisure holidays page is the October 2026 half term page (modified 2026-10-16); 6 centre links not followed, stale; no February dates published
+Known limit: Freedom Leisure Swansea timetables, 6 centres (today only): today only. Morriston, Penlan, Penyrheol, Cefn Hengoed and LC Swansea timetables read (HTTP 200); Bishopston Firecrawl HTTP 404 at /centres/bishopston-leisure-centre/timetables/. Added Morriston Sports Camp and Free Splash, Penlan Family Splash for 2 Jan 2027
+Known limit: Port Talbot Youth Theatre (NYAT): Firecrawl HTTP 404 on https://nationalyouthartstrust.org.uk/events/list/ and on /events/; the youth theatre page (/what-we-do/.../port-talbot-youth-theatre/) loads: free weekly workshops for 11 to 19, no day, time or venue, workshop dates only on a calendar that is 404; no card
+Known limit: Swansea Ballet School: Firecrawl 404 on https://cademy.co.uk/swansea-ballet-school (redirects to cademy.io 404). School's own site danceswansea.com read (home, ballet page): no timetable or term dates, trial day pass by phone 01792 677825; Young Performers Choir page (ages 7 to 12) has no day or time; no card
+ATTENTION: visitswanseabay.com only partly read (18 of 0). Script-built list shows only first ~18 events per page (?paged=2 returns same set); featured, half term, family-friendly, Christmas, RSS, blog index read; no Jan/Feb 2027 monthly guide published yet
+ATTENTION: npt.gov.uk only partly read (900 of 2713). Read pages 1 to 9 at size=100 (Mon 4 Jan to Sat 1 May 2027), so every entry dated through 2 April 2027 was read (pages 1 to 7 reach 5 Apr). Page total 2713 covers all dates to 2028 so items_read is below it by design. 1 new event added (Margam Tangled storytime); all library clubs and Margam items a
+ATTENTION: gowerheritagecentre.co.uk only partly read (19 of 1). Read January 2027 calendar (plus 3 workshop pages). Only Wassail festival (already listed) is family; Cogs and Gears, Intro to Flour Making and Welshcake pages state no ages so rejected; Apothecary, Slate Jewellery, Willow Weaving, Lino Printing (adults), Flour Making Experience (for one) and cinema
+ATTENTION: swanseatheatre.co.uk only partly read (12 of 31). Listing says 31 shows; only the first 12 show cards (with dates) were readable on page one. Added Disney Princess concert from its own page; Six already listed.
+ATTENTION: taliesinartscentre.co.uk only partly read (50 of 0). Result pages 1 to 5 read (10 items each, 5 January to 30 April 2027, page 5 already past the 2 April window); later pages not read as dated after window. In window nothing new: Annie Jr, Matilda Jr and Alice ballet screening already listed. Rejected: Wildwood (film, no certificate or age guidance on
+ATTENTION: swansea-arena.co.uk only partly read (2 of 37). Arena whats-on opened again with links format: one show link only, titles carry no dates or ages. Disney Princess added via ATG page; other arena shows not family or outside window
+ATTENTION: swansea.gov.uk only partly read (15 of 14). Hub page and parklives page read; parklives only links to ticketsource sessions, no dated event. Play and oystermouth sub pages unread
+ATTENTION: swansea.gov.uk free and low cost events only partly read (22 of 22). Hub of 22 links read, no dated family events. Sub pages unread
+ATTENTION: swanseacommunityfarm.org.uk only partly read (0 of 0). Homepage only (nav hidden in main-content read): no events or dates listed, only donate and about text; no events page opened
+ATTENTION: thelcswansea.com only partly read (1 of 1). Freedom Leisure LC page read via holiday-fun address: today's sessions only, no dated family event. News page School holidays at the LC unread
+ATTENTION: nationaltrust.org.uk only partly read (0 of 0). Page loads 'Upcoming events' heading and a newsletter sign-up but no event list in the text Firecrawl returned (HTTP 200, likely built by script)
+ATTENTION: skiddle.com only partly read (50 of 50). Family filter opened: 50 listings, Swansea ones are Yr Aelwyd Port Talbot shows (Dinosaur Adventure Live 30 Mar already listed, others after April), Arena Girlypop and rodeo 20 Feb (no age info)
+ATTENTION: ticketsource.co.uk only partly read (63 of 63). Page one read, 63 lines; category pages return HTTP 404 (family address). Bishop Vaughan Little Mermaid added
+ATTENTION: gwynhall.com only partly read (30 of 45). Page prints Showing 20 of 45 (Load More needs a click); cinema-listings page gave 10 more; read 30 titles. Added Angry Birds Movie 3; INK and Werwulf are adult; Jumanji is 12A; Peter Pan and Cartoon Circus already listed
+ATTENTION: Libraries Wales events (rhyme times) failed (2 of 5793). Page prints Showing 1 to 12 of 5793 but Firecrawl returned only two lines '02/01/2027 - Swansea' with no titles or venues (list built by script)
+ATTENTION: Actif Carmarthenshire timetables (Llanelli) only partly read (0 of 0). Page shows Carmarthen Studio classes for 2 to 7 Jan by default; choosing Llanelli needs a drop-down click that cannot be made; nothing for children in what displayed
+ATTENTION: PQA Swansea (own page not found 16 Dec 2026) failed (0 of 0). Firecrawl HTTP 404 (https://www.pqacademy.com/academies/swansea redirects to /academies/swansea/ which is a 404 page); WebSearch found no PQA Swansea page; PQA Neath records rolled without re-opening
+ATTENTION: Dyffryn Aman Youth Theatre (Mess Up The Mess) only partly read (0 of 0). Firecrawl returned only headline and cookie banner for herald.wales/?p=180413 (Ammanford theatre company wins two awards); no class day or time visible; no card
+ATTENTION: Celtic Leisure pool programmes (Aberavon, Neath) only partly read (1 of 3). Swimming page read: under 4s swim free in public sessions; PDF timetables are image tables and were not machine readable, existing records kept
+These 19 sources are first in the queue for the next run (tools/family/retry.tsv).
+

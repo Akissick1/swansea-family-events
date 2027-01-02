@@ -1,37 +1,20 @@
 id	schedule	name	url	status	page_total	read_count	note
-8	EVERY	visitswanseabay.com	https://www.visitswanseabay.com/whats-on/	partial	VSB featured and half term page only		
-9	EVERY	npt.gov.uk	https://www.npt.gov.uk/culture-and-tourism/whats-on-in-npt/	partial	2612	100	NPT page 1 only (to 15 Jan); library clubs already listed
-13	EVERY	swanseabaynews.com	https://swanseabaynews.com/category/news/in-your-area/swansea/	partial	Swansea Bay News first page only, no events		
-14b	EVERY	Eventbrite browse pages	https://www.eventbrite.co.uk/b/united-kingdom--swansea/family-and-education/	partial	9	7	7 of 9 browse pages; Halloween and Christmas pages skipped
-17	THU	visitswanseabay.com	https://www.visitswanseabay.com/swansea-fireworks-display/	failed	not opened this run (time budget)		
-18	THU	gowerheritagecentre.co.uk	https://www.gowerheritagecentre.co.uk/events/	partial	Page cached on December		
-20	THU	swanseatheatre.co.uk	https://www.swanseatheatre.co.uk/shows	partial	Fetched, not checked in detail		
-21	THU	glynnvivian.co.uk	https://www.glynnvivian.co.uk/	partial	Page shows Dec and early Jan only		
-23	THU	penllergare.org	https://penllergare.org/news-events/	failed	not opened this run (time budget)		
-24	THU	orielscience.co.uk	https://www.orielscience.co.uk/city-centre-venue	partial	December hours only		
-26	THU	letsgowiththechildren.co.uk	https://letsgowiththechildren.co.uk/events/swansea/	partial	4	4	Featured only
-27	THU	westwalesfamilylife.co.uk	https://www.westwalesfamilylife.co.uk/whats-on-in-swansea/	partial	6	6	Featured only
-28	THU	clynefarm.com	https://clynefarm.com/whats-on-in-swansea-in-2026/	failed	not opened this run (time budget)		
-29	THU	screamtime.co.uk	https://screamtime.co.uk/family/	failed	not opened this run (time budget)		
-30	THU	swansea.ac.uk	https://www.swansea.ac.uk/swansea-science-festival/	failed	not opened this run (time budget)		
-31	THU	swanseaminster.org.uk	https://swanseaminster.org.uk/	failed	not opened this run (time budget)		
-32	THU	cadw.gov.wales	https://cadw.gov.wales/visit/whats-on/find-a-cadw-event	failed	not opened this run (time budget)		
-33	THU	visitwales.com	https://www.visitwales.com/things-do/events	failed	not opened this run (time budget)		
-34	THU	ents24.com	https://www.ents24.com/swansea-events/singleton-park	failed	not opened this run (time budget)		
-35	THU	songkick.com	https://www.songkick.com/venues/16114-singleton-park	failed	not opened this run (time budget)		
-36	THU	swansea-arena.co.uk	https://www.swansea-arena.co.uk/whats-on	partial	Names read, adult shows		
-37b	THU	freedom-leisure.co.uk	https://www.freedom-leisure.co.uk/news/swansea-school-holidays/	partial	Page shows old October text		
-37f	THU	zipworld.co.uk	https://www.zipworld.co.uk/monsters-of-the-mine	failed	not opened this run (time budget)		
-T5	EVERY	visitswanseabay.com	https://www.visitswanseabay.com/swansea-christmas/christmas-parade/	partial	Page returned the generic VSB template		
-T6	EVERY	visitswanseabay.com	https://www.visitswanseabay.com/swansea-prom/swansea-bay-rider/	failed	not opened this run (time budget)		
-T10	EVERY	walesnationalairshow.com	https://www.walesnationalairshow.com/	blocked	Cookie banner only		
-B1	EVERY	Libraries Wales events (rhyme times)	https://libraries.wales/all-events/	partial	Welsh landing page, no rhyme times		
-L1	EVERY	Freedom Leisure Swansea timetables, 6 centres (today only)	https://www.freedom-leisure.co.uk/centres/morriston-leisure-centre/timetables/	failed	not opened this run (time budget)		
-L2	EVERY	Wales National Pool Swansea timetable	https://www.swanseabaysportspark.wales/opening-hours/	todo			
-P3	THU	Stagecoach Carmarthen	https://www.stagecoach.co.uk/carmarthen	failed	not opened this run (time budget)		
-P7	THU	Brave Arts Theatre Company classes	https://app.classmanager.com/classes/brave-arts-theatre-company	failed	not opened this run (time budget)		
-14g	MON	woodrowscoffee.co.uk	https://www.woodrowscoffee.co.uk/tickets	failed	not opened this run (time budget)		
-L3	MON	Celtic Leisure pool programmes (Aberavon, Neath)	https://celticleisure.org/swimming/	failed	not opened this run (time budget)		
-39	MONTHLY	swansea.gov.uk	https://www.swansea.gov.uk/freeevents	failed	not opened this run (time budget)		
-42	MONTHLY	thelcswansea.com	https://www.thelcswansea.com/	failed	not opened this run (time budget)		
-47	MONTHLY	skiddle.com	https://www.skiddle.com/whats-on/Swansea/	failed	not opened this run (time budget)		
+8	EVERY	visitswanseabay.com	https://www.visitswanseabay.com/whats-on/	partial	0	18	Script-built list shows only first ~18 events per page (?paged=2 returns same set); featured, half term, family-friendly, Christmas, RSS, blog index read; no Jan/Feb 2027 monthly guide published yet
+9	EVERY	npt.gov.uk	https://www.npt.gov.uk/culture-and-tourism/whats-on-in-npt/	partial	2713	900	Read pages 1 to 9 at size=100 (Mon 4 Jan to Sat 1 May 2027), so every entry dated through 2 April 2027 was read (pages 1 to 7 reach 5 Apr). Page total 2713 covers all dates to 2028 so items_read is below it by design. 1 new event added (Margam Tangled storytime); all library clubs and Margam items a
+18	THU	gowerheritagecentre.co.uk	https://www.gowerheritagecentre.co.uk/events/	partial	1	19	Read January 2027 calendar (plus 3 workshop pages). Only Wassail festival (already listed) is family; Cogs and Gears, Intro to Flour Making and Welshcake pages state no ages so rejected; Apothecary, Slate Jewellery, Willow Weaving, Lino Printing (adults), Flour Making Experience (for one) and cinema
+20	THU	swanseatheatre.co.uk	https://www.swanseatheatre.co.uk/shows	partial	31	12	Listing says 31 shows; only the first 12 show cards (with dates) were readable on page one. Added Disney Princess concert from its own page; Six already listed.
+22	THU	taliesinartscentre.co.uk	https://www.taliesinartscentre.co.uk/en/all-events	partial	0	50	Result pages 1 to 5 read (10 items each, 5 January to 30 April 2027, page 5 already past the 2 April window); later pages not read as dated after window. In window nothing new: Annie Jr, Matilda Jr and Alice ballet screening already listed. Rejected: Wildwood (film, no certificate or age guidance on
+36	THU	swansea-arena.co.uk	https://www.swansea-arena.co.uk/whats-on	partial	37	2	Arena whats-on opened again with links format: one show link only, titles carry no dates or ages. Disney Princess added via ATG page; other arena shows not family or outside window
+38	MONTHLY	swansea.gov.uk	https://www.swansea.gov.uk/whatson	partial	14	15	Hub page and parklives page read; parklives only links to ticketsource sessions, no dated event. Play and oystermouth sub pages unread
+39	MONTHLY	swansea.gov.uk free and low cost events	https://www.swansea.gov.uk/freeevents	partial	22	22	Hub of 22 links read, no dated family events. Sub pages unread
+41	MONTHLY	swanseacommunityfarm.org.uk	https://www.swanseacommunityfarm.org.uk/	partial	0	0	Homepage only (nav hidden in main-content read): no events or dates listed, only donate and about text; no events page opened
+42	MONTHLY	thelcswansea.com	https://www.thelcswansea.com/	partial	1	1	Freedom Leisure LC page read via holiday-fun address: today's sessions only, no dated family event. News page School holidays at the LC unread
+44	MONTHLY	nationaltrust.org.uk	https://www.nationaltrust.org.uk/visit/wales/aberdulais/events	partial	0	0	Page loads 'Upcoming events' heading and a newsletter sign-up but no event list in the text Firecrawl returned (HTTP 200, likely built by script)
+47	MONTHLY	skiddle.com	https://www.skiddle.com/whats-on/Swansea/	partial	50	50	Family filter opened: 50 listings, Swansea ones are Yr Aelwyd Port Talbot shows (Dinosaur Adventure Live 30 Mar already listed, others after April), Arena Girlypop and rodeo 20 Feb (no age info)
+48	MONTHLY	ticketsource.co.uk	https://www.ticketsource.co.uk/whats-on/swansea	partial	63	63	Page one read, 63 lines; category pages return HTTP 404 (family address). Bishop Vaughan Little Mermaid added
+49	MONTHLY	gwynhall.com	https://gwynhall.com/whats-on/	partial	45	30	Page prints Showing 20 of 45 (Load More needs a click); cinema-listings page gave 10 more; read 30 titles. Added Angry Birds Movie 3; INK and Werwulf are adult; Jumanji is 12A; Peter Pan and Cartoon Circus already listed
+B1	EVERY	Libraries Wales events (rhyme times)	https://libraries.wales/all-events/	failed	5793	2	Page prints Showing 1 to 12 of 5793 but Firecrawl returned only two lines '02/01/2027 - Swansea' with no titles or venues (list built by script)
+L4	MONTHLY	Actif Carmarthenshire timetables (Llanelli)	https://actif.wales/timetables/	partial	0	0	Page shows Carmarthen Studio classes for 2 to 7 Jan by default; choosing Llanelli needs a drop-down click that cannot be made; nothing for children in what displayed
+P5	MONTHLY	PQA Swansea (own page not found 16 Dec 2026)	https://www.pqacademy.com/academies/swansea	failed	0	0	Firecrawl HTTP 404 (https://www.pqacademy.com/academies/swansea redirects to /academies/swansea/ which is a 404 page); WebSearch found no PQA Swansea page; PQA Neath records rolled without re-opening
+P11	MONTHLY	Dyffryn Aman Youth Theatre (Mess Up The Mess)	https://www.herald.wales/?p=180413	partial	0	0	Firecrawl returned only headline and cookie banner for herald.wales/?p=180413 (Ammanford theatre company wins two awards); no class day or time visible; no card
+L3	MON	Celtic Leisure pool programmes (Aberavon, Neath)	https://celticleisure.org/swimming/	partial	3	1	Swimming page read: under 4s swim free in public sessions; PDF timetables are image tables and were not machine readable, existing records kept
