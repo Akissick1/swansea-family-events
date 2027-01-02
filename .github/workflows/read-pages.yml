@@ -1,0 +1,48 @@
+# Opens every source for both guides in a real browser and saves the visible text on the "pages" branch.
+# Runs a few hours before each refresh. Free on a public repository. No AI and no approvals involved.
+name: Read source pages
+on:
+  schedule:
+    - cron: "23 3 * * 0,1,2,4,5"   # UTC. Refreshes: family Mon, Thu 05:52; Grown-Ups Tue, Fri, Sun 06:37 UK time
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ["tools/collect/collect.py", ".github/workflows/read-pages.yml"]
+permissions:
+  contents: write
+concurrency:
+  group: read-pages
+  cancel-in-progress: false
+jobs:
+  read:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install the browser
+        run: |
+          pip install playwright==1.49.1
+          playwright install --with-deps chromium
+      - name: Get the saved copies
+        run: |
+          git fetch origin pages:refs/remotes/origin/pages || true
+          if git rev-parse -q --verify refs/remotes/origin/pages; then
+            git worktree add out refs/remotes/origin/pages
+          else
+            git worktree add --detach out && cd out && git checkout --orphan pages && git rm -rfq .
+          fi
+      - name: Open every source
+        run: python tools/collect/collect.py out --workers 8
+      - name: Save
+        working-directory: out
+        run: |
+          printf '[build]\n  ignore = "exit 0"\n' > netlify.toml
+          printf 'Saved listing text for the Swansea guides, written by the read-pages workflow. Not a website.\n' > README.md
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git commit -qm "Pages read $(date -u +%Y-%m-%dT%H:%MZ)" || exit 0
+          git push origin HEAD:refs/heads/pages
