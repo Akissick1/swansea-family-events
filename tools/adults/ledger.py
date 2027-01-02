@@ -5,7 +5,8 @@ unread, part-read, failed or blocked. Anything not read in full goes first on th
 Added 13 November 2026 after Ashley asked for the family retry checklist on the Grown-Ups refresh too.
 
   python3 tools/adults/ledger.py plan [YYYY-MM-DD]
-      Lists the sources due today from tools/adults/sources_split.json: today's half (Tuesday or
+      SINCE 2 JANUARY 2027: lists every source that is not parked, every run, last run's gaps first.
+      Before that: the sources due today from tools/adults/sources_split.json: today's half (Tuesday or
       Friday; on any other day the most recent of the two), the three every-run sources (Mumbles.life,
       Swansea Arena, Swansea Scoop), every source carried over from the last run's retry list, and any
       source not read in full for 14 days. Carried-over sources are listed first.
@@ -36,7 +37,7 @@ SOURCES = os.path.join(HERE, "sources_split.json")
 LEDGER = os.path.join(HERE, "ledger.tsv")
 RETRY = os.path.join(HERE, "retry.tsv")
 DEFERRED = os.path.join(HERE, "deferred.tsv")
-CARRY_CAP = 40  # most carried-over sources taken into one run (added 23 Dec 2026, three runs a week)
+CARRY_CAP = 10**6  # no cap since 2 January 2027: every run reads every source (the page reader makes it cheap)
 HISTORY = os.path.join(HERE, "source_history.tsv")
 COLS = ["id", "half", "name", "url", "status", "page_total", "read_count", "note"]
 EVERY_RUN = re.compile(r"mumbles\.life|swansea-arena\.co\.uk|swanseascoop\.com")
@@ -101,7 +102,7 @@ def plan(day):
         due.append(dict(s, status="todo", page_total="", read_count="", note="carried over: " + r.get("note", "")))
         ids.add(r["id"])
     for s in src:
-        if s["id"] not in ids and s["half"] in ("EVERY", half):
+        if s["id"] not in ids:  # Ashley's permanent rule, 2 January 2027: every source, every run
             due.append(dict(s, status="todo", page_total="", read_count="", note=""))
             ids.add(s["id"])
     last_full = {}

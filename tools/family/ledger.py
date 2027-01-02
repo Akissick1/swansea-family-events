@@ -4,8 +4,8 @@ cannot call itself finished while any due line is unread, part-read or failed.
 Added 8 November 2026 after Ashley asked how to make sure every site is checked on every run.
 
   python3 tools/family/ledger.py plan [YYYY-MM-DD]
-      Lists the sources due today (EVERY, plus MON or THU by weekday, plus MONTHLY on the
-      first run of the month) and every source carried over from the last run's retry list.
+      Lists every source that is not PARKED (since 2 January 2027 every run reads every source),
+      with the last run's gaps first. The old EVERY / MON / THU / MONTHLY words no longer limit it.
       Writes tools/family/ledger.tsv with status "todo" for each.
   python3 tools/family/ledger.py mark ID STATUS [PAGE_TOTAL] [READ_COUNT] [NOTE...]
       STATUS is full, limited, partial, failed or blocked. "limited" is only for a known,
@@ -56,10 +56,14 @@ def plan(day):
     half = {0: "MON", 3: "THU"}.get(wd, "MON" if wd < 3 else "THU")
     monthly = first_run_of_month(day)
     due = []
+    ids_carried = {r["id"] for r in read(RETRY)}
     for s in read(SOURCES):
         sch = s["schedule"]
-        if sch == "EVERY" or sch == half or (sch == "MONTHLY" and monthly):
-            due.append(dict(s, status="todo", page_total="", read_count="", note=""))
+        # Ashley's permanent rule, 2 January 2027: every run reads every source, whatever its old schedule said.
+        if sch != "PARKED" and s["id"] not in ids_carried:
+            sweep = s["id"] in ("H1", "H2", "H3", "H4") and not monthly
+            due.append(dict(s, status="todo", page_total="", read_count="",
+                            note="open the first page and mark limited: the seven-day sweep is monthly" if sweep else ""))
     ids = {d["id"] for d in due}
     now = {s["id"]: s for s in read(SOURCES)}  # current name and address, in case either was corrected
     for r in read(RETRY):
@@ -77,6 +81,7 @@ def plan(day):
         if s["id"] not in ids and s["schedule"] not in ("MONTHLY", "PARKED") and s["id"] in last_full and last_full[s["id"]] < cutoff:
             due.append(dict(s, status="todo", page_total="", read_count="", note="stale: not read in full for 14 days"))
             ids.add(s["id"])
+    due.sort(key=lambda d: d["id"] not in ids_carried)  # last run's gaps first
     # PARKED sources have a dead address. The page reader still tries them and brief.py says when one is back.
     write(LEDGER, due, COLS)
     print(f"{day} {half} half{' + monthly' if monthly else ''}: {len(due)} sources due")
