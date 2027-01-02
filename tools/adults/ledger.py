@@ -136,9 +136,9 @@ def mark(sid, status, total="", count="", note=""):
         sys.exit(f"refused: {sid} read {count} of {total}. That is partial, not full. Keep reading or mark it partial.")
     hit[0].update(status=status, page_total=total, read_count=count, note=note)
     write(LEDGER, rows, COLS)
-    if status == "full":  # remember which saved copy of the page was read (tools/collect/brief.py)
+    if status in ("full", "limited"):  # remember which saved copy of the page was read (tools/collect/brief.py)
         from collect import brief
-        brief.note_read("adults", sid)
+        brief.note_read("adults", sid, status)
 
 
 def events(s):

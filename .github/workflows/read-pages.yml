@@ -3,11 +3,12 @@
 name: Read source pages
 on:
   schedule:
-    - cron: "23 3 * * 0,1,2,4,5"   # UTC. Refreshes: family Mon, Thu 05:52; Grown-Ups Tue, Fri, Sun 06:37 UK time
+    - cron: "23 1 * * *"   # UTC, daily.
+    - cron: "23 3 * * *"   # A second go, in case GitHub delays or drops the first. Refreshes: family Mon, Thu 05:52; Grown-Ups Tue, Fri, Sun 06:37 UK time
   workflow_dispatch:
   push:
     branches: [main]
-    paths: ["tools/collect/collect.py", ".github/workflows/read-pages.yml"]
+    paths: ["tools/collect/collect.py", "tools/family/sources.tsv", "tools/adults/sources_split.json", ".github/workflows/read-pages.yml"]
 permissions:
   contents: write
 concurrency:

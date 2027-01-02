@@ -161,7 +161,7 @@
   },
   {
     "n": "Mumbles Pier",
-    "u": "https://www.mumbles-pier.co.uk/whats-on",
+    "u": "https://mumbles-pier.co.uk/whats-on",
     "s": "live",
     "note": "Christmas events at the pier, including clay nights at Copperfish.",
     "group": "swansea",
@@ -363,7 +363,7 @@
   },
   {
     "n": "Swansea Council what's on",
-    "u": "https://swansea.gov.uk/whatson",
+    "u": "https://www.swansea.gov.uk/whatson",
     "s": "watch",
     "note": "Council events page. Nothing dated after July 2026 on 31 October.",
     "group": "swansea",
@@ -403,7 +403,7 @@
   },
   {
     "n": "Oystermouth Castle",
-    "u": "https://www.oystermouthcastle.org.uk/whats-on",
+    "u": "https://oystermouthcastle.org.uk/whats-on",
     "s": "live",
     "note": "17 November: readable again; nothing for adults listed.",
     "group": "swansea",
@@ -436,7 +436,7 @@
   },
   {
     "n": "Swansea Minster",
-    "u": "https://www.swanseaminster.org.uk/",
+    "u": "https://swanseaminster.org.uk/",
     "s": "live",
     "note": "17 November: readable again; dates only appear in Instagram posts on the home page.",
     "group": "swansea",
@@ -929,14 +929,6 @@
     "note": "Added 1 December 2026: Bridgend live music venue found via Skiddle.",
     "group": "nearby",
     "half": "Tuesday"
-  },
-  {
-    "n": "Swansea Council what's on",
-    "u": "https://swansea.gov.uk/whatson",
-    "s": "live",
-    "note": "Added 1 December 2026: council events listing (Swansea venues and city centre).",
-    "group": "swansea",
-    "half": "Friday"
   },
   {
     "n": "Bryn Meadows murder mystery dinners",
